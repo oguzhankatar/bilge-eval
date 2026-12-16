@@ -1,0 +1,13 @@
+benchmark,peer,passages,diff,lo,hi
+Belebele-tr,qwen35_9b_base,488,-12.666667,-15.45393,-9.9889012
+Belebele-tr,qwen3_8b_base,488,-8,-10.614525,-5.4747076
+Belebele-tr,gemma2_9b,488,-9.4444444,-12.165179,-6.830716
+Belebele-tr,glm4_9b,488,-8,-10.636023,-5.4263566
+Belebele-tr,llama31_8b,488,-0.33333333,-3.3482143,2.663707
+Belebele-tr,cosmos_tr_llama_8b,488,-2.8888889,-5.7585825,-0.11024752
+XQuAD-tr F1,qwen35_9b_base,240,-7.2624561,-9.4510126,-5.2261553
+XQuAD-tr F1,qwen3_8b_base,240,-8.304005,-10.7089,-5.9892119
+XQuAD-tr F1,gemma2_9b,240,-2.5981184,-4.7865578,-0.45578956
+XQuAD-tr F1,glm4_9b,240,-6.499835,-8.2788335,-4.6519765
+XQuAD-tr F1,llama31_8b,240,-0.25998247,-2.5269291,2.0312693
+XQuAD-tr F1,cosmos_tr_llama_8b,240,1.3118801,-0.95476334,3.5010272

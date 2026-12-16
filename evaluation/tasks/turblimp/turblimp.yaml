@@ -1,0 +1,6 @@
+group: turblimp
+task:
+  - turblimp_phenomena
+aggregate_metric_list:
+  - metric: acc
+    weight_by_size: false

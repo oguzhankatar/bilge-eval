@@ -1,0 +1,19 @@
+key,name,short,group,hf,commit,params_b,dimension,is_bilge,order
+bilge_9b_base,Bilge-9B-base,Bilge-9B,lm,BILGEM-AI/Bilge-9B-base,80a1afcddd45b33cebad7924d3233316d33dde88,9.03,,1,1
+qwen35_9b_base,Qwen3.5-9B-Base,Qwen3.5-9B,lm,Qwen/Qwen3.5-9B-Base,68c46c4b3498877f3ef123c856ecfde50c39f404,9,,0,2
+qwen3_8b_base,Qwen3-8B-Base,Qwen3-8B,lm,Qwen/Qwen3-8B-Base,49e3418fbbbca6ecbdf9608b4d22e5a407081db4,8.2,,0,3
+gemma2_9b,gemma-2-9b,Gemma-2-9B,lm,google/gemma-2-9b,33c193028431c2fde6c6e51f29e6f17b60cbfac6,9.24,,0,4
+glm4_9b,glm-4-9b,GLM-4-9B,lm,zai-org/glm-4-9b-hf,b44e98fcc8df0faba03a48b405356af6b91821e7,9.4,,0,5
+llama31_8b,Llama-3.1-8B,Llama-3.1-8B,lm,meta-llama/Llama-3.1-8B,d04e592bb4f6aa9cfee91e2e20afa771667e1d4b,8.03,,0,6
+cosmos_tr_llama_8b,Cosmos Turkish-Llama-8B,Cosmos-TR-8B,lm,ytu-ce-cosmos/Turkish-Llama-8b-v0.1,8493b0c54fb98b35726dc9d500825d696c8cde4d,8.03,,0,7
+bilge_27b_translate,Bilge-gemma3-27B-translate,Bilge-27B-tr,mt,BILGEM-AI/Bilge-gemma3-27b-translate,e9e6fcf101e386ae7d7c8f7b82dffa9afcb0a103,27.4,,1,1
+gemma3_27b_it,gemma-3-27b-it,Gemma-3-27B-it,mt,google/gemma-3-27b-it,005ad3404e59d6023443cb575daa05336842228a,27.4,,0,2
+translategemma_27b,translategemma-27b-it,TranslateGemma-27B,mt,google/translategemma-27b-it,7d10f0b72f89a2d0f268cea30727d8b77c0d25c2,27.4,,0,3
+qwen35_27b,Qwen3.5-27B,Qwen3.5-27B,mt,Qwen/Qwen3.5-27B,81a287ca484a5e71148f5beb7f367bb5286d70f9,27,,0,4
+bilge_embedding_1b,Bilge-embedding-1B,Bilge-emb-1B,emb,BILGEM-AI/Bilge-embedding-1B,fe3d333f21dca7dc28d62bffc9d9a8660f2efd16,1.27,2048,1,1
+qwen3_emb_4b,Qwen3-Embedding-4B,Qwen3-Emb-4B,emb,Qwen/Qwen3-Embedding-4B,636cd9bf47d976946cdbb2b0c3ca0cb2f8eea5ff,4,2560,0,2
+qwen3_emb_06b,Qwen3-Embedding-0.6B,Qwen3-Emb-0.6B,emb,Qwen/Qwen3-Embedding-0.6B,b22da495047858cce924d27d76261e96be6febc0,0.6,1024,0,3
+e5_large_instruct,multilingual-e5-large-instruct,mE5-large-inst,emb,intfloat/multilingual-e5-large-instruct,baa7be480a7de1539afce709c8f13f833a510e0a,0.56,1024,0,4
+turkish_e5_large,turkish-e5-large,TR-E5-large,emb,ytu-ce-cosmos/turkish-e5-large,02e2362d503bbdeafcb17143b2165c0743f9fdb1,0.56,1024,0,5
+embeddinggemma_300m,embeddinggemma-300m,EmbGemma-300M,emb,google/embeddinggemma-300m,64614b0b8b64f0c6c1e52b07e4e9a4e8fe4d2da2,0.3,768,0,6
+bge_m3,bge-m3,BGE-M3,emb,BAAI/bge-m3,5617a9f61b028005a4858fdac845db406aefb181,0.57,1024,0,7

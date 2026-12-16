@@ -1,0 +1,9 @@
+model,tokens_per_word,precision,recall,f1,all_boundaries_pct,example
+bilge_9b_base,2.18,73.6,37.7,49.9,1.3,ev|lerimizden / evimizde / ev|likler
+bilge_27b_translate,3.33,50.2,50.7,50.4,15.6,ev|lerimiz|den / ev|imizde / ev|lik|ler
+qwen3_8b_base,3.99,44.3,57.6,50.1,27.7,ev|ler|im|iz|den / ev|im|iz|de / ev|lik|ler
+qwen35_9b_base,3.59,45.4,51.2,48.1,16.2,ev|lerimiz|den / ev|imiz|de / ev|lik|ler
+glm4_9b,3.9,43.5,54.8,48.5,21.3,ev|ler|imiz|den / ev|imiz|de / ev|lik|ler
+cosmos_tr_llama_8b,3.38,46.5,48.2,47.3,9.7,ev|lerimiz|den / ev|imizde / ev|likler
+gemma2_9b,3.28,54.2,53.7,53.9,17.9,ev|ler|imiz|den / ev|imiz|de / ev|likler
+llama31_8b,3.38,46.5,48.2,47.3,9.7,ev|lerimiz|den / ev|imizde / ev|likler

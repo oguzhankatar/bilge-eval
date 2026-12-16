@@ -1,0 +1,14 @@
+# Environment in which the models were run (Python 3.11.9, CUDA 13.0, one NVIDIA H100 NVL).
+# PyTorch wheels: pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+transformers==5.27.1
+tokenizers==0.23.3
+accelerate==1.16.0
+datasets==5.2.0
+huggingface_hub==2.7.0
+lm_eval==0.4.13
+mteb==2.28.4
+sentence-transformers==6.3.0
+sacrebleu==2.6.0
+numpy==2.4.6
+scipy==1.17.1

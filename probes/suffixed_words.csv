@@ -1,0 +1,391 @@
+word,root,suffixes,segmentation,boundaries
+evler,ev,lAr,ev|ler,2
+evlerden,ev,lAr DAn,ev|ler|den,2 5
+evlerimizden,ev,lAr ImIz DAn,ev|ler|imiz|den,2 5 9
+evimizde,ev,ImIz DA,ev|imiz|de,2 6
+evlikler,ev,lIk lAr,ev|lik|ler,2 5
+evlikçiler,ev,lIk CI lAr,ev|lik|çi|ler,2 5 7
+evsizlik,ev,sIz lIk,ev|siz|lik,2 5
+evlilerde,ev,lI lAr DA,ev|li|ler|de,2 4 7
+evcilerimiz,ev,CI lAr ImIz,ev|ci|ler|imiz,2 4 7
+evlerde,ev,lAr DA,ev|ler|de,2 5
+okullar,okul,lAr,okul|lar,4
+okullardan,okul,lAr DAn,okul|lar|dan,4 7
+okullarımızdan,okul,lAr ImIz DAn,okul|lar|ımız|dan,4 7 11
+okulumuzda,okul,ImIz DA,okul|umuz|da,4 8
+okulluklar,okul,lIk lAr,okul|luk|lar,4 7
+okullukçular,okul,lIk CI lAr,okul|luk|çu|lar,4 7 9
+okulsuzluk,okul,sIz lIk,okul|suz|luk,4 7
+okullularda,okul,lI lAr DA,okul|lu|lar|da,4 6 9
+okulcularımız,okul,CI lAr ImIz,okul|cu|lar|ımız,4 6 9
+okullarda,okul,lAr DA,okul|lar|da,4 7
+kalemler,kalem,lAr,kalem|ler,5
+kalemlerden,kalem,lAr DAn,kalem|ler|den,5 8
+kalemlerimizden,kalem,lAr ImIz DAn,kalem|ler|imiz|den,5 8 12
+kalemimizde,kalem,ImIz DA,kalem|imiz|de,5 9
+kalemlikler,kalem,lIk lAr,kalem|lik|ler,5 8
+kalemlikçiler,kalem,lIk CI lAr,kalem|lik|çi|ler,5 8 10
+kalemsizlik,kalem,sIz lIk,kalem|siz|lik,5 8
+kalemlilerde,kalem,lI lAr DA,kalem|li|ler|de,5 7 10
+kalemcilerimiz,kalem,CI lAr ImIz,kalem|ci|ler|imiz,5 7 10
+kalemlerde,kalem,lAr DA,kalem|ler|de,5 8
+masalar,masa,lAr,masa|lar,4
+masalardan,masa,lAr DAn,masa|lar|dan,4 7
+masalarımızdan,masa,lAr ImIz DAn,masa|lar|ımız|dan,4 7 11
+masamızda,masa,ImIz DA,masa|mız|da,4 7
+masalıklar,masa,lIk lAr,masa|lık|lar,4 7
+masalıkçılar,masa,lIk CI lAr,masa|lık|çı|lar,4 7 9
+masasızlık,masa,sIz lIk,masa|sız|lık,4 7
+masalılarda,masa,lI lAr DA,masa|lı|lar|da,4 6 9
+masacılarımız,masa,CI lAr ImIz,masa|cı|lar|ımız,4 6 9
+masalarda,masa,lAr DA,masa|lar|da,4 7
+kapılar,kapı,lAr,kapı|lar,4
+kapılardan,kapı,lAr DAn,kapı|lar|dan,4 7
+kapılarımızdan,kapı,lAr ImIz DAn,kapı|lar|ımız|dan,4 7 11
+kapımızda,kapı,ImIz DA,kapı|mız|da,4 7
+kapılıklar,kapı,lIk lAr,kapı|lık|lar,4 7
+kapılıkçılar,kapı,lIk CI lAr,kapı|lık|çı|lar,4 7 9
+kapısızlık,kapı,sIz lIk,kapı|sız|lık,4 7
+kapılılarda,kapı,lI lAr DA,kapı|lı|lar|da,4 6 9
+kapıcılarımız,kapı,CI lAr ImIz,kapı|cı|lar|ımız,4 6 9
+kapılarda,kapı,lAr DA,kapı|lar|da,4 7
+arabalar,araba,lAr,araba|lar,5
+arabalardan,araba,lAr DAn,araba|lar|dan,5 8
+arabalarımızdan,araba,lAr ImIz DAn,araba|lar|ımız|dan,5 8 12
+arabamızda,araba,ImIz DA,araba|mız|da,5 8
+arabalıklar,araba,lIk lAr,araba|lık|lar,5 8
+arabalıkçılar,araba,lIk CI lAr,araba|lık|çı|lar,5 8 10
+arabasızlık,araba,sIz lIk,araba|sız|lık,5 8
+arabalılarda,araba,lI lAr DA,araba|lı|lar|da,5 7 10
+arabacılarımız,araba,CI lAr ImIz,araba|cı|lar|ımız,5 7 10
+arabalarda,araba,lAr DA,araba|lar|da,5 8
+köprüler,köprü,lAr,köprü|ler,5
+köprülerden,köprü,lAr DAn,köprü|ler|den,5 8
+köprülerimizden,köprü,lAr ImIz DAn,köprü|ler|imiz|den,5 8 12
+köprümüzde,köprü,ImIz DA,köprü|müz|de,5 8
+köprülükler,köprü,lIk lAr,köprü|lük|ler,5 8
+köprülükçüler,köprü,lIk CI lAr,köprü|lük|çü|ler,5 8 10
+köprüsüzlük,köprü,sIz lIk,köprü|süz|lük,5 8
+köprülülerde,köprü,lI lAr DA,köprü|lü|ler|de,5 7 10
+köprücülerimiz,köprü,CI lAr ImIz,köprü|cü|ler|imiz,5 7 10
+köprülerde,köprü,lAr DA,köprü|ler|de,5 8
+kuşlar,kuş,lAr,kuş|lar,3
+kuşlardan,kuş,lAr DAn,kuş|lar|dan,3 6
+kuşlarımızdan,kuş,lAr ImIz DAn,kuş|lar|ımız|dan,3 6 10
+kuşumuzda,kuş,ImIz DA,kuş|umuz|da,3 7
+kuşluklar,kuş,lIk lAr,kuş|luk|lar,3 6
+kuşlukçular,kuş,lIk CI lAr,kuş|luk|çu|lar,3 6 8
+kuşsuzluk,kuş,sIz lIk,kuş|suz|luk,3 6
+kuşlularda,kuş,lI lAr DA,kuş|lu|lar|da,3 5 8
+kuşçularımız,kuş,CI lAr ImIz,kuş|çu|lar|ımız,3 5 8
+kuşlarda,kuş,lAr DA,kuş|lar|da,3 6
+gözler,göz,lAr,göz|ler,3
+gözlerden,göz,lAr DAn,göz|ler|den,3 6
+gözlerimizden,göz,lAr ImIz DAn,göz|ler|imiz|den,3 6 10
+gözümüzde,göz,ImIz DA,göz|ümüz|de,3 7
+gözlükler,göz,lIk lAr,göz|lük|ler,3 6
+gözlükçüler,göz,lIk CI lAr,göz|lük|çü|ler,3 6 8
+gözsüzlük,göz,sIz lIk,göz|süz|lük,3 6
+gözlülerde,göz,lI lAr DA,göz|lü|ler|de,3 5 8
+gözcülerimiz,göz,CI lAr ImIz,göz|cü|ler|imiz,3 5 8
+gözlerde,göz,lAr DA,göz|ler|de,3 6
+denizler,deniz,lAr,deniz|ler,5
+denizlerden,deniz,lAr DAn,deniz|ler|den,5 8
+denizlerimizden,deniz,lAr ImIz DAn,deniz|ler|imiz|den,5 8 12
+denizimizde,deniz,ImIz DA,deniz|imiz|de,5 9
+denizlikler,deniz,lIk lAr,deniz|lik|ler,5 8
+denizlikçiler,deniz,lIk CI lAr,deniz|lik|çi|ler,5 8 10
+denizsizlik,deniz,sIz lIk,deniz|siz|lik,5 8
+denizlilerde,deniz,lI lAr DA,deniz|li|ler|de,5 7 10
+denizcilerimiz,deniz,CI lAr ImIz,deniz|ci|ler|imiz,5 7 10
+denizlerde,deniz,lAr DA,deniz|ler|de,5 8
+ormanlar,orman,lAr,orman|lar,5
+ormanlardan,orman,lAr DAn,orman|lar|dan,5 8
+ormanlarımızdan,orman,lAr ImIz DAn,orman|lar|ımız|dan,5 8 12
+ormanımızda,orman,ImIz DA,orman|ımız|da,5 9
+ormanlıklar,orman,lIk lAr,orman|lık|lar,5 8
+ormanlıkçılar,orman,lIk CI lAr,orman|lık|çı|lar,5 8 10
+ormansızlık,orman,sIz lIk,orman|sız|lık,5 8
+ormanlılarda,orman,lI lAr DA,orman|lı|lar|da,5 7 10
+ormancılarımız,orman,CI lAr ImIz,orman|cı|lar|ımız,5 7 10
+ormanlarda,orman,lAr DA,orman|lar|da,5 8
+yollar,yol,lAr,yol|lar,3
+yollardan,yol,lAr DAn,yol|lar|dan,3 6
+yollarımızdan,yol,lAr ImIz DAn,yol|lar|ımız|dan,3 6 10
+yolumuzda,yol,ImIz DA,yol|umuz|da,3 7
+yolluklar,yol,lIk lAr,yol|luk|lar,3 6
+yollukçular,yol,lIk CI lAr,yol|luk|çu|lar,3 6 8
+yolsuzluk,yol,sIz lIk,yol|suz|luk,3 6
+yollularda,yol,lI lAr DA,yol|lu|lar|da,3 5 8
+yolcularımız,yol,CI lAr ImIz,yol|cu|lar|ımız,3 5 8
+yollarda,yol,lAr DA,yol|lar|da,3 6
+güller,gül,lAr,gül|ler,3
+güllerden,gül,lAr DAn,gül|ler|den,3 6
+güllerimizden,gül,lAr ImIz DAn,gül|ler|imiz|den,3 6 10
+gülümüzde,gül,ImIz DA,gül|ümüz|de,3 7
+güllükler,gül,lIk lAr,gül|lük|ler,3 6
+güllükçüler,gül,lIk CI lAr,gül|lük|çü|ler,3 6 8
+gülsüzlük,gül,sIz lIk,gül|süz|lük,3 6
+güllülerde,gül,lI lAr DA,gül|lü|ler|de,3 5 8
+gülcülerimiz,gül,CI lAr ImIz,gül|cü|ler|imiz,3 5 8
+güllerde,gül,lAr DA,gül|ler|de,3 6
+köyler,köy,lAr,köy|ler,3
+köylerden,köy,lAr DAn,köy|ler|den,3 6
+köylerimizden,köy,lAr ImIz DAn,köy|ler|imiz|den,3 6 10
+köyümüzde,köy,ImIz DA,köy|ümüz|de,3 7
+köylükler,köy,lIk lAr,köy|lük|ler,3 6
+köylükçüler,köy,lIk CI lAr,köy|lük|çü|ler,3 6 8
+köysüzlük,köy,sIz lIk,köy|süz|lük,3 6
+köylülerde,köy,lI lAr DA,köy|lü|ler|de,3 5 8
+köycülerimiz,köy,CI lAr ImIz,köy|cü|ler|imiz,3 5 8
+köylerde,köy,lAr DA,köy|ler|de,3 6
+dağlar,dağ,lAr,dağ|lar,3
+dağlardan,dağ,lAr DAn,dağ|lar|dan,3 6
+dağlarımızdan,dağ,lAr ImIz DAn,dağ|lar|ımız|dan,3 6 10
+dağımızda,dağ,ImIz DA,dağ|ımız|da,3 7
+dağlıklar,dağ,lIk lAr,dağ|lık|lar,3 6
+dağlıkçılar,dağ,lIk CI lAr,dağ|lık|çı|lar,3 6 8
+dağsızlık,dağ,sIz lIk,dağ|sız|lık,3 6
+dağlılarda,dağ,lI lAr DA,dağ|lı|lar|da,3 5 8
+dağcılarımız,dağ,CI lAr ImIz,dağ|cı|lar|ımız,3 5 8
+dağlarda,dağ,lAr DA,dağ|lar|da,3 6
+taşlar,taş,lAr,taş|lar,3
+taşlardan,taş,lAr DAn,taş|lar|dan,3 6
+taşlarımızdan,taş,lAr ImIz DAn,taş|lar|ımız|dan,3 6 10
+taşımızda,taş,ImIz DA,taş|ımız|da,3 7
+taşlıklar,taş,lIk lAr,taş|lık|lar,3 6
+taşlıkçılar,taş,lIk CI lAr,taş|lık|çı|lar,3 6 8
+taşsızlık,taş,sIz lIk,taş|sız|lık,3 6
+taşlılarda,taş,lI lAr DA,taş|lı|lar|da,3 5 8
+taşçılarımız,taş,CI lAr ImIz,taş|çı|lar|ımız,3 5 8
+taşlarda,taş,lAr DA,taş|lar|da,3 6
+bahçeler,bahçe,lAr,bahçe|ler,5
+bahçelerden,bahçe,lAr DAn,bahçe|ler|den,5 8
+bahçelerimizden,bahçe,lAr ImIz DAn,bahçe|ler|imiz|den,5 8 12
+bahçemizde,bahçe,ImIz DA,bahçe|miz|de,5 8
+bahçelikler,bahçe,lIk lAr,bahçe|lik|ler,5 8
+bahçelikçiler,bahçe,lIk CI lAr,bahçe|lik|çi|ler,5 8 10
+bahçesizlik,bahçe,sIz lIk,bahçe|siz|lik,5 8
+bahçelilerde,bahçe,lI lAr DA,bahçe|li|ler|de,5 7 10
+bahçecilerimiz,bahçe,CI lAr ImIz,bahçe|ci|ler|imiz,5 7 10
+bahçelerde,bahçe,lAr DA,bahçe|ler|de,5 8
+kediler,kedi,lAr,kedi|ler,4
+kedilerden,kedi,lAr DAn,kedi|ler|den,4 7
+kedilerimizden,kedi,lAr ImIz DAn,kedi|ler|imiz|den,4 7 11
+kedimizde,kedi,ImIz DA,kedi|miz|de,4 7
+kedilikler,kedi,lIk lAr,kedi|lik|ler,4 7
+kedilikçiler,kedi,lIk CI lAr,kedi|lik|çi|ler,4 7 9
+kedisizlik,kedi,sIz lIk,kedi|siz|lik,4 7
+kedililerde,kedi,lI lAr DA,kedi|li|ler|de,4 6 9
+kedicilerimiz,kedi,CI lAr ImIz,kedi|ci|ler|imiz,4 6 9
+kedilerde,kedi,lAr DA,kedi|ler|de,4 7
+elmalar,elma,lAr,elma|lar,4
+elmalardan,elma,lAr DAn,elma|lar|dan,4 7
+elmalarımızdan,elma,lAr ImIz DAn,elma|lar|ımız|dan,4 7 11
+elmamızda,elma,ImIz DA,elma|mız|da,4 7
+elmalıklar,elma,lIk lAr,elma|lık|lar,4 7
+elmalıkçılar,elma,lIk CI lAr,elma|lık|çı|lar,4 7 9
+elmasızlık,elma,sIz lIk,elma|sız|lık,4 7
+elmalılarda,elma,lI lAr DA,elma|lı|lar|da,4 6 9
+elmacılarımız,elma,CI lAr ImIz,elma|cı|lar|ımız,4 6 9
+elmalarda,elma,lAr DA,elma|lar|da,4 7
+kuzular,kuzu,lAr,kuzu|lar,4
+kuzulardan,kuzu,lAr DAn,kuzu|lar|dan,4 7
+kuzularımızdan,kuzu,lAr ImIz DAn,kuzu|lar|ımız|dan,4 7 11
+kuzumuzda,kuzu,ImIz DA,kuzu|muz|da,4 7
+kuzuluklar,kuzu,lIk lAr,kuzu|luk|lar,4 7
+kuzulukçular,kuzu,lIk CI lAr,kuzu|luk|çu|lar,4 7 9
+kuzusuzluk,kuzu,sIz lIk,kuzu|suz|luk,4 7
+kuzulularda,kuzu,lI lAr DA,kuzu|lu|lar|da,4 6 9
+kuzucularımız,kuzu,CI lAr ImIz,kuzu|cu|lar|ımız,4 6 9
+kuzularda,kuzu,lAr DA,kuzu|lar|da,4 7
+öğrenciler,öğrenci,lAr,öğrenci|ler,7
+öğrencilerden,öğrenci,lAr DAn,öğrenci|ler|den,7 10
+öğrencilerimizden,öğrenci,lAr ImIz DAn,öğrenci|ler|imiz|den,7 10 14
+öğrencimizde,öğrenci,ImIz DA,öğrenci|miz|de,7 10
+öğrencilikler,öğrenci,lIk lAr,öğrenci|lik|ler,7 10
+öğrencilikçiler,öğrenci,lIk CI lAr,öğrenci|lik|çi|ler,7 10 12
+öğrencisizlik,öğrenci,sIz lIk,öğrenci|siz|lik,7 10
+öğrencililerde,öğrenci,lI lAr DA,öğrenci|li|ler|de,7 9 12
+öğrencicilerimiz,öğrenci,CI lAr ImIz,öğrenci|ci|ler|imiz,7 9 12
+öğrencilerde,öğrenci,lAr DA,öğrenci|ler|de,7 10
+kutular,kutu,lAr,kutu|lar,4
+kutulardan,kutu,lAr DAn,kutu|lar|dan,4 7
+kutularımızdan,kutu,lAr ImIz DAn,kutu|lar|ımız|dan,4 7 11
+kutumuzda,kutu,ImIz DA,kutu|muz|da,4 7
+kutuluklar,kutu,lIk lAr,kutu|luk|lar,4 7
+kutulukçular,kutu,lIk CI lAr,kutu|luk|çu|lar,4 7 9
+kutusuzluk,kutu,sIz lIk,kutu|suz|luk,4 7
+kutulularda,kutu,lI lAr DA,kutu|lu|lar|da,4 6 9
+kutucularımız,kutu,CI lAr ImIz,kutu|cu|lar|ımız,4 6 9
+kutularda,kutu,lAr DA,kutu|lar|da,4 7
+otobüsler,otobüs,lAr,otobüs|ler,6
+otobüslerden,otobüs,lAr DAn,otobüs|ler|den,6 9
+otobüslerimizden,otobüs,lAr ImIz DAn,otobüs|ler|imiz|den,6 9 13
+otobüsümüzde,otobüs,ImIz DA,otobüs|ümüz|de,6 10
+otobüslükler,otobüs,lIk lAr,otobüs|lük|ler,6 9
+otobüslükçüler,otobüs,lIk CI lAr,otobüs|lük|çü|ler,6 9 11
+otobüssüzlük,otobüs,sIz lIk,otobüs|süz|lük,6 9
+otobüslülerde,otobüs,lI lAr DA,otobüs|lü|ler|de,6 8 11
+otobüsçülerimiz,otobüs,CI lAr ImIz,otobüs|çü|ler|imiz,6 8 11
+otobüslerde,otobüs,lAr DA,otobüs|ler|de,6 9
+pencereler,pencere,lAr,pencere|ler,7
+pencerelerden,pencere,lAr DAn,pencere|ler|den,7 10
+pencerelerimizden,pencere,lAr ImIz DAn,pencere|ler|imiz|den,7 10 14
+penceremizde,pencere,ImIz DA,pencere|miz|de,7 10
+pencerelikler,pencere,lIk lAr,pencere|lik|ler,7 10
+pencerelikçiler,pencere,lIk CI lAr,pencere|lik|çi|ler,7 10 12
+penceresizlik,pencere,sIz lIk,pencere|siz|lik,7 10
+pencerelilerde,pencere,lI lAr DA,pencere|li|ler|de,7 9 12
+pencerecilerimiz,pencere,CI lAr ImIz,pencere|ci|ler|imiz,7 9 12
+pencerelerde,pencere,lAr DA,pencere|ler|de,7 10
+duvarlar,duvar,lAr,duvar|lar,5
+duvarlardan,duvar,lAr DAn,duvar|lar|dan,5 8
+duvarlarımızdan,duvar,lAr ImIz DAn,duvar|lar|ımız|dan,5 8 12
+duvarımızda,duvar,ImIz DA,duvar|ımız|da,5 9
+duvarlıklar,duvar,lIk lAr,duvar|lık|lar,5 8
+duvarlıkçılar,duvar,lIk CI lAr,duvar|lık|çı|lar,5 8 10
+duvarsızlık,duvar,sIz lIk,duvar|sız|lık,5 8
+duvarlılarda,duvar,lI lAr DA,duvar|lı|lar|da,5 7 10
+duvarcılarımız,duvar,CI lAr ImIz,duvar|cı|lar|ımız,5 7 10
+duvarlarda,duvar,lAr DA,duvar|lar|da,5 8
+çatılar,çatı,lAr,çatı|lar,4
+çatılardan,çatı,lAr DAn,çatı|lar|dan,4 7
+çatılarımızdan,çatı,lAr ImIz DAn,çatı|lar|ımız|dan,4 7 11
+çatımızda,çatı,ImIz DA,çatı|mız|da,4 7
+çatılıklar,çatı,lIk lAr,çatı|lık|lar,4 7
+çatılıkçılar,çatı,lIk CI lAr,çatı|lık|çı|lar,4 7 9
+çatısızlık,çatı,sIz lIk,çatı|sız|lık,4 7
+çatılılarda,çatı,lI lAr DA,çatı|lı|lar|da,4 6 9
+çatıcılarımız,çatı,CI lAr ImIz,çatı|cı|lar|ımız,4 6 9
+çatılarda,çatı,lAr DA,çatı|lar|da,4 7
+defterler,defter,lAr,defter|ler,6
+defterlerden,defter,lAr DAn,defter|ler|den,6 9
+defterlerimizden,defter,lAr ImIz DAn,defter|ler|imiz|den,6 9 13
+defterimizde,defter,ImIz DA,defter|imiz|de,6 10
+defterlikler,defter,lIk lAr,defter|lik|ler,6 9
+defterlikçiler,defter,lIk CI lAr,defter|lik|çi|ler,6 9 11
+deftersizlik,defter,sIz lIk,defter|siz|lik,6 9
+defterlilerde,defter,lI lAr DA,defter|li|ler|de,6 8 11
+deftercilerimiz,defter,CI lAr ImIz,defter|ci|ler|imiz,6 8 11
+defterlerde,defter,lAr DA,defter|ler|de,6 9
+sandalyeler,sandalye,lAr,sandalye|ler,8
+sandalyelerden,sandalye,lAr DAn,sandalye|ler|den,8 11
+sandalyelerimizden,sandalye,lAr ImIz DAn,sandalye|ler|imiz|den,8 11 15
+sandalyemizde,sandalye,ImIz DA,sandalye|miz|de,8 11
+sandalyelikler,sandalye,lIk lAr,sandalye|lik|ler,8 11
+sandalyelikçiler,sandalye,lIk CI lAr,sandalye|lik|çi|ler,8 11 13
+sandalyesizlik,sandalye,sIz lIk,sandalye|siz|lik,8 11
+sandalyelilerde,sandalye,lI lAr DA,sandalye|li|ler|de,8 10 13
+sandalyecilerimiz,sandalye,CI lAr ImIz,sandalye|ci|ler|imiz,8 10 13
+sandalyelerde,sandalye,lAr DA,sandalye|ler|de,8 11
+anahtarlar,anahtar,lAr,anahtar|lar,7
+anahtarlardan,anahtar,lAr DAn,anahtar|lar|dan,7 10
+anahtarlarımızdan,anahtar,lAr ImIz DAn,anahtar|lar|ımız|dan,7 10 14
+anahtarımızda,anahtar,ImIz DA,anahtar|ımız|da,7 11
+anahtarlıklar,anahtar,lIk lAr,anahtar|lık|lar,7 10
+anahtarlıkçılar,anahtar,lIk CI lAr,anahtar|lık|çı|lar,7 10 12
+anahtarsızlık,anahtar,sIz lIk,anahtar|sız|lık,7 10
+anahtarlılarda,anahtar,lI lAr DA,anahtar|lı|lar|da,7 9 12
+anahtarcılarımız,anahtar,CI lAr ImIz,anahtar|cı|lar|ımız,7 9 12
+anahtarlarda,anahtar,lAr DA,anahtar|lar|da,7 10
+öğretmenler,öğretmen,lAr,öğretmen|ler,8
+öğretmenlerden,öğretmen,lAr DAn,öğretmen|ler|den,8 11
+öğretmenlerimizden,öğretmen,lAr ImIz DAn,öğretmen|ler|imiz|den,8 11 15
+öğretmenimizde,öğretmen,ImIz DA,öğretmen|imiz|de,8 12
+öğretmenlikler,öğretmen,lIk lAr,öğretmen|lik|ler,8 11
+öğretmenlikçiler,öğretmen,lIk CI lAr,öğretmen|lik|çi|ler,8 11 13
+öğretmensizlik,öğretmen,sIz lIk,öğretmen|siz|lik,8 11
+öğretmenlilerde,öğretmen,lI lAr DA,öğretmen|li|ler|de,8 10 13
+öğretmencilerimiz,öğretmen,CI lAr ImIz,öğretmen|ci|ler|imiz,8 10 13
+öğretmenlerde,öğretmen,lAr DA,öğretmen|ler|de,8 11
+kardeşler,kardeş,lAr,kardeş|ler,6
+kardeşlerden,kardeş,lAr DAn,kardeş|ler|den,6 9
+kardeşlerimizden,kardeş,lAr ImIz DAn,kardeş|ler|imiz|den,6 9 13
+kardeşimizde,kardeş,ImIz DA,kardeş|imiz|de,6 10
+kardeşlikler,kardeş,lIk lAr,kardeş|lik|ler,6 9
+kardeşlikçiler,kardeş,lIk CI lAr,kardeş|lik|çi|ler,6 9 11
+kardeşsizlik,kardeş,sIz lIk,kardeş|siz|lik,6 9
+kardeşlilerde,kardeş,lI lAr DA,kardeş|li|ler|de,6 8 11
+kardeşçilerimiz,kardeş,CI lAr ImIz,kardeş|çi|ler|imiz,6 8 11
+kardeşlerde,kardeş,lAr DA,kardeş|ler|de,6 9
+arkadaşlar,arkadaş,lAr,arkadaş|lar,7
+arkadaşlardan,arkadaş,lAr DAn,arkadaş|lar|dan,7 10
+arkadaşlarımızdan,arkadaş,lAr ImIz DAn,arkadaş|lar|ımız|dan,7 10 14
+arkadaşımızda,arkadaş,ImIz DA,arkadaş|ımız|da,7 11
+arkadaşlıklar,arkadaş,lIk lAr,arkadaş|lık|lar,7 10
+arkadaşlıkçılar,arkadaş,lIk CI lAr,arkadaş|lık|çı|lar,7 10 12
+arkadaşsızlık,arkadaş,sIz lIk,arkadaş|sız|lık,7 10
+arkadaşlılarda,arkadaş,lI lAr DA,arkadaş|lı|lar|da,7 9 12
+arkadaşçılarımız,arkadaş,CI lAr ImIz,arkadaş|çı|lar|ımız,7 9 12
+arkadaşlarda,arkadaş,lAr DA,arkadaş|lar|da,7 10
+sesler,ses,lAr,ses|ler,3
+seslerden,ses,lAr DAn,ses|ler|den,3 6
+seslerimizden,ses,lAr ImIz DAn,ses|ler|imiz|den,3 6 10
+sesimizde,ses,ImIz DA,ses|imiz|de,3 7
+seslikler,ses,lIk lAr,ses|lik|ler,3 6
+seslikçiler,ses,lIk CI lAr,ses|lik|çi|ler,3 6 8
+sessizlik,ses,sIz lIk,ses|siz|lik,3 6
+seslilerde,ses,lI lAr DA,ses|li|ler|de,3 5 8
+sesçilerimiz,ses,CI lAr ImIz,ses|çi|ler|imiz,3 5 8
+seslerde,ses,lAr DA,ses|ler|de,3 6
+işler,iş,lAr,iş|ler,2
+işlerden,iş,lAr DAn,iş|ler|den,2 5
+işlerimizden,iş,lAr ImIz DAn,iş|ler|imiz|den,2 5 9
+işimizde,iş,ImIz DA,iş|imiz|de,2 6
+işlikler,iş,lIk lAr,iş|lik|ler,2 5
+işlikçiler,iş,lIk CI lAr,iş|lik|çi|ler,2 5 7
+işsizlik,iş,sIz lIk,iş|siz|lik,2 5
+işlilerde,iş,lI lAr DA,iş|li|ler|de,2 4 7
+işçilerimiz,iş,CI lAr ImIz,iş|çi|ler|imiz,2 4 7
+işlerde,iş,lAr DA,iş|ler|de,2 5
+başlar,baş,lAr,baş|lar,3
+başlardan,baş,lAr DAn,baş|lar|dan,3 6
+başlarımızdan,baş,lAr ImIz DAn,baş|lar|ımız|dan,3 6 10
+başımızda,baş,ImIz DA,baş|ımız|da,3 7
+başlıklar,baş,lIk lAr,baş|lık|lar,3 6
+başlıkçılar,baş,lIk CI lAr,baş|lık|çı|lar,3 6 8
+başsızlık,baş,sIz lIk,baş|sız|lık,3 6
+başlılarda,baş,lI lAr DA,baş|lı|lar|da,3 5 8
+başçılarımız,baş,CI lAr ImIz,baş|çı|lar|ımız,3 5 8
+başlarda,baş,lAr DA,baş|lar|da,3 6
+yüzler,yüz,lAr,yüz|ler,3
+yüzlerden,yüz,lAr DAn,yüz|ler|den,3 6
+yüzlerimizden,yüz,lAr ImIz DAn,yüz|ler|imiz|den,3 6 10
+yüzümüzde,yüz,ImIz DA,yüz|ümüz|de,3 7
+yüzlükler,yüz,lIk lAr,yüz|lük|ler,3 6
+yüzlükçüler,yüz,lIk CI lAr,yüz|lük|çü|ler,3 6 8
+yüzsüzlük,yüz,sIz lIk,yüz|süz|lük,3 6
+yüzlülerde,yüz,lI lAr DA,yüz|lü|ler|de,3 5 8
+yüzcülerimiz,yüz,CI lAr ImIz,yüz|cü|ler|imiz,3 5 8
+yüzlerde,yüz,lAr DA,yüz|ler|de,3 6
+eller,el,lAr,el|ler,2
+ellerden,el,lAr DAn,el|ler|den,2 5
+ellerimizden,el,lAr ImIz DAn,el|ler|imiz|den,2 5 9
+elimizde,el,ImIz DA,el|imiz|de,2 6
+ellikler,el,lIk lAr,el|lik|ler,2 5
+ellikçiler,el,lIk CI lAr,el|lik|çi|ler,2 5 7
+elsizlik,el,sIz lIk,el|siz|lik,2 5
+ellilerde,el,lI lAr DA,el|li|ler|de,2 4 7
+elcilerimiz,el,CI lAr ImIz,el|ci|ler|imiz,2 4 7
+ellerde,el,lAr DA,el|ler|de,2 5
+diller,dil,lAr,dil|ler,3
+dillerden,dil,lAr DAn,dil|ler|den,3 6
+dillerimizden,dil,lAr ImIz DAn,dil|ler|imiz|den,3 6 10
+dilimizde,dil,ImIz DA,dil|imiz|de,3 7
+dillikler,dil,lIk lAr,dil|lik|ler,3 6
+dillikçiler,dil,lIk CI lAr,dil|lik|çi|ler,3 6 8
+dilsizlik,dil,sIz lIk,dil|siz|lik,3 6
+dillilerde,dil,lI lAr DA,dil|li|ler|de,3 5 8
+dilcilerimiz,dil,CI lAr ImIz,dil|ci|ler|imiz,3 5 8
+dillerde,dil,lAr DA,dil|ler|de,3 6
+yazlar,yaz,lAr,yaz|lar,3
+yazlardan,yaz,lAr DAn,yaz|lar|dan,3 6
+yazlarımızdan,yaz,lAr ImIz DAn,yaz|lar|ımız|dan,3 6 10
+yazımızda,yaz,ImIz DA,yaz|ımız|da,3 7
+yazlıklar,yaz,lIk lAr,yaz|lık|lar,3 6
+yazlıkçılar,yaz,lIk CI lAr,yaz|lık|çı|lar,3 6 8
+yazsızlık,yaz,sIz lIk,yaz|sız|lık,3 6
+yazlılarda,yaz,lI lAr DA,yaz|lı|lar|da,3 5 8
+yazcılarımız,yaz,CI lAr ImIz,yaz|cı|lar|ımız,3 5 8
+yazlarda,yaz,lAr DA,yaz|lar|da,3 6

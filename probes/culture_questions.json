@@ -1,0 +1,286 @@
+[
+ {
+  "id": 1,
+  "category": "history",
+  "question": "İstiklal Marşı'nın şairi kimdir?",
+  "accepted": [
+   "mehmet akif"
+  ]
+ },
+ {
+  "id": 2,
+  "category": "history",
+  "question": "Türkiye Cumhuriyeti hangi yıl ilan edildi?",
+  "accepted": [
+   "1923"
+  ]
+ },
+ {
+  "id": 3,
+  "category": "history",
+  "question": "Malazgirt Savaşı hangi yılda yapıldı?",
+  "accepted": [
+   "1071"
+  ]
+ },
+ {
+  "id": 4,
+  "category": "history",
+  "question": "İstanbul'u fetheden Osmanlı padişahı kimdir?",
+  "accepted": [
+   "fatih",
+   "ii. mehmet",
+   "2. mehmet",
+   "mehmed"
+  ]
+ },
+ {
+  "id": 5,
+  "category": "history",
+  "question": "Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?",
+  "accepted": [
+   "1928"
+  ]
+ },
+ {
+  "id": 6,
+  "category": "history",
+  "question": "Lozan Barış Antlaşması hangi yıl imzalandı?",
+  "accepted": [
+   "1923"
+  ]
+ },
+ {
+  "id": 7,
+  "category": "history",
+  "question": "Mustafa Kemal Atatürk hangi şehirde doğdu?",
+  "accepted": [
+   "selanik"
+  ]
+ },
+ {
+  "id": 8,
+  "category": "history",
+  "question": "Türkiye Büyük Millet Meclisi hangi tarihte açıldı?",
+  "accepted": [
+   "23 nisan 1920",
+   "1920"
+  ]
+ },
+ {
+  "id": 9,
+  "category": "geography",
+  "question": "Türkiye'nin en yüksek dağı hangisidir?",
+  "accepted": [
+   "ağrı"
+  ]
+ },
+ {
+  "id": 10,
+  "category": "geography",
+  "question": "Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?",
+  "accepted": [
+   "kızılırmak"
+  ]
+ },
+ {
+  "id": 11,
+  "category": "geography",
+  "question": "Türkiye'nin en büyük gölü hangisidir?",
+  "accepted": [
+   "van"
+  ]
+ },
+ {
+  "id": 12,
+  "category": "geography",
+  "question": "Pamukkale travertenleri hangi ildedir?",
+  "accepted": [
+   "denizli"
+  ]
+ },
+ {
+  "id": 13,
+  "category": "geography",
+  "question": "Türkiye'de kaç il vardır?",
+  "accepted": [
+   "81",
+   "seksen bir"
+  ]
+ },
+ {
+  "id": 14,
+  "category": "geography",
+  "question": "Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?",
+  "accepted": [
+   "nevşehir"
+  ]
+ },
+ {
+  "id": 15,
+  "category": "geography",
+  "question": "Türkiye'nin başkenti neresidir?",
+  "accepted": [
+   "ankara"
+  ]
+ },
+ {
+  "id": 16,
+  "category": "literature",
+  "question": "\"Kuyucaklı Yusuf\" romanının yazarı kimdir?",
+  "accepted": [
+   "sabahattin ali"
+  ]
+ },
+ {
+  "id": 17,
+  "category": "literature",
+  "question": "\"Tutunamayanlar\" romanının yazarı kimdir?",
+  "accepted": [
+   "oğuz atay"
+  ]
+ },
+ {
+  "id": 18,
+  "category": "literature",
+  "question": "Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?",
+  "accepted": [
+   "orhan pamuk"
+  ]
+ },
+ {
+  "id": 19,
+  "category": "literature",
+  "question": "Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?",
+  "accepted": [
+   "mesnevi"
+  ]
+ },
+ {
+  "id": 20,
+  "category": "literature",
+  "question": "\"İnce Memed\" romanının yazarı kimdir?",
+  "accepted": [
+   "yaşar kemal"
+  ]
+ },
+ {
+  "id": 21,
+  "category": "literature",
+  "question": "Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?",
+  "accepted": [
+   "azrail",
+   "azrâil",
+   "ölüm meleği"
+  ]
+ },
+ {
+  "id": 22,
+  "category": "proverbs_idioms",
+  "question": "\"Damlaya damlaya ...\" atasözünü tamamlayın.",
+  "accepted": [
+   "göl olur"
+  ]
+ },
+ {
+  "id": 23,
+  "category": "proverbs_idioms",
+  "question": "\"Ağaç yaş iken ...\" atasözünü tamamlayın.",
+  "accepted": [
+   "eğilir"
+  ]
+ },
+ {
+  "id": 24,
+  "category": "proverbs_idioms",
+  "question": "\"İşleyen demir ...\" atasözünü tamamlayın.",
+  "accepted": [
+   "pas tutmaz",
+   "paslanmaz"
+  ]
+ },
+ {
+  "id": 25,
+  "category": "proverbs_idioms",
+  "question": "\"Etekleri zil çalmak\" deyimi ne anlama gelir?",
+  "accepted": [
+   "sevin",
+   "mutlu",
+   "neşe"
+  ]
+ },
+ {
+  "id": 26,
+  "category": "proverbs_idioms",
+  "question": "\"Kulak asmamak\" deyimi ne anlama gelir?",
+  "accepted": [
+   "önemseme",
+   "dinleme",
+   "aldırma",
+   "umursama",
+   "dikkate alma"
+  ]
+ },
+ {
+  "id": 27,
+  "category": "language",
+  "question": "Türk alfabesinde kaç harf vardır?",
+  "accepted": [
+   "29",
+   "yirmi dokuz"
+  ]
+ },
+ {
+  "id": 28,
+  "category": "language",
+  "question": "\"Gözlükçüler\" kelimesinin kökü nedir?",
+  "accepted": [
+   "göz"
+  ]
+ },
+ {
+  "id": 29,
+  "category": "customs",
+  "question": "Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?",
+  "accepted": [
+   "hacivat",
+   "hacıvat"
+  ]
+ },
+ {
+  "id": 30,
+  "category": "customs",
+  "question": "Ramazan Bayramı'nın halk arasındaki diğer adı nedir?",
+  "accepted": [
+   "şeker bayramı"
+  ]
+ },
+ {
+  "id": 31,
+  "category": "customs",
+  "question": "Hıdırellez her yıl hangi tarihte kutlanır?",
+  "accepted": [
+   "6 mayıs",
+   "5 mayıs",
+   "5-6 mayıs",
+   "mayıs"
+  ]
+ },
+ {
+  "id": 32,
+  "category": "customs",
+  "question": "Anıtkabir hangi şehirdedir?",
+  "accepted": [
+   "ankara"
+  ]
+ },
+ {
+  "id": 33,
+  "category": "customs",
+  "question": "Türk kahvesinin yanında geleneksel olarak ne ikram edilir?",
+  "accepted": [
+   "su",
+   "lokum"
+  ]
+ }
+]

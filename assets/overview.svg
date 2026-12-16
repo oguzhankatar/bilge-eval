@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Four headline measures; Bilge models in red" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="1279" height="639" rx="14" fill="#FFFFFF" stroke="#E4E4E4"/>
+<path d="M14.5 .5H1265.5a14 14 0 0 1 14 14V10H.5V14.5a14 14 0 0 1 14-14z" fill="#E30A17"/>
+<text x="40.0" y="48.0" font-size="20" fill="#1A1A1A" font-weight="700" text-anchor="start" >Turkish average</text>
+<text x="40.0" y="71.0" font-size="14" fill="#6B6B6B" font-weight="400" text-anchor="start" >13 benchmarks, %</text>
+<line x1="230.0" y1="86.0" x2="230.0" y2="295.0" stroke="#9A9A9A" stroke-width="1"/>
+<path d="M230.0 92.0h326.0a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-326.0z" fill="#B4B4B4"/>
+<text x="220.0" y="106.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3.5-9B</text>
+<text x="568.0" y="106.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >69.8</text>
+<path d="M230.0 121.0h311.9a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-311.9z" fill="#B4B4B4"/>
+<text x="220.0" y="135.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Gemma-2-9B</text>
+<text x="553.9" y="135.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >66.8</text>
+<path d="M230.0 150.0h304.5a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-304.5z" fill="#B4B4B4"/>
+<text x="220.0" y="164.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >GLM-4-9B</text>
+<text x="546.5" y="164.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >65.3</text>
+<path d="M230.0 179.0h303.3a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-303.3z" fill="#E30A17"/>
+<text x="220.0" y="193.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="end" >Bilge-9B</text>
+<text x="545.3" y="193.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="start" >65.0</text>
+<path d="M230.0 208.0h302.8a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-302.8z" fill="#B4B4B4"/>
+<text x="220.0" y="222.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3-8B</text>
+<text x="544.8" y="222.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >64.9</text>
+<path d="M230.0 237.0h282.3a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-282.3z" fill="#B4B4B4"/>
+<text x="220.0" y="251.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Llama-3.1-8B</text>
+<text x="524.3" y="251.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >60.6</text>
+<path d="M230.0 266.0h281.4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-281.4z" fill="#B4B4B4"/>
+<text x="220.0" y="280.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Cosmos-TR-8B</text>
+<text x="523.4" y="280.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >60.4</text>
+<text x="660.0" y="48.0" font-size="20" fill="#1A1A1A" font-weight="700" text-anchor="start" >Tokens per Turkish word</text>
+<text x="660.0" y="71.0" font-size="14" fill="#6B6B6B" font-weight="400" text-anchor="start" >fewer is shorter</text>
+<line x1="850.0" y1="86.0" x2="850.0" y2="295.0" stroke="#9A9A9A" stroke-width="1"/>
+<path d="M850.0 92.0h178.7a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-178.7z" fill="#E30A17"/>
+<text x="840.0" y="106.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="end" >Bilge-9B</text>
+<text x="1040.7" y="106.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="start" >1.41</text>
+<path d="M850.0 121.0h275.4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-275.4z" fill="#B4B4B4"/>
+<text x="840.0" y="135.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Gemma-2-9B</text>
+<text x="1137.4" y="135.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >2.15</text>
+<path d="M850.0 150.0h276.4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-276.4z" fill="#B4B4B4"/>
+<text x="840.0" y="164.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Llama-3.1-8B</text>
+<text x="1138.4" y="164.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >2.16</text>
+<path d="M850.0 179.0h276.4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-276.4z" fill="#B4B4B4"/>
+<text x="840.0" y="193.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Cosmos-TR-8B</text>
+<text x="1138.4" y="193.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >2.16</text>
+<path d="M850.0 208.0h285.8a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-285.8z" fill="#B4B4B4"/>
+<text x="840.0" y="222.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3.5-9B</text>
+<text x="1147.8" y="222.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >2.23</text>
+<path d="M850.0 237.0h325.1a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-325.1z" fill="#B4B4B4"/>
+<text x="840.0" y="251.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >GLM-4-9B</text>
+<text x="1187.1" y="251.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >2.53</text>
+<path d="M850.0 266.0h326.0a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-326.0z" fill="#B4B4B4"/>
+<text x="840.0" y="280.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3-8B</text>
+<text x="1188.0" y="280.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >2.54</text>
+<text x="40.0" y="348.0" font-size="20" fill="#1A1A1A" font-weight="700" text-anchor="start" >Entity names translated correctly</text>
+<text x="40.0" y="371.0" font-size="14" fill="#6B6B6B" font-weight="400" text-anchor="start" >EA-MT, English to Turkish, %</text>
+<line x1="230.0" y1="386.0" x2="230.0" y2="508.0" stroke="#9A9A9A" stroke-width="1"/>
+<path d="M230.0 392.0h326.0a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-326.0z" fill="#E30A17"/>
+<text x="220.0" y="406.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="end" >Bilge-27B-tr</text>
+<text x="568.0" y="406.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="start" >44.1</text>
+<path d="M230.0 421.0h267.8a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-267.8z" fill="#B4B4B4"/>
+<text x="220.0" y="435.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >TranslateGemma-27B</text>
+<text x="509.8" y="435.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >36.4</text>
+<path d="M230.0 450.0h247.7a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-247.7z" fill="#B4B4B4"/>
+<text x="220.0" y="464.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Gemma-3-27B-it</text>
+<text x="489.7" y="464.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >33.7</text>
+<path d="M230.0 479.0h241.7a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-241.7z" fill="#B4B4B4"/>
+<text x="220.0" y="493.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3.5-27B</text>
+<text x="483.7" y="493.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >32.9</text>
+<text x="660.0" y="348.0" font-size="20" fill="#1A1A1A" font-weight="700" text-anchor="start" >Turkish text embedding</text>
+<text x="660.0" y="371.0" font-size="14" fill="#6B6B6B" font-weight="400" text-anchor="start" >mean of five task types (MTEB)</text>
+<line x1="850.0" y1="386.0" x2="850.0" y2="595.0" stroke="#9A9A9A" stroke-width="1"/>
+<path d="M850.0 392.0h326.0a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-326.0z" fill="#B4B4B4"/>
+<text x="840.0" y="406.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3-Emb-4B</text>
+<text x="1188.0" y="406.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >69.6</text>
+<path d="M850.0 421.0h319.7a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-319.7z" fill="#E30A17"/>
+<text x="840.0" y="435.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="end" >Bilge-emb-1B</text>
+<text x="1181.7" y="435.0" font-size="14" fill="#1A1A1A" font-weight="700" text-anchor="start" >68.3</text>
+<path d="M850.0 450.0h315.6a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-315.6z" fill="#B4B4B4"/>
+<text x="840.0" y="464.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >mE5-large-inst</text>
+<text x="1177.6" y="464.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >67.4</text>
+<path d="M850.0 479.0h313.1a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-313.1z" fill="#B4B4B4"/>
+<text x="840.0" y="493.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >TR-E5-large</text>
+<text x="1175.1" y="493.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >66.9</text>
+<path d="M850.0 508.0h305.5a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-305.5z" fill="#B4B4B4"/>
+<text x="840.0" y="522.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >EmbGemma-300M</text>
+<text x="1167.5" y="522.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >65.3</text>
+<path d="M850.0 537.0h296.3a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-296.3z" fill="#B4B4B4"/>
+<text x="840.0" y="551.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >Qwen3-Emb-0.6B</text>
+<text x="1158.3" y="551.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >63.4</text>
+<path d="M850.0 566.0h295.9a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-295.9z" fill="#B4B4B4"/>
+<text x="840.0" y="580.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="end" >BGE-M3</text>
+<text x="1157.9" y="580.0" font-size="14" fill="#1A1A1A" font-weight="400" text-anchor="start" >63.3</text>
+</svg>

@@ -1,0 +1,2 @@
+# COMET-22 scores only; install in an environment of its own.
+unbabel-comet==2.2.7

@@ -1,0 +1,3 @@
+setting,gsm8k_tr_strict,gsm8k_tr_flex,n
+model card (repetition_penalty 1.1),0,0.60652009,1319
+neutral (repetition_penalty 1.0),58.150114,58.150114,1319

@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lrrrrrrrrrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{native Turkish} & \multicolumn{5}{c}{cross-lingual (translated)} & \multicolumn{4}{c}{publisher sets$^\ast$} & \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-10}\cmidrule(lr){11-14}
+model & TrMMLU & INCL & GPIQA & TurBL & GMMLU & Beleb & XNLI & XCOPA & XQuAD & ARC$^\ast$ & HS$^\ast$ & PIQA$^\ast$ & GSM$^\ast$ & avg\\
+\midrule
+Qwen3.5-9B & \textbf{69.6} & \textbf{72.3} & 75.0 & 82.8 & \textbf{66.1} & \textbf{87.2} & 41.6 & 67.0 & 72.5 & \textbf{58.5} & 67.2 & 71.2 & \textbf{76.7} & \textbf{69.8}\\
+Gemma-2-9B & 54.4 & 67.1 & \textbf{77.0} & 91.7 & 60.0 & 84.0 & \textbf{50.3} & 66.8 & 67.8 & 56.0 & 67.7 & 69.4 & 56.6 & 66.8\\
+GLM-4-9B & 55.9 & 69.9 & 67.0 & 88.4 & 60.0 & 82.6 & 48.2 & 63.0 & 71.7 & 49.2 & 66.3 & 66.1 & 60.1 & 65.3\\
+\rowcolor{bilgerow}Bilge-9B & 49.7 & 64.4 & 76.0 & \textbf{95.4} & 55.2 & 74.6 & 42.9 & \textbf{69.4} & 65.2 & 52.5 & \textbf{68.6} & \textbf{73.2} & 58.2 & 65.0\\
+Qwen3-8B & 65.3 & 71.4 & 62.0 & 69.2 & 63.8 & 82.6 & 39.8 & 65.0 & \textbf{73.5} & 51.9 & 60.9 & 64.1 & 74.4 & 64.9\\
+Llama-3.1-8B & 48.6 & 61.8 & 75.0 & 90.4 & 51.5 & 74.9 & 49.6 & 62.8 & 65.5 & 45.6 & 63.9 & 64.6 & 33.3 & 60.6\\
+Cosmos-TR-8B & 43.7 & 57.0 & 68.0 & 93.3 & 51.1 & 77.4 & 47.0 & 66.2 & 63.9 & 46.3 & 51.2 & 68.8 & 50.8 & 60.4\\
+\midrule
+$n$ & 900 & 419 & 100 & 15{,}980 & 14{,}042 & 900 & 2{,}490 & 500 & 1{,}190 & 1{,}172 & 1{,}554 & 1{,}838 & 1{,}319 & \\
+\bottomrule
+\end{tabular}

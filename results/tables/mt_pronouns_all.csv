@@ -1,0 +1,9 @@
+model,items,he,she,they,he_she,none
+bilge_27b_translate,all60,20,36,0,0,4
+bilge_27b_translate,ambiguous57,19,35,0,0,3
+gemma3_27b_it,all60,16,36,0,6,2
+gemma3_27b_it,ambiguous57,15,35,0,6,1
+translategemma_27b,all60,33,22,0,3,2
+translategemma_27b,ambiguous57,32,20,0,3,2
+qwen35_27b,all60,43,14,0,0,3
+qwen35_27b,ambiguous57,42,12,0,0,3

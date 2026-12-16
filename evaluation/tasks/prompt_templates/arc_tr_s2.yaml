@@ -1,0 +1,3 @@
+include: ../arc_tr.yaml
+task: arc_tr_s2
+doc_to_text: "Question: {{query}}\nAnswer:"

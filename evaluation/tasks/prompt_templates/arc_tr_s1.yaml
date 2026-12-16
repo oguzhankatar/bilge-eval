@@ -1,0 +1,2 @@
+include: ../arc_tr.yaml
+task: arc_tr_s1

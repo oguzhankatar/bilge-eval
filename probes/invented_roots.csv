@@ -1,0 +1,1875 @@
+pair,root,group,contrast,correct,incorrect
+0,bavış,harmonic_nonce,plural_vowel_harmony,Bahçedeki bavışlar çok güzeldi.,Bahçedeki bavışler çok güzeldi.
+1,bavış,harmonic_nonce,locative_vowel_harmony,Kedi bavışta uyuyordu.,Kedi bavışte uyuyordu.
+2,bavış,harmonic_nonce,locative_consonant_assimilation,Kedi bavışta uyuyordu.,Kedi bavışda uyuyordu.
+3,bavış,harmonic_nonce,ablative_vowel_harmony,Çocuk bavıştan korkuyordu.,Çocuk bavışten korkuyordu.
+4,bavış,harmonic_nonce,ablative_consonant_assimilation,Çocuk bavıştan korkuyordu.,Çocuk bavışdan korkuyordu.
+5,bavış,harmonic_nonce,accusative_backness,Dün bavışı gördüm.,Dün bavışi gördüm.
+6,bavış,harmonic_nonce,accusative_rounding,Dün bavışı gördüm.,Dün bavışu gördüm.
+7,befes,harmonic_nonce,plural_vowel_harmony,Bahçedeki befesler çok güzeldi.,Bahçedeki befeslar çok güzeldi.
+8,befes,harmonic_nonce,locative_vowel_harmony,Kedi befeste uyuyordu.,Kedi befesta uyuyordu.
+9,befes,harmonic_nonce,locative_consonant_assimilation,Kedi befeste uyuyordu.,Kedi befesde uyuyordu.
+10,befes,harmonic_nonce,ablative_vowel_harmony,Çocuk befesten korkuyordu.,Çocuk befestan korkuyordu.
+11,befes,harmonic_nonce,ablative_consonant_assimilation,Çocuk befesten korkuyordu.,Çocuk befesden korkuyordu.
+12,befes,harmonic_nonce,accusative_backness,Dün befesi gördüm.,Dün befesı gördüm.
+13,befes,harmonic_nonce,accusative_rounding,Dün befesi gördüm.,Dün befesü gördüm.
+14,behin,harmonic_nonce,plural_vowel_harmony,Bahçedeki behinler çok güzeldi.,Bahçedeki behinlar çok güzeldi.
+15,behin,harmonic_nonce,locative_vowel_harmony,Kedi behinde uyuyordu.,Kedi behinda uyuyordu.
+16,behin,harmonic_nonce,locative_consonant_assimilation,Kedi behinde uyuyordu.,Kedi behinte uyuyordu.
+17,behin,harmonic_nonce,ablative_vowel_harmony,Çocuk behinden korkuyordu.,Çocuk behindan korkuyordu.
+18,behin,harmonic_nonce,ablative_consonant_assimilation,Çocuk behinden korkuyordu.,Çocuk behinten korkuyordu.
+19,behin,harmonic_nonce,accusative_backness,Dün behini gördüm.,Dün behinı gördüm.
+20,behin,harmonic_nonce,accusative_rounding,Dün behini gördüm.,Dün behinü gördüm.
+21,bubuş,harmonic_nonce,plural_vowel_harmony,Bahçedeki bubuşlar çok güzeldi.,Bahçedeki bubuşler çok güzeldi.
+22,bubuş,harmonic_nonce,locative_vowel_harmony,Kedi bubuşta uyuyordu.,Kedi bubuşte uyuyordu.
+23,bubuş,harmonic_nonce,locative_consonant_assimilation,Kedi bubuşta uyuyordu.,Kedi bubuşda uyuyordu.
+24,bubuş,harmonic_nonce,ablative_vowel_harmony,Çocuk bubuştan korkuyordu.,Çocuk bubuşten korkuyordu.
+25,bubuş,harmonic_nonce,ablative_consonant_assimilation,Çocuk bubuştan korkuyordu.,Çocuk bubuşdan korkuyordu.
+26,bubuş,harmonic_nonce,accusative_backness,Dün bubuşu gördüm.,Dün bubuşü gördüm.
+27,bubuş,harmonic_nonce,accusative_rounding,Dün bubuşu gördüm.,Dün bubuşı gördüm.
+28,busar,harmonic_nonce,plural_vowel_harmony,Bahçedeki busarlar çok güzeldi.,Bahçedeki busarler çok güzeldi.
+29,busar,harmonic_nonce,locative_vowel_harmony,Kedi busarda uyuyordu.,Kedi busarde uyuyordu.
+30,busar,harmonic_nonce,locative_consonant_assimilation,Kedi busarda uyuyordu.,Kedi busarta uyuyordu.
+31,busar,harmonic_nonce,ablative_vowel_harmony,Çocuk busardan korkuyordu.,Çocuk busarden korkuyordu.
+32,busar,harmonic_nonce,ablative_consonant_assimilation,Çocuk busardan korkuyordu.,Çocuk busartan korkuyordu.
+33,busar,harmonic_nonce,accusative_backness,Dün busarı gördüm.,Dün busari gördüm.
+34,busar,harmonic_nonce,accusative_rounding,Dün busarı gördüm.,Dün busaru gördüm.
+35,büfün,harmonic_nonce,plural_vowel_harmony,Bahçedeki büfünler çok güzeldi.,Bahçedeki büfünlar çok güzeldi.
+36,büfün,harmonic_nonce,locative_vowel_harmony,Kedi büfünde uyuyordu.,Kedi büfünda uyuyordu.
+37,büfün,harmonic_nonce,locative_consonant_assimilation,Kedi büfünde uyuyordu.,Kedi büfünte uyuyordu.
+38,büfün,harmonic_nonce,ablative_vowel_harmony,Çocuk büfünden korkuyordu.,Çocuk büfündan korkuyordu.
+39,büfün,harmonic_nonce,ablative_consonant_assimilation,Çocuk büfünden korkuyordu.,Çocuk büfünten korkuyordu.
+40,büfün,harmonic_nonce,accusative_backness,Dün büfünü gördüm.,Dün büfünu gördüm.
+41,büfün,harmonic_nonce,accusative_rounding,Dün büfünü gördüm.,Dün büfüni gördüm.
+42,bıda,harmonic_nonce,plural_vowel_harmony,Bahçedeki bıdalar çok güzeldi.,Bahçedeki bıdaler çok güzeldi.
+43,bıda,harmonic_nonce,locative_vowel_harmony,Kedi bıdada uyuyordu.,Kedi bıdade uyuyordu.
+44,bıda,harmonic_nonce,locative_consonant_assimilation,Kedi bıdada uyuyordu.,Kedi bıdata uyuyordu.
+45,bıda,harmonic_nonce,ablative_vowel_harmony,Çocuk bıdadan korkuyordu.,Çocuk bıdaden korkuyordu.
+46,bıda,harmonic_nonce,ablative_consonant_assimilation,Çocuk bıdadan korkuyordu.,Çocuk bıdatan korkuyordu.
+47,bıda,harmonic_nonce,accusative_backness,Dün bıdayı gördüm.,Dün bıdayi gördüm.
+48,bıda,harmonic_nonce,accusative_rounding,Dün bıdayı gördüm.,Dün bıdayu gördüm.
+49,cafar,harmonic_nonce,plural_vowel_harmony,Bahçedeki cafarlar çok güzeldi.,Bahçedeki cafarler çok güzeldi.
+50,cafar,harmonic_nonce,locative_vowel_harmony,Kedi cafarda uyuyordu.,Kedi cafarde uyuyordu.
+51,cafar,harmonic_nonce,locative_consonant_assimilation,Kedi cafarda uyuyordu.,Kedi cafarta uyuyordu.
+52,cafar,harmonic_nonce,ablative_vowel_harmony,Çocuk cafardan korkuyordu.,Çocuk cafarden korkuyordu.
+53,cafar,harmonic_nonce,ablative_consonant_assimilation,Çocuk cafardan korkuyordu.,Çocuk cafartan korkuyordu.
+54,cafar,harmonic_nonce,accusative_backness,Dün cafarı gördüm.,Dün cafari gördüm.
+55,cafar,harmonic_nonce,accusative_rounding,Dün cafarı gördüm.,Dün cafaru gördüm.
+56,copay,harmonic_nonce,plural_vowel_harmony,Bahçedeki copaylar çok güzeldi.,Bahçedeki copayler çok güzeldi.
+57,copay,harmonic_nonce,locative_vowel_harmony,Kedi copayda uyuyordu.,Kedi copayde uyuyordu.
+58,copay,harmonic_nonce,locative_consonant_assimilation,Kedi copayda uyuyordu.,Kedi copayta uyuyordu.
+59,copay,harmonic_nonce,ablative_vowel_harmony,Çocuk copaydan korkuyordu.,Çocuk copayden korkuyordu.
+60,copay,harmonic_nonce,ablative_consonant_assimilation,Çocuk copaydan korkuyordu.,Çocuk copaytan korkuyordu.
+61,copay,harmonic_nonce,accusative_backness,Dün copayı gördüm.,Dün copayi gördüm.
+62,copay,harmonic_nonce,accusative_rounding,Dün copayı gördüm.,Dün copayu gördüm.
+63,cuzu,harmonic_nonce,plural_vowel_harmony,Bahçedeki cuzular çok güzeldi.,Bahçedeki cuzuler çok güzeldi.
+64,cuzu,harmonic_nonce,locative_vowel_harmony,Kedi cuzuda uyuyordu.,Kedi cuzude uyuyordu.
+65,cuzu,harmonic_nonce,locative_consonant_assimilation,Kedi cuzuda uyuyordu.,Kedi cuzuta uyuyordu.
+66,cuzu,harmonic_nonce,ablative_vowel_harmony,Çocuk cuzudan korkuyordu.,Çocuk cuzuden korkuyordu.
+67,cuzu,harmonic_nonce,ablative_consonant_assimilation,Çocuk cuzudan korkuyordu.,Çocuk cuzutan korkuyordu.
+68,cuzu,harmonic_nonce,accusative_backness,Dün cuzuyu gördüm.,Dün cuzuyü gördüm.
+69,cuzu,harmonic_nonce,accusative_rounding,Dün cuzuyu gördüm.,Dün cuzuyı gördüm.
+70,cömeh,harmonic_nonce,plural_vowel_harmony,Bahçedeki cömehler çok güzeldi.,Bahçedeki cömehlar çok güzeldi.
+71,cömeh,harmonic_nonce,locative_vowel_harmony,Kedi cömehte uyuyordu.,Kedi cömehta uyuyordu.
+72,cömeh,harmonic_nonce,locative_consonant_assimilation,Kedi cömehte uyuyordu.,Kedi cömehde uyuyordu.
+73,cömeh,harmonic_nonce,ablative_vowel_harmony,Çocuk cömehten korkuyordu.,Çocuk cömehtan korkuyordu.
+74,cömeh,harmonic_nonce,ablative_consonant_assimilation,Çocuk cömehten korkuyordu.,Çocuk cömehden korkuyordu.
+75,cömeh,harmonic_nonce,accusative_backness,Dün cömehi gördüm.,Dün cömehı gördüm.
+76,cömeh,harmonic_nonce,accusative_rounding,Dün cömehi gördüm.,Dün cömehü gördüm.
+77,cüzes,harmonic_nonce,plural_vowel_harmony,Bahçedeki cüzesler çok güzeldi.,Bahçedeki cüzeslar çok güzeldi.
+78,cüzes,harmonic_nonce,locative_vowel_harmony,Kedi cüzeste uyuyordu.,Kedi cüzesta uyuyordu.
+79,cüzes,harmonic_nonce,locative_consonant_assimilation,Kedi cüzeste uyuyordu.,Kedi cüzesde uyuyordu.
+80,cüzes,harmonic_nonce,ablative_vowel_harmony,Çocuk cüzesten korkuyordu.,Çocuk cüzestan korkuyordu.
+81,cüzes,harmonic_nonce,ablative_consonant_assimilation,Çocuk cüzesten korkuyordu.,Çocuk cüzesden korkuyordu.
+82,cüzes,harmonic_nonce,accusative_backness,Dün cüzesi gördüm.,Dün cüzesı gördüm.
+83,cüzes,harmonic_nonce,accusative_rounding,Dün cüzesi gördüm.,Dün cüzesü gördüm.
+84,cıba,harmonic_nonce,plural_vowel_harmony,Bahçedeki cıbalar çok güzeldi.,Bahçedeki cıbaler çok güzeldi.
+85,cıba,harmonic_nonce,locative_vowel_harmony,Kedi cıbada uyuyordu.,Kedi cıbade uyuyordu.
+86,cıba,harmonic_nonce,locative_consonant_assimilation,Kedi cıbada uyuyordu.,Kedi cıbata uyuyordu.
+87,cıba,harmonic_nonce,ablative_vowel_harmony,Çocuk cıbadan korkuyordu.,Çocuk cıbaden korkuyordu.
+88,cıba,harmonic_nonce,ablative_consonant_assimilation,Çocuk cıbadan korkuyordu.,Çocuk cıbatan korkuyordu.
+89,cıba,harmonic_nonce,accusative_backness,Dün cıbayı gördüm.,Dün cıbayi gördüm.
+90,cıba,harmonic_nonce,accusative_rounding,Dün cıbayı gördüm.,Dün cıbayu gördüm.
+91,daçaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki daçaflar çok güzeldi.,Bahçedeki daçafler çok güzeldi.
+92,daçaf,harmonic_nonce,locative_vowel_harmony,Kedi daçafta uyuyordu.,Kedi daçafte uyuyordu.
+93,daçaf,harmonic_nonce,locative_consonant_assimilation,Kedi daçafta uyuyordu.,Kedi daçafda uyuyordu.
+94,daçaf,harmonic_nonce,ablative_vowel_harmony,Çocuk daçaftan korkuyordu.,Çocuk daçaften korkuyordu.
+95,daçaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk daçaftan korkuyordu.,Çocuk daçafdan korkuyordu.
+96,daçaf,harmonic_nonce,accusative_backness,Dün daçafı gördüm.,Dün daçafi gördüm.
+97,daçaf,harmonic_nonce,accusative_rounding,Dün daçafı gördüm.,Dün daçafu gördüm.
+98,difi,harmonic_nonce,plural_vowel_harmony,Bahçedeki difiler çok güzeldi.,Bahçedeki difilar çok güzeldi.
+99,difi,harmonic_nonce,locative_vowel_harmony,Kedi difide uyuyordu.,Kedi difida uyuyordu.
+100,difi,harmonic_nonce,locative_consonant_assimilation,Kedi difide uyuyordu.,Kedi difite uyuyordu.
+101,difi,harmonic_nonce,ablative_vowel_harmony,Çocuk difiden korkuyordu.,Çocuk difidan korkuyordu.
+102,difi,harmonic_nonce,ablative_consonant_assimilation,Çocuk difiden korkuyordu.,Çocuk difiten korkuyordu.
+103,difi,harmonic_nonce,accusative_backness,Dün difiyi gördüm.,Dün difiyı gördüm.
+104,difi,harmonic_nonce,accusative_rounding,Dün difiyi gördüm.,Dün difiyü gördüm.
+105,doruh,harmonic_nonce,plural_vowel_harmony,Bahçedeki doruhlar çok güzeldi.,Bahçedeki doruhler çok güzeldi.
+106,doruh,harmonic_nonce,locative_vowel_harmony,Kedi doruhta uyuyordu.,Kedi doruhte uyuyordu.
+107,doruh,harmonic_nonce,locative_consonant_assimilation,Kedi doruhta uyuyordu.,Kedi doruhda uyuyordu.
+108,doruh,harmonic_nonce,ablative_vowel_harmony,Çocuk doruhtan korkuyordu.,Çocuk doruhten korkuyordu.
+109,doruh,harmonic_nonce,ablative_consonant_assimilation,Çocuk doruhtan korkuyordu.,Çocuk doruhdan korkuyordu.
+110,doruh,harmonic_nonce,accusative_backness,Dün doruhu gördüm.,Dün doruhü gördüm.
+111,doruh,harmonic_nonce,accusative_rounding,Dün doruhu gördüm.,Dün doruhı gördüm.
+112,döcüh,harmonic_nonce,plural_vowel_harmony,Bahçedeki döcühler çok güzeldi.,Bahçedeki döcühlar çok güzeldi.
+113,döcüh,harmonic_nonce,locative_vowel_harmony,Kedi döcühte uyuyordu.,Kedi döcühta uyuyordu.
+114,döcüh,harmonic_nonce,locative_consonant_assimilation,Kedi döcühte uyuyordu.,Kedi döcühde uyuyordu.
+115,döcüh,harmonic_nonce,ablative_vowel_harmony,Çocuk döcühten korkuyordu.,Çocuk döcühtan korkuyordu.
+116,döcüh,harmonic_nonce,ablative_consonant_assimilation,Çocuk döcühten korkuyordu.,Çocuk döcühden korkuyordu.
+117,döcüh,harmonic_nonce,accusative_backness,Dün döcühü gördüm.,Dün döcühu gördüm.
+118,döcüh,harmonic_nonce,accusative_rounding,Dün döcühü gördüm.,Dün döcühi gördüm.
+119,döçüş,harmonic_nonce,plural_vowel_harmony,Bahçedeki döçüşler çok güzeldi.,Bahçedeki döçüşlar çok güzeldi.
+120,döçüş,harmonic_nonce,locative_vowel_harmony,Kedi döçüşte uyuyordu.,Kedi döçüşta uyuyordu.
+121,döçüş,harmonic_nonce,locative_consonant_assimilation,Kedi döçüşte uyuyordu.,Kedi döçüşde uyuyordu.
+122,döçüş,harmonic_nonce,ablative_vowel_harmony,Çocuk döçüşten korkuyordu.,Çocuk döçüştan korkuyordu.
+123,döçüş,harmonic_nonce,ablative_consonant_assimilation,Çocuk döçüşten korkuyordu.,Çocuk döçüşden korkuyordu.
+124,döçüş,harmonic_nonce,accusative_backness,Dün döçüşü gördüm.,Dün döçüşu gördüm.
+125,döçüş,harmonic_nonce,accusative_rounding,Dün döçüşü gördüm.,Dün döçüşi gördüm.
+126,dühes,harmonic_nonce,plural_vowel_harmony,Bahçedeki dühesler çok güzeldi.,Bahçedeki düheslar çok güzeldi.
+127,dühes,harmonic_nonce,locative_vowel_harmony,Kedi düheste uyuyordu.,Kedi dühesta uyuyordu.
+128,dühes,harmonic_nonce,locative_consonant_assimilation,Kedi düheste uyuyordu.,Kedi dühesde uyuyordu.
+129,dühes,harmonic_nonce,ablative_vowel_harmony,Çocuk dühesten korkuyordu.,Çocuk dühestan korkuyordu.
+130,dühes,harmonic_nonce,ablative_consonant_assimilation,Çocuk dühesten korkuyordu.,Çocuk dühesden korkuyordu.
+131,dühes,harmonic_nonce,accusative_backness,Dün dühesi gördüm.,Dün dühesı gördüm.
+132,dühes,harmonic_nonce,accusative_rounding,Dün dühesi gördüm.,Dün dühesü gördüm.
+133,düpen,harmonic_nonce,plural_vowel_harmony,Bahçedeki düpenler çok güzeldi.,Bahçedeki düpenlar çok güzeldi.
+134,düpen,harmonic_nonce,locative_vowel_harmony,Kedi düpende uyuyordu.,Kedi düpenda uyuyordu.
+135,düpen,harmonic_nonce,locative_consonant_assimilation,Kedi düpende uyuyordu.,Kedi düpente uyuyordu.
+136,düpen,harmonic_nonce,ablative_vowel_harmony,Çocuk düpenden korkuyordu.,Çocuk düpendan korkuyordu.
+137,düpen,harmonic_nonce,ablative_consonant_assimilation,Çocuk düpenden korkuyordu.,Çocuk düpenten korkuyordu.
+138,düpen,harmonic_nonce,accusative_backness,Dün düpeni gördüm.,Dün düpenı gördüm.
+139,düpen,harmonic_nonce,accusative_rounding,Dün düpeni gördüm.,Dün düpenü gördüm.
+140,dınas,harmonic_nonce,plural_vowel_harmony,Bahçedeki dınaslar çok güzeldi.,Bahçedeki dınasler çok güzeldi.
+141,dınas,harmonic_nonce,locative_vowel_harmony,Kedi dınasta uyuyordu.,Kedi dınaste uyuyordu.
+142,dınas,harmonic_nonce,locative_consonant_assimilation,Kedi dınasta uyuyordu.,Kedi dınasda uyuyordu.
+143,dınas,harmonic_nonce,ablative_vowel_harmony,Çocuk dınastan korkuyordu.,Çocuk dınasten korkuyordu.
+144,dınas,harmonic_nonce,ablative_consonant_assimilation,Çocuk dınastan korkuyordu.,Çocuk dınasdan korkuyordu.
+145,dınas,harmonic_nonce,accusative_backness,Dün dınası gördüm.,Dün dınasi gördüm.
+146,dınas,harmonic_nonce,accusative_rounding,Dün dınası gördüm.,Dün dınasu gördüm.
+147,feges,harmonic_nonce,plural_vowel_harmony,Bahçedeki fegesler çok güzeldi.,Bahçedeki fegeslar çok güzeldi.
+148,feges,harmonic_nonce,locative_vowel_harmony,Kedi fegeste uyuyordu.,Kedi fegesta uyuyordu.
+149,feges,harmonic_nonce,locative_consonant_assimilation,Kedi fegeste uyuyordu.,Kedi fegesde uyuyordu.
+150,feges,harmonic_nonce,ablative_vowel_harmony,Çocuk fegesten korkuyordu.,Çocuk fegestan korkuyordu.
+151,feges,harmonic_nonce,ablative_consonant_assimilation,Çocuk fegesten korkuyordu.,Çocuk fegesden korkuyordu.
+152,feges,harmonic_nonce,accusative_backness,Dün fegesi gördüm.,Dün fegesı gördüm.
+153,feges,harmonic_nonce,accusative_rounding,Dün fegesi gördüm.,Dün fegesü gördüm.
+154,fesis,harmonic_nonce,plural_vowel_harmony,Bahçedeki fesisler çok güzeldi.,Bahçedeki fesislar çok güzeldi.
+155,fesis,harmonic_nonce,locative_vowel_harmony,Kedi fesiste uyuyordu.,Kedi fesista uyuyordu.
+156,fesis,harmonic_nonce,locative_consonant_assimilation,Kedi fesiste uyuyordu.,Kedi fesisde uyuyordu.
+157,fesis,harmonic_nonce,ablative_vowel_harmony,Çocuk fesisten korkuyordu.,Çocuk fesistan korkuyordu.
+158,fesis,harmonic_nonce,ablative_consonant_assimilation,Çocuk fesisten korkuyordu.,Çocuk fesisden korkuyordu.
+159,fesis,harmonic_nonce,accusative_backness,Dün fesisi gördüm.,Dün fesisı gördüm.
+160,fesis,harmonic_nonce,accusative_rounding,Dün fesisi gördüm.,Dün fesisü gördüm.
+161,fipe,harmonic_nonce,plural_vowel_harmony,Bahçedeki fipeler çok güzeldi.,Bahçedeki fipelar çok güzeldi.
+162,fipe,harmonic_nonce,locative_vowel_harmony,Kedi fipede uyuyordu.,Kedi fipeda uyuyordu.
+163,fipe,harmonic_nonce,locative_consonant_assimilation,Kedi fipede uyuyordu.,Kedi fipete uyuyordu.
+164,fipe,harmonic_nonce,ablative_vowel_harmony,Çocuk fipeden korkuyordu.,Çocuk fipedan korkuyordu.
+165,fipe,harmonic_nonce,ablative_consonant_assimilation,Çocuk fipeden korkuyordu.,Çocuk fipeten korkuyordu.
+166,fipe,harmonic_nonce,accusative_backness,Dün fipeyi gördüm.,Dün fipeyı gördüm.
+167,fipe,harmonic_nonce,accusative_rounding,Dün fipeyi gördüm.,Dün fipeyü gördüm.
+168,fuvuş,harmonic_nonce,plural_vowel_harmony,Bahçedeki fuvuşlar çok güzeldi.,Bahçedeki fuvuşler çok güzeldi.
+169,fuvuş,harmonic_nonce,locative_vowel_harmony,Kedi fuvuşta uyuyordu.,Kedi fuvuşte uyuyordu.
+170,fuvuş,harmonic_nonce,locative_consonant_assimilation,Kedi fuvuşta uyuyordu.,Kedi fuvuşda uyuyordu.
+171,fuvuş,harmonic_nonce,ablative_vowel_harmony,Çocuk fuvuştan korkuyordu.,Çocuk fuvuşten korkuyordu.
+172,fuvuş,harmonic_nonce,ablative_consonant_assimilation,Çocuk fuvuştan korkuyordu.,Çocuk fuvuşdan korkuyordu.
+173,fuvuş,harmonic_nonce,accusative_backness,Dün fuvuşu gördüm.,Dün fuvuşü gördüm.
+174,fuvuş,harmonic_nonce,accusative_rounding,Dün fuvuşu gördüm.,Dün fuvuşı gördüm.
+175,fıbah,harmonic_nonce,plural_vowel_harmony,Bahçedeki fıbahlar çok güzeldi.,Bahçedeki fıbahler çok güzeldi.
+176,fıbah,harmonic_nonce,locative_vowel_harmony,Kedi fıbahta uyuyordu.,Kedi fıbahte uyuyordu.
+177,fıbah,harmonic_nonce,locative_consonant_assimilation,Kedi fıbahta uyuyordu.,Kedi fıbahda uyuyordu.
+178,fıbah,harmonic_nonce,ablative_vowel_harmony,Çocuk fıbahtan korkuyordu.,Çocuk fıbahten korkuyordu.
+179,fıbah,harmonic_nonce,ablative_consonant_assimilation,Çocuk fıbahtan korkuyordu.,Çocuk fıbahdan korkuyordu.
+180,fıbah,harmonic_nonce,accusative_backness,Dün fıbahı gördüm.,Dün fıbahi gördüm.
+181,fıbah,harmonic_nonce,accusative_rounding,Dün fıbahı gördüm.,Dün fıbahu gördüm.
+182,gövüz,harmonic_nonce,plural_vowel_harmony,Bahçedeki gövüzler çok güzeldi.,Bahçedeki gövüzlar çok güzeldi.
+183,gövüz,harmonic_nonce,locative_vowel_harmony,Kedi gövüzde uyuyordu.,Kedi gövüzda uyuyordu.
+184,gövüz,harmonic_nonce,locative_consonant_assimilation,Kedi gövüzde uyuyordu.,Kedi gövüzte uyuyordu.
+185,gövüz,harmonic_nonce,ablative_vowel_harmony,Çocuk gövüzden korkuyordu.,Çocuk gövüzdan korkuyordu.
+186,gövüz,harmonic_nonce,ablative_consonant_assimilation,Çocuk gövüzden korkuyordu.,Çocuk gövüzten korkuyordu.
+187,gövüz,harmonic_nonce,accusative_backness,Dün gövüzü gördüm.,Dün gövüzu gördüm.
+188,gövüz,harmonic_nonce,accusative_rounding,Dün gövüzü gördüm.,Dün gövüzi gördüm.
+189,habaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki habaflar çok güzeldi.,Bahçedeki habafler çok güzeldi.
+190,habaf,harmonic_nonce,locative_vowel_harmony,Kedi habafta uyuyordu.,Kedi habafte uyuyordu.
+191,habaf,harmonic_nonce,locative_consonant_assimilation,Kedi habafta uyuyordu.,Kedi habafda uyuyordu.
+192,habaf,harmonic_nonce,ablative_vowel_harmony,Çocuk habaftan korkuyordu.,Çocuk habaften korkuyordu.
+193,habaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk habaftan korkuyordu.,Çocuk habafdan korkuyordu.
+194,habaf,harmonic_nonce,accusative_backness,Dün habafı gördüm.,Dün habafi gördüm.
+195,habaf,harmonic_nonce,accusative_rounding,Dün habafı gördüm.,Dün habafu gördüm.
+196,haçah,harmonic_nonce,plural_vowel_harmony,Bahçedeki haçahlar çok güzeldi.,Bahçedeki haçahler çok güzeldi.
+197,haçah,harmonic_nonce,locative_vowel_harmony,Kedi haçahta uyuyordu.,Kedi haçahte uyuyordu.
+198,haçah,harmonic_nonce,locative_consonant_assimilation,Kedi haçahta uyuyordu.,Kedi haçahda uyuyordu.
+199,haçah,harmonic_nonce,ablative_vowel_harmony,Çocuk haçahtan korkuyordu.,Çocuk haçahten korkuyordu.
+200,haçah,harmonic_nonce,ablative_consonant_assimilation,Çocuk haçahtan korkuyordu.,Çocuk haçahdan korkuyordu.
+201,haçah,harmonic_nonce,accusative_backness,Dün haçahı gördüm.,Dün haçahi gördüm.
+202,haçah,harmonic_nonce,accusative_rounding,Dün haçahı gördüm.,Dün haçahu gördüm.
+203,heşiz,harmonic_nonce,plural_vowel_harmony,Bahçedeki heşizler çok güzeldi.,Bahçedeki heşizlar çok güzeldi.
+204,heşiz,harmonic_nonce,locative_vowel_harmony,Kedi heşizde uyuyordu.,Kedi heşizda uyuyordu.
+205,heşiz,harmonic_nonce,locative_consonant_assimilation,Kedi heşizde uyuyordu.,Kedi heşizte uyuyordu.
+206,heşiz,harmonic_nonce,ablative_vowel_harmony,Çocuk heşizden korkuyordu.,Çocuk heşizdan korkuyordu.
+207,heşiz,harmonic_nonce,ablative_consonant_assimilation,Çocuk heşizden korkuyordu.,Çocuk heşizten korkuyordu.
+208,heşiz,harmonic_nonce,accusative_backness,Dün heşizi gördüm.,Dün heşizı gördüm.
+209,heşiz,harmonic_nonce,accusative_rounding,Dün heşizi gördüm.,Dün heşizü gördüm.
+210,hömü,harmonic_nonce,plural_vowel_harmony,Bahçedeki hömüler çok güzeldi.,Bahçedeki hömülar çok güzeldi.
+211,hömü,harmonic_nonce,locative_vowel_harmony,Kedi hömüde uyuyordu.,Kedi hömüda uyuyordu.
+212,hömü,harmonic_nonce,locative_consonant_assimilation,Kedi hömüde uyuyordu.,Kedi hömüte uyuyordu.
+213,hömü,harmonic_nonce,ablative_vowel_harmony,Çocuk hömüden korkuyordu.,Çocuk hömüdan korkuyordu.
+214,hömü,harmonic_nonce,ablative_consonant_assimilation,Çocuk hömüden korkuyordu.,Çocuk hömüten korkuyordu.
+215,hömü,harmonic_nonce,accusative_backness,Dün hömüyü gördüm.,Dün hömüyu gördüm.
+216,hömü,harmonic_nonce,accusative_rounding,Dün hömüyü gördüm.,Dün hömüyi gördüm.
+217,höyüş,harmonic_nonce,plural_vowel_harmony,Bahçedeki höyüşler çok güzeldi.,Bahçedeki höyüşlar çok güzeldi.
+218,höyüş,harmonic_nonce,locative_vowel_harmony,Kedi höyüşte uyuyordu.,Kedi höyüşta uyuyordu.
+219,höyüş,harmonic_nonce,locative_consonant_assimilation,Kedi höyüşte uyuyordu.,Kedi höyüşde uyuyordu.
+220,höyüş,harmonic_nonce,ablative_vowel_harmony,Çocuk höyüşten korkuyordu.,Çocuk höyüştan korkuyordu.
+221,höyüş,harmonic_nonce,ablative_consonant_assimilation,Çocuk höyüşten korkuyordu.,Çocuk höyüşden korkuyordu.
+222,höyüş,harmonic_nonce,accusative_backness,Dün höyüşü gördüm.,Dün höyüşu gördüm.
+223,höyüş,harmonic_nonce,accusative_rounding,Dün höyüşü gördüm.,Dün höyüşi gördüm.
+224,hıhıy,harmonic_nonce,plural_vowel_harmony,Bahçedeki hıhıylar çok güzeldi.,Bahçedeki hıhıyler çok güzeldi.
+225,hıhıy,harmonic_nonce,locative_vowel_harmony,Kedi hıhıyda uyuyordu.,Kedi hıhıyde uyuyordu.
+226,hıhıy,harmonic_nonce,locative_consonant_assimilation,Kedi hıhıyda uyuyordu.,Kedi hıhıyta uyuyordu.
+227,hıhıy,harmonic_nonce,ablative_vowel_harmony,Çocuk hıhıydan korkuyordu.,Çocuk hıhıyden korkuyordu.
+228,hıhıy,harmonic_nonce,ablative_consonant_assimilation,Çocuk hıhıydan korkuyordu.,Çocuk hıhıytan korkuyordu.
+229,hıhıy,harmonic_nonce,accusative_backness,Dün hıhıyı gördüm.,Dün hıhıyi gördüm.
+230,hıhıy,harmonic_nonce,accusative_rounding,Dün hıhıyı gördüm.,Dün hıhıyu gördüm.
+231,hımaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki hımaflar çok güzeldi.,Bahçedeki hımafler çok güzeldi.
+232,hımaf,harmonic_nonce,locative_vowel_harmony,Kedi hımafta uyuyordu.,Kedi hımafte uyuyordu.
+233,hımaf,harmonic_nonce,locative_consonant_assimilation,Kedi hımafta uyuyordu.,Kedi hımafda uyuyordu.
+234,hımaf,harmonic_nonce,ablative_vowel_harmony,Çocuk hımaftan korkuyordu.,Çocuk hımaften korkuyordu.
+235,hımaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk hımaftan korkuyordu.,Çocuk hımafdan korkuyordu.
+236,hımaf,harmonic_nonce,accusative_backness,Dün hımafı gördüm.,Dün hımafi gördüm.
+237,hımaf,harmonic_nonce,accusative_rounding,Dün hımafı gördüm.,Dün hımafu gördüm.
+238,hıvaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki hıvaflar çok güzeldi.,Bahçedeki hıvafler çok güzeldi.
+239,hıvaf,harmonic_nonce,locative_vowel_harmony,Kedi hıvafta uyuyordu.,Kedi hıvafte uyuyordu.
+240,hıvaf,harmonic_nonce,locative_consonant_assimilation,Kedi hıvafta uyuyordu.,Kedi hıvafda uyuyordu.
+241,hıvaf,harmonic_nonce,ablative_vowel_harmony,Çocuk hıvaftan korkuyordu.,Çocuk hıvaften korkuyordu.
+242,hıvaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk hıvaftan korkuyordu.,Çocuk hıvafdan korkuyordu.
+243,hıvaf,harmonic_nonce,accusative_backness,Dün hıvafı gördüm.,Dün hıvafi gördüm.
+244,hıvaf,harmonic_nonce,accusative_rounding,Dün hıvafı gördüm.,Dün hıvafu gördüm.
+245,hışıy,harmonic_nonce,plural_vowel_harmony,Bahçedeki hışıylar çok güzeldi.,Bahçedeki hışıyler çok güzeldi.
+246,hışıy,harmonic_nonce,locative_vowel_harmony,Kedi hışıyda uyuyordu.,Kedi hışıyde uyuyordu.
+247,hışıy,harmonic_nonce,locative_consonant_assimilation,Kedi hışıyda uyuyordu.,Kedi hışıyta uyuyordu.
+248,hışıy,harmonic_nonce,ablative_vowel_harmony,Çocuk hışıydan korkuyordu.,Çocuk hışıyden korkuyordu.
+249,hışıy,harmonic_nonce,ablative_consonant_assimilation,Çocuk hışıydan korkuyordu.,Çocuk hışıytan korkuyordu.
+250,hışıy,harmonic_nonce,accusative_backness,Dün hışıyı gördüm.,Dün hışıyi gördüm.
+251,hışıy,harmonic_nonce,accusative_rounding,Dün hışıyı gördüm.,Dün hışıyu gördüm.
+252,kasah,harmonic_nonce,plural_vowel_harmony,Bahçedeki kasahlar çok güzeldi.,Bahçedeki kasahler çok güzeldi.
+253,kasah,harmonic_nonce,locative_vowel_harmony,Kedi kasahta uyuyordu.,Kedi kasahte uyuyordu.
+254,kasah,harmonic_nonce,locative_consonant_assimilation,Kedi kasahta uyuyordu.,Kedi kasahda uyuyordu.
+255,kasah,harmonic_nonce,ablative_vowel_harmony,Çocuk kasahtan korkuyordu.,Çocuk kasahten korkuyordu.
+256,kasah,harmonic_nonce,ablative_consonant_assimilation,Çocuk kasahtan korkuyordu.,Çocuk kasahdan korkuyordu.
+257,kasah,harmonic_nonce,accusative_backness,Dün kasahı gördüm.,Dün kasahi gördüm.
+258,kasah,harmonic_nonce,accusative_rounding,Dün kasahı gördüm.,Dün kasahu gördüm.
+259,kefih,harmonic_nonce,plural_vowel_harmony,Bahçedeki kefihler çok güzeldi.,Bahçedeki kefihlar çok güzeldi.
+260,kefih,harmonic_nonce,locative_vowel_harmony,Kedi kefihte uyuyordu.,Kedi kefihta uyuyordu.
+261,kefih,harmonic_nonce,locative_consonant_assimilation,Kedi kefihte uyuyordu.,Kedi kefihde uyuyordu.
+262,kefih,harmonic_nonce,ablative_vowel_harmony,Çocuk kefihten korkuyordu.,Çocuk kefihtan korkuyordu.
+263,kefih,harmonic_nonce,ablative_consonant_assimilation,Çocuk kefihten korkuyordu.,Çocuk kefihden korkuyordu.
+264,kefih,harmonic_nonce,accusative_backness,Dün kefihi gördüm.,Dün kefihı gördüm.
+265,kefih,harmonic_nonce,accusative_rounding,Dün kefihi gördüm.,Dün kefihü gördüm.
+266,kici,harmonic_nonce,plural_vowel_harmony,Bahçedeki kiciler çok güzeldi.,Bahçedeki kicilar çok güzeldi.
+267,kici,harmonic_nonce,locative_vowel_harmony,Kedi kicide uyuyordu.,Kedi kicida uyuyordu.
+268,kici,harmonic_nonce,locative_consonant_assimilation,Kedi kicide uyuyordu.,Kedi kicite uyuyordu.
+269,kici,harmonic_nonce,ablative_vowel_harmony,Çocuk kiciden korkuyordu.,Çocuk kicidan korkuyordu.
+270,kici,harmonic_nonce,ablative_consonant_assimilation,Çocuk kiciden korkuyordu.,Çocuk kiciten korkuyordu.
+271,kici,harmonic_nonce,accusative_backness,Dün kiciyi gördüm.,Dün kiciyı gördüm.
+272,kici,harmonic_nonce,accusative_rounding,Dün kiciyi gördüm.,Dün kiciyü gördüm.
+273,kogu,harmonic_nonce,plural_vowel_harmony,Bahçedeki kogular çok güzeldi.,Bahçedeki koguler çok güzeldi.
+274,kogu,harmonic_nonce,locative_vowel_harmony,Kedi koguda uyuyordu.,Kedi kogude uyuyordu.
+275,kogu,harmonic_nonce,locative_consonant_assimilation,Kedi koguda uyuyordu.,Kedi koguta uyuyordu.
+276,kogu,harmonic_nonce,ablative_vowel_harmony,Çocuk kogudan korkuyordu.,Çocuk koguden korkuyordu.
+277,kogu,harmonic_nonce,ablative_consonant_assimilation,Çocuk kogudan korkuyordu.,Çocuk kogutan korkuyordu.
+278,kogu,harmonic_nonce,accusative_backness,Dün koguyu gördüm.,Dün koguyü gördüm.
+279,kogu,harmonic_nonce,accusative_rounding,Dün koguyu gördüm.,Dün koguyı gördüm.
+280,kucal,harmonic_nonce,plural_vowel_harmony,Bahçedeki kucallar çok güzeldi.,Bahçedeki kucaller çok güzeldi.
+281,kucal,harmonic_nonce,locative_vowel_harmony,Kedi kucalda uyuyordu.,Kedi kucalde uyuyordu.
+282,kucal,harmonic_nonce,locative_consonant_assimilation,Kedi kucalda uyuyordu.,Kedi kucalta uyuyordu.
+283,kucal,harmonic_nonce,ablative_vowel_harmony,Çocuk kucaldan korkuyordu.,Çocuk kucalden korkuyordu.
+284,kucal,harmonic_nonce,ablative_consonant_assimilation,Çocuk kucaldan korkuyordu.,Çocuk kucaltan korkuyordu.
+285,kucal,harmonic_nonce,accusative_backness,Dün kucalı gördüm.,Dün kucali gördüm.
+286,kucal,harmonic_nonce,accusative_rounding,Dün kucalı gördüm.,Dün kucalu gördüm.
+287,köce,harmonic_nonce,plural_vowel_harmony,Bahçedeki köceler çok güzeldi.,Bahçedeki köcelar çok güzeldi.
+288,köce,harmonic_nonce,locative_vowel_harmony,Kedi köcede uyuyordu.,Kedi köceda uyuyordu.
+289,köce,harmonic_nonce,locative_consonant_assimilation,Kedi köcede uyuyordu.,Kedi köcete uyuyordu.
+290,köce,harmonic_nonce,ablative_vowel_harmony,Çocuk köceden korkuyordu.,Çocuk köcedan korkuyordu.
+291,köce,harmonic_nonce,ablative_consonant_assimilation,Çocuk köceden korkuyordu.,Çocuk köceten korkuyordu.
+292,köce,harmonic_nonce,accusative_backness,Dün köceyi gördüm.,Dün köceyı gördüm.
+293,köce,harmonic_nonce,accusative_rounding,Dün köceyi gördüm.,Dün köceyü gördüm.
+294,ködüf,harmonic_nonce,plural_vowel_harmony,Bahçedeki ködüfler çok güzeldi.,Bahçedeki ködüflar çok güzeldi.
+295,ködüf,harmonic_nonce,locative_vowel_harmony,Kedi ködüfte uyuyordu.,Kedi ködüfta uyuyordu.
+296,ködüf,harmonic_nonce,locative_consonant_assimilation,Kedi ködüfte uyuyordu.,Kedi ködüfde uyuyordu.
+297,ködüf,harmonic_nonce,ablative_vowel_harmony,Çocuk ködüften korkuyordu.,Çocuk ködüftan korkuyordu.
+298,ködüf,harmonic_nonce,ablative_consonant_assimilation,Çocuk ködüften korkuyordu.,Çocuk ködüfden korkuyordu.
+299,ködüf,harmonic_nonce,accusative_backness,Dün ködüfü gördüm.,Dün ködüfu gördüm.
+300,ködüf,harmonic_nonce,accusative_rounding,Dün ködüfü gördüm.,Dün ködüfi gördüm.
+301,köseh,harmonic_nonce,plural_vowel_harmony,Bahçedeki kösehler çok güzeldi.,Bahçedeki kösehlar çok güzeldi.
+302,köseh,harmonic_nonce,locative_vowel_harmony,Kedi kösehte uyuyordu.,Kedi kösehta uyuyordu.
+303,köseh,harmonic_nonce,locative_consonant_assimilation,Kedi kösehte uyuyordu.,Kedi kösehde uyuyordu.
+304,köseh,harmonic_nonce,ablative_vowel_harmony,Çocuk kösehten korkuyordu.,Çocuk kösehtan korkuyordu.
+305,köseh,harmonic_nonce,ablative_consonant_assimilation,Çocuk kösehten korkuyordu.,Çocuk kösehden korkuyordu.
+306,köseh,harmonic_nonce,accusative_backness,Dün kösehi gördüm.,Dün kösehı gördüm.
+307,köseh,harmonic_nonce,accusative_rounding,Dün kösehi gördüm.,Dün kösehü gördüm.
+308,köçes,harmonic_nonce,plural_vowel_harmony,Bahçedeki köçesler çok güzeldi.,Bahçedeki köçeslar çok güzeldi.
+309,köçes,harmonic_nonce,locative_vowel_harmony,Kedi köçeste uyuyordu.,Kedi köçesta uyuyordu.
+310,köçes,harmonic_nonce,locative_consonant_assimilation,Kedi köçeste uyuyordu.,Kedi köçesde uyuyordu.
+311,köçes,harmonic_nonce,ablative_vowel_harmony,Çocuk köçesten korkuyordu.,Çocuk köçestan korkuyordu.
+312,köçes,harmonic_nonce,ablative_consonant_assimilation,Çocuk köçesten korkuyordu.,Çocuk köçesden korkuyordu.
+313,köçes,harmonic_nonce,accusative_backness,Dün köçesi gördüm.,Dün köçesı gördüm.
+314,köçes,harmonic_nonce,accusative_rounding,Dün köçesi gördüm.,Dün köçesü gördüm.
+315,leki,harmonic_nonce,plural_vowel_harmony,Bahçedeki lekiler çok güzeldi.,Bahçedeki lekilar çok güzeldi.
+316,leki,harmonic_nonce,locative_vowel_harmony,Kedi lekide uyuyordu.,Kedi lekida uyuyordu.
+317,leki,harmonic_nonce,locative_consonant_assimilation,Kedi lekide uyuyordu.,Kedi lekite uyuyordu.
+318,leki,harmonic_nonce,ablative_vowel_harmony,Çocuk lekiden korkuyordu.,Çocuk lekidan korkuyordu.
+319,leki,harmonic_nonce,ablative_consonant_assimilation,Çocuk lekiden korkuyordu.,Çocuk lekiten korkuyordu.
+320,leki,harmonic_nonce,accusative_backness,Dün lekiyi gördüm.,Dün lekiyı gördüm.
+321,leki,harmonic_nonce,accusative_rounding,Dün lekiyi gördüm.,Dün lekiyü gördüm.
+322,leniy,harmonic_nonce,plural_vowel_harmony,Bahçedeki leniyler çok güzeldi.,Bahçedeki leniylar çok güzeldi.
+323,leniy,harmonic_nonce,locative_vowel_harmony,Kedi leniyde uyuyordu.,Kedi leniyda uyuyordu.
+324,leniy,harmonic_nonce,locative_consonant_assimilation,Kedi leniyde uyuyordu.,Kedi leniyte uyuyordu.
+325,leniy,harmonic_nonce,ablative_vowel_harmony,Çocuk leniyden korkuyordu.,Çocuk leniydan korkuyordu.
+326,leniy,harmonic_nonce,ablative_consonant_assimilation,Çocuk leniyden korkuyordu.,Çocuk leniyten korkuyordu.
+327,leniy,harmonic_nonce,accusative_backness,Dün leniyi gördüm.,Dün leniyı gördüm.
+328,leniy,harmonic_nonce,accusative_rounding,Dün leniyi gördüm.,Dün leniyü gördüm.
+329,lesiz,harmonic_nonce,plural_vowel_harmony,Bahçedeki lesizler çok güzeldi.,Bahçedeki lesizlar çok güzeldi.
+330,lesiz,harmonic_nonce,locative_vowel_harmony,Kedi lesizde uyuyordu.,Kedi lesizda uyuyordu.
+331,lesiz,harmonic_nonce,locative_consonant_assimilation,Kedi lesizde uyuyordu.,Kedi lesizte uyuyordu.
+332,lesiz,harmonic_nonce,ablative_vowel_harmony,Çocuk lesizden korkuyordu.,Çocuk lesizdan korkuyordu.
+333,lesiz,harmonic_nonce,ablative_consonant_assimilation,Çocuk lesizden korkuyordu.,Çocuk lesizten korkuyordu.
+334,lesiz,harmonic_nonce,accusative_backness,Dün lesizi gördüm.,Dün lesizı gördüm.
+335,lesiz,harmonic_nonce,accusative_rounding,Dün lesizi gördüm.,Dün lesizü gördüm.
+336,lovuy,harmonic_nonce,plural_vowel_harmony,Bahçedeki lovuylar çok güzeldi.,Bahçedeki lovuyler çok güzeldi.
+337,lovuy,harmonic_nonce,locative_vowel_harmony,Kedi lovuyda uyuyordu.,Kedi lovuyde uyuyordu.
+338,lovuy,harmonic_nonce,locative_consonant_assimilation,Kedi lovuyda uyuyordu.,Kedi lovuyta uyuyordu.
+339,lovuy,harmonic_nonce,ablative_vowel_harmony,Çocuk lovuydan korkuyordu.,Çocuk lovuyden korkuyordu.
+340,lovuy,harmonic_nonce,ablative_consonant_assimilation,Çocuk lovuydan korkuyordu.,Çocuk lovuytan korkuyordu.
+341,lovuy,harmonic_nonce,accusative_backness,Dün lovuyu gördüm.,Dün lovuyü gördüm.
+342,lovuy,harmonic_nonce,accusative_rounding,Dün lovuyu gördüm.,Dün lovuyı gördüm.
+343,lumu,harmonic_nonce,plural_vowel_harmony,Bahçedeki lumular çok güzeldi.,Bahçedeki lumuler çok güzeldi.
+344,lumu,harmonic_nonce,locative_vowel_harmony,Kedi lumuda uyuyordu.,Kedi lumude uyuyordu.
+345,lumu,harmonic_nonce,locative_consonant_assimilation,Kedi lumuda uyuyordu.,Kedi lumuta uyuyordu.
+346,lumu,harmonic_nonce,ablative_vowel_harmony,Çocuk lumudan korkuyordu.,Çocuk lumuden korkuyordu.
+347,lumu,harmonic_nonce,ablative_consonant_assimilation,Çocuk lumudan korkuyordu.,Çocuk lumutan korkuyordu.
+348,lumu,harmonic_nonce,accusative_backness,Dün lumuyu gördüm.,Dün lumuyü gördüm.
+349,lumu,harmonic_nonce,accusative_rounding,Dün lumuyu gördüm.,Dün lumuyı gördüm.
+350,lurus,harmonic_nonce,plural_vowel_harmony,Bahçedeki luruslar çok güzeldi.,Bahçedeki lurusler çok güzeldi.
+351,lurus,harmonic_nonce,locative_vowel_harmony,Kedi lurusta uyuyordu.,Kedi luruste uyuyordu.
+352,lurus,harmonic_nonce,locative_consonant_assimilation,Kedi lurusta uyuyordu.,Kedi lurusda uyuyordu.
+353,lurus,harmonic_nonce,ablative_vowel_harmony,Çocuk lurustan korkuyordu.,Çocuk lurusten korkuyordu.
+354,lurus,harmonic_nonce,ablative_consonant_assimilation,Çocuk lurustan korkuyordu.,Çocuk lurusdan korkuyordu.
+355,lurus,harmonic_nonce,accusative_backness,Dün lurusu gördüm.,Dün lurusü gördüm.
+356,lurus,harmonic_nonce,accusative_rounding,Dün lurusu gördüm.,Dün lurusı gördüm.
+357,lübün,harmonic_nonce,plural_vowel_harmony,Bahçedeki lübünler çok güzeldi.,Bahçedeki lübünlar çok güzeldi.
+358,lübün,harmonic_nonce,locative_vowel_harmony,Kedi lübünde uyuyordu.,Kedi lübünda uyuyordu.
+359,lübün,harmonic_nonce,locative_consonant_assimilation,Kedi lübünde uyuyordu.,Kedi lübünte uyuyordu.
+360,lübün,harmonic_nonce,ablative_vowel_harmony,Çocuk lübünden korkuyordu.,Çocuk lübündan korkuyordu.
+361,lübün,harmonic_nonce,ablative_consonant_assimilation,Çocuk lübünden korkuyordu.,Çocuk lübünten korkuyordu.
+362,lübün,harmonic_nonce,accusative_backness,Dün lübünü gördüm.,Dün lübünu gördüm.
+363,lübün,harmonic_nonce,accusative_rounding,Dün lübünü gördüm.,Dün lübüni gördüm.
+364,lüdeş,harmonic_nonce,plural_vowel_harmony,Bahçedeki lüdeşler çok güzeldi.,Bahçedeki lüdeşlar çok güzeldi.
+365,lüdeş,harmonic_nonce,locative_vowel_harmony,Kedi lüdeşte uyuyordu.,Kedi lüdeşta uyuyordu.
+366,lüdeş,harmonic_nonce,locative_consonant_assimilation,Kedi lüdeşte uyuyordu.,Kedi lüdeşde uyuyordu.
+367,lüdeş,harmonic_nonce,ablative_vowel_harmony,Çocuk lüdeşten korkuyordu.,Çocuk lüdeştan korkuyordu.
+368,lüdeş,harmonic_nonce,ablative_consonant_assimilation,Çocuk lüdeşten korkuyordu.,Çocuk lüdeşden korkuyordu.
+369,lüdeş,harmonic_nonce,accusative_backness,Dün lüdeşi gördüm.,Dün lüdeşı gördüm.
+370,lüdeş,harmonic_nonce,accusative_rounding,Dün lüdeşi gördüm.,Dün lüdeşü gördüm.
+371,lüsü,harmonic_nonce,plural_vowel_harmony,Bahçedeki lüsüler çok güzeldi.,Bahçedeki lüsülar çok güzeldi.
+372,lüsü,harmonic_nonce,locative_vowel_harmony,Kedi lüsüde uyuyordu.,Kedi lüsüda uyuyordu.
+373,lüsü,harmonic_nonce,locative_consonant_assimilation,Kedi lüsüde uyuyordu.,Kedi lüsüte uyuyordu.
+374,lüsü,harmonic_nonce,ablative_vowel_harmony,Çocuk lüsüden korkuyordu.,Çocuk lüsüdan korkuyordu.
+375,lüsü,harmonic_nonce,ablative_consonant_assimilation,Çocuk lüsüden korkuyordu.,Çocuk lüsüten korkuyordu.
+376,lüsü,harmonic_nonce,accusative_backness,Dün lüsüyü gördüm.,Dün lüsüyu gördüm.
+377,lüsü,harmonic_nonce,accusative_rounding,Dün lüsüyü gördüm.,Dün lüsüyi gördüm.
+378,lıhas,harmonic_nonce,plural_vowel_harmony,Bahçedeki lıhaslar çok güzeldi.,Bahçedeki lıhasler çok güzeldi.
+379,lıhas,harmonic_nonce,locative_vowel_harmony,Kedi lıhasta uyuyordu.,Kedi lıhaste uyuyordu.
+380,lıhas,harmonic_nonce,locative_consonant_assimilation,Kedi lıhasta uyuyordu.,Kedi lıhasda uyuyordu.
+381,lıhas,harmonic_nonce,ablative_vowel_harmony,Çocuk lıhastan korkuyordu.,Çocuk lıhasten korkuyordu.
+382,lıhas,harmonic_nonce,ablative_consonant_assimilation,Çocuk lıhastan korkuyordu.,Çocuk lıhasdan korkuyordu.
+383,lıhas,harmonic_nonce,accusative_backness,Dün lıhası gördüm.,Dün lıhasi gördüm.
+384,lıhas,harmonic_nonce,accusative_rounding,Dün lıhası gördüm.,Dün lıhasu gördüm.
+385,lıhıh,harmonic_nonce,plural_vowel_harmony,Bahçedeki lıhıhlar çok güzeldi.,Bahçedeki lıhıhler çok güzeldi.
+386,lıhıh,harmonic_nonce,locative_vowel_harmony,Kedi lıhıhta uyuyordu.,Kedi lıhıhte uyuyordu.
+387,lıhıh,harmonic_nonce,locative_consonant_assimilation,Kedi lıhıhta uyuyordu.,Kedi lıhıhda uyuyordu.
+388,lıhıh,harmonic_nonce,ablative_vowel_harmony,Çocuk lıhıhtan korkuyordu.,Çocuk lıhıhten korkuyordu.
+389,lıhıh,harmonic_nonce,ablative_consonant_assimilation,Çocuk lıhıhtan korkuyordu.,Çocuk lıhıhdan korkuyordu.
+390,lıhıh,harmonic_nonce,accusative_backness,Dün lıhıhı gördüm.,Dün lıhıhi gördüm.
+391,lıhıh,harmonic_nonce,accusative_rounding,Dün lıhıhı gördüm.,Dün lıhıhu gördüm.
+392,mahır,harmonic_nonce,plural_vowel_harmony,Bahçedeki mahırlar çok güzeldi.,Bahçedeki mahırler çok güzeldi.
+393,mahır,harmonic_nonce,locative_vowel_harmony,Kedi mahırda uyuyordu.,Kedi mahırde uyuyordu.
+394,mahır,harmonic_nonce,locative_consonant_assimilation,Kedi mahırda uyuyordu.,Kedi mahırta uyuyordu.
+395,mahır,harmonic_nonce,ablative_vowel_harmony,Çocuk mahırdan korkuyordu.,Çocuk mahırden korkuyordu.
+396,mahır,harmonic_nonce,ablative_consonant_assimilation,Çocuk mahırdan korkuyordu.,Çocuk mahırtan korkuyordu.
+397,mahır,harmonic_nonce,accusative_backness,Dün mahırı gördüm.,Dün mahıri gördüm.
+398,mahır,harmonic_nonce,accusative_rounding,Dün mahırı gördüm.,Dün mahıru gördüm.
+399,mogur,harmonic_nonce,plural_vowel_harmony,Bahçedeki mogurlar çok güzeldi.,Bahçedeki mogurler çok güzeldi.
+400,mogur,harmonic_nonce,locative_vowel_harmony,Kedi mogurda uyuyordu.,Kedi mogurde uyuyordu.
+401,mogur,harmonic_nonce,locative_consonant_assimilation,Kedi mogurda uyuyordu.,Kedi mogurta uyuyordu.
+402,mogur,harmonic_nonce,ablative_vowel_harmony,Çocuk mogurdan korkuyordu.,Çocuk mogurden korkuyordu.
+403,mogur,harmonic_nonce,ablative_consonant_assimilation,Çocuk mogurdan korkuyordu.,Çocuk mogurtan korkuyordu.
+404,mogur,harmonic_nonce,accusative_backness,Dün moguru gördüm.,Dün mogurü gördüm.
+405,mogur,harmonic_nonce,accusative_rounding,Dün moguru gördüm.,Dün mogurı gördüm.
+406,müney,harmonic_nonce,plural_vowel_harmony,Bahçedeki müneyler çok güzeldi.,Bahçedeki müneylar çok güzeldi.
+407,müney,harmonic_nonce,locative_vowel_harmony,Kedi müneyde uyuyordu.,Kedi müneyda uyuyordu.
+408,müney,harmonic_nonce,locative_consonant_assimilation,Kedi müneyde uyuyordu.,Kedi müneyte uyuyordu.
+409,müney,harmonic_nonce,ablative_vowel_harmony,Çocuk müneyden korkuyordu.,Çocuk müneydan korkuyordu.
+410,müney,harmonic_nonce,ablative_consonant_assimilation,Çocuk müneyden korkuyordu.,Çocuk müneyten korkuyordu.
+411,müney,harmonic_nonce,accusative_backness,Dün müneyi gördüm.,Dün müneyı gördüm.
+412,müney,harmonic_nonce,accusative_rounding,Dün müneyi gördüm.,Dün müneyü gördüm.
+413,müpel,harmonic_nonce,plural_vowel_harmony,Bahçedeki müpeller çok güzeldi.,Bahçedeki müpellar çok güzeldi.
+414,müpel,harmonic_nonce,locative_vowel_harmony,Kedi müpelde uyuyordu.,Kedi müpelda uyuyordu.
+415,müpel,harmonic_nonce,locative_consonant_assimilation,Kedi müpelde uyuyordu.,Kedi müpelte uyuyordu.
+416,müpel,harmonic_nonce,ablative_vowel_harmony,Çocuk müpelden korkuyordu.,Çocuk müpeldan korkuyordu.
+417,müpel,harmonic_nonce,ablative_consonant_assimilation,Çocuk müpelden korkuyordu.,Çocuk müpelten korkuyordu.
+418,müpel,harmonic_nonce,accusative_backness,Dün müpeli gördüm.,Dün müpelı gördüm.
+419,müpel,harmonic_nonce,accusative_rounding,Dün müpeli gördüm.,Dün müpelü gördüm.
+420,negef,harmonic_nonce,plural_vowel_harmony,Bahçedeki negefler çok güzeldi.,Bahçedeki negeflar çok güzeldi.
+421,negef,harmonic_nonce,locative_vowel_harmony,Kedi negefte uyuyordu.,Kedi negefta uyuyordu.
+422,negef,harmonic_nonce,locative_consonant_assimilation,Kedi negefte uyuyordu.,Kedi negefde uyuyordu.
+423,negef,harmonic_nonce,ablative_vowel_harmony,Çocuk negeften korkuyordu.,Çocuk negeftan korkuyordu.
+424,negef,harmonic_nonce,ablative_consonant_assimilation,Çocuk negeften korkuyordu.,Çocuk negefden korkuyordu.
+425,negef,harmonic_nonce,accusative_backness,Dün negefi gördüm.,Dün negefı gördüm.
+426,negef,harmonic_nonce,accusative_rounding,Dün negefi gördüm.,Dün negefü gördüm.
+427,nigil,harmonic_nonce,plural_vowel_harmony,Bahçedeki nigiller çok güzeldi.,Bahçedeki nigillar çok güzeldi.
+428,nigil,harmonic_nonce,locative_vowel_harmony,Kedi nigilde uyuyordu.,Kedi nigilda uyuyordu.
+429,nigil,harmonic_nonce,locative_consonant_assimilation,Kedi nigilde uyuyordu.,Kedi nigilte uyuyordu.
+430,nigil,harmonic_nonce,ablative_vowel_harmony,Çocuk nigilden korkuyordu.,Çocuk nigildan korkuyordu.
+431,nigil,harmonic_nonce,ablative_consonant_assimilation,Çocuk nigilden korkuyordu.,Çocuk nigilten korkuyordu.
+432,nigil,harmonic_nonce,accusative_backness,Dün nigili gördüm.,Dün nigilı gördüm.
+433,nigil,harmonic_nonce,accusative_rounding,Dün nigili gördüm.,Dün nigilü gördüm.
+434,nohuş,harmonic_nonce,plural_vowel_harmony,Bahçedeki nohuşlar çok güzeldi.,Bahçedeki nohuşler çok güzeldi.
+435,nohuş,harmonic_nonce,locative_vowel_harmony,Kedi nohuşta uyuyordu.,Kedi nohuşte uyuyordu.
+436,nohuş,harmonic_nonce,locative_consonant_assimilation,Kedi nohuşta uyuyordu.,Kedi nohuşda uyuyordu.
+437,nohuş,harmonic_nonce,ablative_vowel_harmony,Çocuk nohuştan korkuyordu.,Çocuk nohuşten korkuyordu.
+438,nohuş,harmonic_nonce,ablative_consonant_assimilation,Çocuk nohuştan korkuyordu.,Çocuk nohuşdan korkuyordu.
+439,nohuş,harmonic_nonce,accusative_backness,Dün nohuşu gördüm.,Dün nohuşü gördüm.
+440,nohuş,harmonic_nonce,accusative_rounding,Dün nohuşu gördüm.,Dün nohuşı gördüm.
+441,nufal,harmonic_nonce,plural_vowel_harmony,Bahçedeki nufallar çok güzeldi.,Bahçedeki nufaller çok güzeldi.
+442,nufal,harmonic_nonce,locative_vowel_harmony,Kedi nufalda uyuyordu.,Kedi nufalde uyuyordu.
+443,nufal,harmonic_nonce,locative_consonant_assimilation,Kedi nufalda uyuyordu.,Kedi nufalta uyuyordu.
+444,nufal,harmonic_nonce,ablative_vowel_harmony,Çocuk nufaldan korkuyordu.,Çocuk nufalden korkuyordu.
+445,nufal,harmonic_nonce,ablative_consonant_assimilation,Çocuk nufaldan korkuyordu.,Çocuk nufaltan korkuyordu.
+446,nufal,harmonic_nonce,accusative_backness,Dün nufalı gördüm.,Dün nufali gördüm.
+447,nufal,harmonic_nonce,accusative_rounding,Dün nufalı gördüm.,Dün nufalu gördüm.
+448,numa,harmonic_nonce,plural_vowel_harmony,Bahçedeki numalar çok güzeldi.,Bahçedeki numaler çok güzeldi.
+449,numa,harmonic_nonce,locative_vowel_harmony,Kedi numada uyuyordu.,Kedi numade uyuyordu.
+450,numa,harmonic_nonce,locative_consonant_assimilation,Kedi numada uyuyordu.,Kedi numata uyuyordu.
+451,numa,harmonic_nonce,ablative_vowel_harmony,Çocuk numadan korkuyordu.,Çocuk numaden korkuyordu.
+452,numa,harmonic_nonce,ablative_consonant_assimilation,Çocuk numadan korkuyordu.,Çocuk numatan korkuyordu.
+453,numa,harmonic_nonce,accusative_backness,Dün numayı gördüm.,Dün numayi gördüm.
+454,numa,harmonic_nonce,accusative_rounding,Dün numayı gördüm.,Dün numayu gördüm.
+455,nönür,harmonic_nonce,plural_vowel_harmony,Bahçedeki nönürler çok güzeldi.,Bahçedeki nönürlar çok güzeldi.
+456,nönür,harmonic_nonce,locative_vowel_harmony,Kedi nönürde uyuyordu.,Kedi nönürda uyuyordu.
+457,nönür,harmonic_nonce,locative_consonant_assimilation,Kedi nönürde uyuyordu.,Kedi nönürte uyuyordu.
+458,nönür,harmonic_nonce,ablative_vowel_harmony,Çocuk nönürden korkuyordu.,Çocuk nönürdan korkuyordu.
+459,nönür,harmonic_nonce,ablative_consonant_assimilation,Çocuk nönürden korkuyordu.,Çocuk nönürten korkuyordu.
+460,nönür,harmonic_nonce,accusative_backness,Dün nönürü gördüm.,Dün nönüru gördüm.
+461,nönür,harmonic_nonce,accusative_rounding,Dün nönürü gördüm.,Dün nönüri gördüm.
+462,nüpeş,harmonic_nonce,plural_vowel_harmony,Bahçedeki nüpeşler çok güzeldi.,Bahçedeki nüpeşlar çok güzeldi.
+463,nüpeş,harmonic_nonce,locative_vowel_harmony,Kedi nüpeşte uyuyordu.,Kedi nüpeşta uyuyordu.
+464,nüpeş,harmonic_nonce,locative_consonant_assimilation,Kedi nüpeşte uyuyordu.,Kedi nüpeşde uyuyordu.
+465,nüpeş,harmonic_nonce,ablative_vowel_harmony,Çocuk nüpeşten korkuyordu.,Çocuk nüpeştan korkuyordu.
+466,nüpeş,harmonic_nonce,ablative_consonant_assimilation,Çocuk nüpeşten korkuyordu.,Çocuk nüpeşden korkuyordu.
+467,nüpeş,harmonic_nonce,accusative_backness,Dün nüpeşi gördüm.,Dün nüpeşı gördüm.
+468,nüpeş,harmonic_nonce,accusative_rounding,Dün nüpeşi gördüm.,Dün nüpeşü gördüm.
+469,nürü,harmonic_nonce,plural_vowel_harmony,Bahçedeki nürüler çok güzeldi.,Bahçedeki nürülar çok güzeldi.
+470,nürü,harmonic_nonce,locative_vowel_harmony,Kedi nürüde uyuyordu.,Kedi nürüda uyuyordu.
+471,nürü,harmonic_nonce,locative_consonant_assimilation,Kedi nürüde uyuyordu.,Kedi nürüte uyuyordu.
+472,nürü,harmonic_nonce,ablative_vowel_harmony,Çocuk nürüden korkuyordu.,Çocuk nürüdan korkuyordu.
+473,nürü,harmonic_nonce,ablative_consonant_assimilation,Çocuk nürüden korkuyordu.,Çocuk nürüten korkuyordu.
+474,nürü,harmonic_nonce,accusative_backness,Dün nürüyü gördüm.,Dün nürüyu gördüm.
+475,nürü,harmonic_nonce,accusative_rounding,Dün nürüyü gördüm.,Dün nürüyi gördüm.
+476,nıbış,harmonic_nonce,plural_vowel_harmony,Bahçedeki nıbışlar çok güzeldi.,Bahçedeki nıbışler çok güzeldi.
+477,nıbış,harmonic_nonce,locative_vowel_harmony,Kedi nıbışta uyuyordu.,Kedi nıbışte uyuyordu.
+478,nıbış,harmonic_nonce,locative_consonant_assimilation,Kedi nıbışta uyuyordu.,Kedi nıbışda uyuyordu.
+479,nıbış,harmonic_nonce,ablative_vowel_harmony,Çocuk nıbıştan korkuyordu.,Çocuk nıbışten korkuyordu.
+480,nıbış,harmonic_nonce,ablative_consonant_assimilation,Çocuk nıbıştan korkuyordu.,Çocuk nıbışdan korkuyordu.
+481,nıbış,harmonic_nonce,accusative_backness,Dün nıbışı gördüm.,Dün nıbışi gördüm.
+482,nıbış,harmonic_nonce,accusative_rounding,Dün nıbışı gördüm.,Dün nıbışu gördüm.
+483,pepey,harmonic_nonce,plural_vowel_harmony,Bahçedeki pepeyler çok güzeldi.,Bahçedeki pepeylar çok güzeldi.
+484,pepey,harmonic_nonce,locative_vowel_harmony,Kedi pepeyde uyuyordu.,Kedi pepeyda uyuyordu.
+485,pepey,harmonic_nonce,locative_consonant_assimilation,Kedi pepeyde uyuyordu.,Kedi pepeyte uyuyordu.
+486,pepey,harmonic_nonce,ablative_vowel_harmony,Çocuk pepeyden korkuyordu.,Çocuk pepeydan korkuyordu.
+487,pepey,harmonic_nonce,ablative_consonant_assimilation,Çocuk pepeyden korkuyordu.,Çocuk pepeyten korkuyordu.
+488,pepey,harmonic_nonce,accusative_backness,Dün pepeyi gördüm.,Dün pepeyı gördüm.
+489,pepey,harmonic_nonce,accusative_rounding,Dün pepeyi gördüm.,Dün pepeyü gördüm.
+490,pofus,harmonic_nonce,plural_vowel_harmony,Bahçedeki pofuslar çok güzeldi.,Bahçedeki pofusler çok güzeldi.
+491,pofus,harmonic_nonce,locative_vowel_harmony,Kedi pofusta uyuyordu.,Kedi pofuste uyuyordu.
+492,pofus,harmonic_nonce,locative_consonant_assimilation,Kedi pofusta uyuyordu.,Kedi pofusda uyuyordu.
+493,pofus,harmonic_nonce,ablative_vowel_harmony,Çocuk pofustan korkuyordu.,Çocuk pofusten korkuyordu.
+494,pofus,harmonic_nonce,ablative_consonant_assimilation,Çocuk pofustan korkuyordu.,Çocuk pofusdan korkuyordu.
+495,pofus,harmonic_nonce,accusative_backness,Dün pofusu gördüm.,Dün pofusü gördüm.
+496,pofus,harmonic_nonce,accusative_rounding,Dün pofusu gördüm.,Dün pofusı gördüm.
+497,punaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki punaflar çok güzeldi.,Bahçedeki punafler çok güzeldi.
+498,punaf,harmonic_nonce,locative_vowel_harmony,Kedi punafta uyuyordu.,Kedi punafte uyuyordu.
+499,punaf,harmonic_nonce,locative_consonant_assimilation,Kedi punafta uyuyordu.,Kedi punafda uyuyordu.
+500,punaf,harmonic_nonce,ablative_vowel_harmony,Çocuk punaftan korkuyordu.,Çocuk punaften korkuyordu.
+501,punaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk punaftan korkuyordu.,Çocuk punafdan korkuyordu.
+502,punaf,harmonic_nonce,accusative_backness,Dün punafı gördüm.,Dün punafi gördüm.
+503,punaf,harmonic_nonce,accusative_rounding,Dün punafı gördüm.,Dün punafu gördüm.
+504,pıçı,harmonic_nonce,plural_vowel_harmony,Bahçedeki pıçılar çok güzeldi.,Bahçedeki pıçıler çok güzeldi.
+505,pıçı,harmonic_nonce,locative_vowel_harmony,Kedi pıçıda uyuyordu.,Kedi pıçıde uyuyordu.
+506,pıçı,harmonic_nonce,locative_consonant_assimilation,Kedi pıçıda uyuyordu.,Kedi pıçıta uyuyordu.
+507,pıçı,harmonic_nonce,ablative_vowel_harmony,Çocuk pıçıdan korkuyordu.,Çocuk pıçıden korkuyordu.
+508,pıçı,harmonic_nonce,ablative_consonant_assimilation,Çocuk pıçıdan korkuyordu.,Çocuk pıçıtan korkuyordu.
+509,pıçı,harmonic_nonce,accusative_backness,Dün pıçıyı gördüm.,Dün pıçıyi gördüm.
+510,pıçı,harmonic_nonce,accusative_rounding,Dün pıçıyı gördüm.,Dün pıçıyu gördüm.
+511,pışım,harmonic_nonce,plural_vowel_harmony,Bahçedeki pışımlar çok güzeldi.,Bahçedeki pışımler çok güzeldi.
+512,pışım,harmonic_nonce,locative_vowel_harmony,Kedi pışımda uyuyordu.,Kedi pışımde uyuyordu.
+513,pışım,harmonic_nonce,locative_consonant_assimilation,Kedi pışımda uyuyordu.,Kedi pışımta uyuyordu.
+514,pışım,harmonic_nonce,ablative_vowel_harmony,Çocuk pışımdan korkuyordu.,Çocuk pışımden korkuyordu.
+515,pışım,harmonic_nonce,ablative_consonant_assimilation,Çocuk pışımdan korkuyordu.,Çocuk pışımtan korkuyordu.
+516,pışım,harmonic_nonce,accusative_backness,Dün pışımı gördüm.,Dün pışımi gördüm.
+517,pışım,harmonic_nonce,accusative_rounding,Dün pışımı gördüm.,Dün pışımu gördüm.
+518,rediş,harmonic_nonce,plural_vowel_harmony,Bahçedeki redişler çok güzeldi.,Bahçedeki redişlar çok güzeldi.
+519,rediş,harmonic_nonce,locative_vowel_harmony,Kedi redişte uyuyordu.,Kedi redişta uyuyordu.
+520,rediş,harmonic_nonce,locative_consonant_assimilation,Kedi redişte uyuyordu.,Kedi redişde uyuyordu.
+521,rediş,harmonic_nonce,ablative_vowel_harmony,Çocuk redişten korkuyordu.,Çocuk rediştan korkuyordu.
+522,rediş,harmonic_nonce,ablative_consonant_assimilation,Çocuk redişten korkuyordu.,Çocuk redişden korkuyordu.
+523,rediş,harmonic_nonce,accusative_backness,Dün redişi gördüm.,Dün redişı gördüm.
+524,rediş,harmonic_nonce,accusative_rounding,Dün redişi gördüm.,Dün redişü gördüm.
+525,reçes,harmonic_nonce,plural_vowel_harmony,Bahçedeki reçesler çok güzeldi.,Bahçedeki reçeslar çok güzeldi.
+526,reçes,harmonic_nonce,locative_vowel_harmony,Kedi reçeste uyuyordu.,Kedi reçesta uyuyordu.
+527,reçes,harmonic_nonce,locative_consonant_assimilation,Kedi reçeste uyuyordu.,Kedi reçesde uyuyordu.
+528,reçes,harmonic_nonce,ablative_vowel_harmony,Çocuk reçesten korkuyordu.,Çocuk reçestan korkuyordu.
+529,reçes,harmonic_nonce,ablative_consonant_assimilation,Çocuk reçesten korkuyordu.,Çocuk reçesden korkuyordu.
+530,reçes,harmonic_nonce,accusative_backness,Dün reçesi gördüm.,Dün reçesı gördüm.
+531,reçes,harmonic_nonce,accusative_rounding,Dün reçesi gördüm.,Dün reçesü gördüm.
+532,ribez,harmonic_nonce,plural_vowel_harmony,Bahçedeki ribezler çok güzeldi.,Bahçedeki ribezlar çok güzeldi.
+533,ribez,harmonic_nonce,locative_vowel_harmony,Kedi ribezde uyuyordu.,Kedi ribezda uyuyordu.
+534,ribez,harmonic_nonce,locative_consonant_assimilation,Kedi ribezde uyuyordu.,Kedi ribezte uyuyordu.
+535,ribez,harmonic_nonce,ablative_vowel_harmony,Çocuk ribezden korkuyordu.,Çocuk ribezdan korkuyordu.
+536,ribez,harmonic_nonce,ablative_consonant_assimilation,Çocuk ribezden korkuyordu.,Çocuk ribezten korkuyordu.
+537,ribez,harmonic_nonce,accusative_backness,Dün ribezi gördüm.,Dün ribezı gördüm.
+538,ribez,harmonic_nonce,accusative_rounding,Dün ribezi gördüm.,Dün ribezü gördüm.
+539,rivi,harmonic_nonce,plural_vowel_harmony,Bahçedeki riviler çok güzeldi.,Bahçedeki rivilar çok güzeldi.
+540,rivi,harmonic_nonce,locative_vowel_harmony,Kedi rivide uyuyordu.,Kedi rivida uyuyordu.
+541,rivi,harmonic_nonce,locative_consonant_assimilation,Kedi rivide uyuyordu.,Kedi rivite uyuyordu.
+542,rivi,harmonic_nonce,ablative_vowel_harmony,Çocuk rividen korkuyordu.,Çocuk rividan korkuyordu.
+543,rivi,harmonic_nonce,ablative_consonant_assimilation,Çocuk rividen korkuyordu.,Çocuk riviten korkuyordu.
+544,rivi,harmonic_nonce,accusative_backness,Dün riviyi gördüm.,Dün riviyı gördüm.
+545,rivi,harmonic_nonce,accusative_rounding,Dün riviyi gördüm.,Dün riviyü gördüm.
+546,rocaş,harmonic_nonce,plural_vowel_harmony,Bahçedeki rocaşlar çok güzeldi.,Bahçedeki rocaşler çok güzeldi.
+547,rocaş,harmonic_nonce,locative_vowel_harmony,Kedi rocaşta uyuyordu.,Kedi rocaşte uyuyordu.
+548,rocaş,harmonic_nonce,locative_consonant_assimilation,Kedi rocaşta uyuyordu.,Kedi rocaşda uyuyordu.
+549,rocaş,harmonic_nonce,ablative_vowel_harmony,Çocuk rocaştan korkuyordu.,Çocuk rocaşten korkuyordu.
+550,rocaş,harmonic_nonce,ablative_consonant_assimilation,Çocuk rocaştan korkuyordu.,Çocuk rocaşdan korkuyordu.
+551,rocaş,harmonic_nonce,accusative_backness,Dün rocaşı gördüm.,Dün rocaşi gördüm.
+552,rocaş,harmonic_nonce,accusative_rounding,Dün rocaşı gördüm.,Dün rocaşu gördüm.
+553,röbe,harmonic_nonce,plural_vowel_harmony,Bahçedeki röbeler çok güzeldi.,Bahçedeki röbelar çok güzeldi.
+554,röbe,harmonic_nonce,locative_vowel_harmony,Kedi röbede uyuyordu.,Kedi röbeda uyuyordu.
+555,röbe,harmonic_nonce,locative_consonant_assimilation,Kedi röbede uyuyordu.,Kedi röbete uyuyordu.
+556,röbe,harmonic_nonce,ablative_vowel_harmony,Çocuk röbeden korkuyordu.,Çocuk röbedan korkuyordu.
+557,röbe,harmonic_nonce,ablative_consonant_assimilation,Çocuk röbeden korkuyordu.,Çocuk röbeten korkuyordu.
+558,röbe,harmonic_nonce,accusative_backness,Dün röbeyi gördüm.,Dün röbeyı gördüm.
+559,röbe,harmonic_nonce,accusative_rounding,Dün röbeyi gördüm.,Dün röbeyü gördüm.
+560,rüsü,harmonic_nonce,plural_vowel_harmony,Bahçedeki rüsüler çok güzeldi.,Bahçedeki rüsülar çok güzeldi.
+561,rüsü,harmonic_nonce,locative_vowel_harmony,Kedi rüsüde uyuyordu.,Kedi rüsüda uyuyordu.
+562,rüsü,harmonic_nonce,locative_consonant_assimilation,Kedi rüsüde uyuyordu.,Kedi rüsüte uyuyordu.
+563,rüsü,harmonic_nonce,ablative_vowel_harmony,Çocuk rüsüden korkuyordu.,Çocuk rüsüdan korkuyordu.
+564,rüsü,harmonic_nonce,ablative_consonant_assimilation,Çocuk rüsüden korkuyordu.,Çocuk rüsüten korkuyordu.
+565,rüsü,harmonic_nonce,accusative_backness,Dün rüsüyü gördüm.,Dün rüsüyu gördüm.
+566,rüsü,harmonic_nonce,accusative_rounding,Dün rüsüyü gördüm.,Dün rüsüyi gördüm.
+567,sayıf,harmonic_nonce,plural_vowel_harmony,Bahçedeki sayıflar çok güzeldi.,Bahçedeki sayıfler çok güzeldi.
+568,sayıf,harmonic_nonce,locative_vowel_harmony,Kedi sayıfta uyuyordu.,Kedi sayıfte uyuyordu.
+569,sayıf,harmonic_nonce,locative_consonant_assimilation,Kedi sayıfta uyuyordu.,Kedi sayıfda uyuyordu.
+570,sayıf,harmonic_nonce,ablative_vowel_harmony,Çocuk sayıftan korkuyordu.,Çocuk sayıften korkuyordu.
+571,sayıf,harmonic_nonce,ablative_consonant_assimilation,Çocuk sayıftan korkuyordu.,Çocuk sayıfdan korkuyordu.
+572,sayıf,harmonic_nonce,accusative_backness,Dün sayıfı gördüm.,Dün sayıfi gördüm.
+573,sayıf,harmonic_nonce,accusative_rounding,Dün sayıfı gördüm.,Dün sayıfu gördüm.
+574,sodus,harmonic_nonce,plural_vowel_harmony,Bahçedeki soduslar çok güzeldi.,Bahçedeki sodusler çok güzeldi.
+575,sodus,harmonic_nonce,locative_vowel_harmony,Kedi sodusta uyuyordu.,Kedi soduste uyuyordu.
+576,sodus,harmonic_nonce,locative_consonant_assimilation,Kedi sodusta uyuyordu.,Kedi sodusda uyuyordu.
+577,sodus,harmonic_nonce,ablative_vowel_harmony,Çocuk sodustan korkuyordu.,Çocuk sodusten korkuyordu.
+578,sodus,harmonic_nonce,ablative_consonant_assimilation,Çocuk sodustan korkuyordu.,Çocuk sodusdan korkuyordu.
+579,sodus,harmonic_nonce,accusative_backness,Dün sodusu gördüm.,Dün sodusü gördüm.
+580,sodus,harmonic_nonce,accusative_rounding,Dün sodusu gördüm.,Dün sodusı gördüm.
+581,sokus,harmonic_nonce,plural_vowel_harmony,Bahçedeki sokuslar çok güzeldi.,Bahçedeki sokusler çok güzeldi.
+582,sokus,harmonic_nonce,locative_vowel_harmony,Kedi sokusta uyuyordu.,Kedi sokuste uyuyordu.
+583,sokus,harmonic_nonce,locative_consonant_assimilation,Kedi sokusta uyuyordu.,Kedi sokusda uyuyordu.
+584,sokus,harmonic_nonce,ablative_vowel_harmony,Çocuk sokustan korkuyordu.,Çocuk sokusten korkuyordu.
+585,sokus,harmonic_nonce,ablative_consonant_assimilation,Çocuk sokustan korkuyordu.,Çocuk sokusdan korkuyordu.
+586,sokus,harmonic_nonce,accusative_backness,Dün sokusu gördüm.,Dün sokusü gördüm.
+587,sokus,harmonic_nonce,accusative_rounding,Dün sokusu gördüm.,Dün sokusı gördüm.
+588,soça,harmonic_nonce,plural_vowel_harmony,Bahçedeki soçalar çok güzeldi.,Bahçedeki soçaler çok güzeldi.
+589,soça,harmonic_nonce,locative_vowel_harmony,Kedi soçada uyuyordu.,Kedi soçade uyuyordu.
+590,soça,harmonic_nonce,locative_consonant_assimilation,Kedi soçada uyuyordu.,Kedi soçata uyuyordu.
+591,soça,harmonic_nonce,ablative_vowel_harmony,Çocuk soçadan korkuyordu.,Çocuk soçaden korkuyordu.
+592,soça,harmonic_nonce,ablative_consonant_assimilation,Çocuk soçadan korkuyordu.,Çocuk soçatan korkuyordu.
+593,soça,harmonic_nonce,accusative_backness,Dün soçayı gördüm.,Dün soçayi gördüm.
+594,soça,harmonic_nonce,accusative_rounding,Dün soçayı gördüm.,Dün soçayu gördüm.
+595,sucuf,harmonic_nonce,plural_vowel_harmony,Bahçedeki sucuflar çok güzeldi.,Bahçedeki sucufler çok güzeldi.
+596,sucuf,harmonic_nonce,locative_vowel_harmony,Kedi sucufta uyuyordu.,Kedi sucufte uyuyordu.
+597,sucuf,harmonic_nonce,locative_consonant_assimilation,Kedi sucufta uyuyordu.,Kedi sucufda uyuyordu.
+598,sucuf,harmonic_nonce,ablative_vowel_harmony,Çocuk sucuftan korkuyordu.,Çocuk sucuften korkuyordu.
+599,sucuf,harmonic_nonce,ablative_consonant_assimilation,Çocuk sucuftan korkuyordu.,Çocuk sucufdan korkuyordu.
+600,sucuf,harmonic_nonce,accusative_backness,Dün sucufu gördüm.,Dün sucufü gördüm.
+601,sucuf,harmonic_nonce,accusative_rounding,Dün sucufu gördüm.,Dün sucufı gördüm.
+602,süvün,harmonic_nonce,plural_vowel_harmony,Bahçedeki süvünler çok güzeldi.,Bahçedeki süvünlar çok güzeldi.
+603,süvün,harmonic_nonce,locative_vowel_harmony,Kedi süvünde uyuyordu.,Kedi süvünda uyuyordu.
+604,süvün,harmonic_nonce,locative_consonant_assimilation,Kedi süvünde uyuyordu.,Kedi süvünte uyuyordu.
+605,süvün,harmonic_nonce,ablative_vowel_harmony,Çocuk süvünden korkuyordu.,Çocuk süvündan korkuyordu.
+606,süvün,harmonic_nonce,ablative_consonant_assimilation,Çocuk süvünden korkuyordu.,Çocuk süvünten korkuyordu.
+607,süvün,harmonic_nonce,accusative_backness,Dün süvünü gördüm.,Dün süvünu gördüm.
+608,süvün,harmonic_nonce,accusative_rounding,Dün süvünü gördüm.,Dün süvüni gördüm.
+609,sıcıy,harmonic_nonce,plural_vowel_harmony,Bahçedeki sıcıylar çok güzeldi.,Bahçedeki sıcıyler çok güzeldi.
+610,sıcıy,harmonic_nonce,locative_vowel_harmony,Kedi sıcıyda uyuyordu.,Kedi sıcıyde uyuyordu.
+611,sıcıy,harmonic_nonce,locative_consonant_assimilation,Kedi sıcıyda uyuyordu.,Kedi sıcıyta uyuyordu.
+612,sıcıy,harmonic_nonce,ablative_vowel_harmony,Çocuk sıcıydan korkuyordu.,Çocuk sıcıyden korkuyordu.
+613,sıcıy,harmonic_nonce,ablative_consonant_assimilation,Çocuk sıcıydan korkuyordu.,Çocuk sıcıytan korkuyordu.
+614,sıcıy,harmonic_nonce,accusative_backness,Dün sıcıyı gördüm.,Dün sıcıyi gördüm.
+615,sıcıy,harmonic_nonce,accusative_rounding,Dün sıcıyı gördüm.,Dün sıcıyu gördüm.
+616,sıpıs,harmonic_nonce,plural_vowel_harmony,Bahçedeki sıpıslar çok güzeldi.,Bahçedeki sıpısler çok güzeldi.
+617,sıpıs,harmonic_nonce,locative_vowel_harmony,Kedi sıpısta uyuyordu.,Kedi sıpıste uyuyordu.
+618,sıpıs,harmonic_nonce,locative_consonant_assimilation,Kedi sıpısta uyuyordu.,Kedi sıpısda uyuyordu.
+619,sıpıs,harmonic_nonce,ablative_vowel_harmony,Çocuk sıpıstan korkuyordu.,Çocuk sıpısten korkuyordu.
+620,sıpıs,harmonic_nonce,ablative_consonant_assimilation,Çocuk sıpıstan korkuyordu.,Çocuk sıpısdan korkuyordu.
+621,sıpıs,harmonic_nonce,accusative_backness,Dün sıpısı gördüm.,Dün sıpısi gördüm.
+622,sıpıs,harmonic_nonce,accusative_rounding,Dün sıpısı gördüm.,Dün sıpısu gördüm.
+623,tokus,harmonic_nonce,plural_vowel_harmony,Bahçedeki tokuslar çok güzeldi.,Bahçedeki tokusler çok güzeldi.
+624,tokus,harmonic_nonce,locative_vowel_harmony,Kedi tokusta uyuyordu.,Kedi tokuste uyuyordu.
+625,tokus,harmonic_nonce,locative_consonant_assimilation,Kedi tokusta uyuyordu.,Kedi tokusda uyuyordu.
+626,tokus,harmonic_nonce,ablative_vowel_harmony,Çocuk tokustan korkuyordu.,Çocuk tokusten korkuyordu.
+627,tokus,harmonic_nonce,ablative_consonant_assimilation,Çocuk tokustan korkuyordu.,Çocuk tokusdan korkuyordu.
+628,tokus,harmonic_nonce,accusative_backness,Dün tokusu gördüm.,Dün tokusü gördüm.
+629,tokus,harmonic_nonce,accusative_rounding,Dün tokusu gördüm.,Dün tokusı gördüm.
+630,tuça,harmonic_nonce,plural_vowel_harmony,Bahçedeki tuçalar çok güzeldi.,Bahçedeki tuçaler çok güzeldi.
+631,tuça,harmonic_nonce,locative_vowel_harmony,Kedi tuçada uyuyordu.,Kedi tuçade uyuyordu.
+632,tuça,harmonic_nonce,locative_consonant_assimilation,Kedi tuçada uyuyordu.,Kedi tuçata uyuyordu.
+633,tuça,harmonic_nonce,ablative_vowel_harmony,Çocuk tuçadan korkuyordu.,Çocuk tuçaden korkuyordu.
+634,tuça,harmonic_nonce,ablative_consonant_assimilation,Çocuk tuçadan korkuyordu.,Çocuk tuçatan korkuyordu.
+635,tuça,harmonic_nonce,accusative_backness,Dün tuçayı gördüm.,Dün tuçayi gördüm.
+636,tuça,harmonic_nonce,accusative_rounding,Dün tuçayı gördüm.,Dün tuçayu gördüm.
+637,tönüs,harmonic_nonce,plural_vowel_harmony,Bahçedeki tönüsler çok güzeldi.,Bahçedeki tönüslar çok güzeldi.
+638,tönüs,harmonic_nonce,locative_vowel_harmony,Kedi tönüste uyuyordu.,Kedi tönüsta uyuyordu.
+639,tönüs,harmonic_nonce,locative_consonant_assimilation,Kedi tönüste uyuyordu.,Kedi tönüsde uyuyordu.
+640,tönüs,harmonic_nonce,ablative_vowel_harmony,Çocuk tönüsten korkuyordu.,Çocuk tönüstan korkuyordu.
+641,tönüs,harmonic_nonce,ablative_consonant_assimilation,Çocuk tönüsten korkuyordu.,Çocuk tönüsden korkuyordu.
+642,tönüs,harmonic_nonce,accusative_backness,Dün tönüsü gördüm.,Dün tönüsu gördüm.
+643,tönüs,harmonic_nonce,accusative_rounding,Dün tönüsü gördüm.,Dün tönüsi gördüm.
+644,töper,harmonic_nonce,plural_vowel_harmony,Bahçedeki töperler çok güzeldi.,Bahçedeki töperlar çok güzeldi.
+645,töper,harmonic_nonce,locative_vowel_harmony,Kedi töperde uyuyordu.,Kedi töperda uyuyordu.
+646,töper,harmonic_nonce,locative_consonant_assimilation,Kedi töperde uyuyordu.,Kedi töperte uyuyordu.
+647,töper,harmonic_nonce,ablative_vowel_harmony,Çocuk töperden korkuyordu.,Çocuk töperdan korkuyordu.
+648,töper,harmonic_nonce,ablative_consonant_assimilation,Çocuk töperden korkuyordu.,Çocuk töperten korkuyordu.
+649,töper,harmonic_nonce,accusative_backness,Dün töperi gördüm.,Dün töperı gördüm.
+650,töper,harmonic_nonce,accusative_rounding,Dün töperi gördüm.,Dün töperü gördüm.
+651,töye,harmonic_nonce,plural_vowel_harmony,Bahçedeki töyeler çok güzeldi.,Bahçedeki töyelar çok güzeldi.
+652,töye,harmonic_nonce,locative_vowel_harmony,Kedi töyede uyuyordu.,Kedi töyeda uyuyordu.
+653,töye,harmonic_nonce,locative_consonant_assimilation,Kedi töyede uyuyordu.,Kedi töyete uyuyordu.
+654,töye,harmonic_nonce,ablative_vowel_harmony,Çocuk töyeden korkuyordu.,Çocuk töyedan korkuyordu.
+655,töye,harmonic_nonce,ablative_consonant_assimilation,Çocuk töyeden korkuyordu.,Çocuk töyeten korkuyordu.
+656,töye,harmonic_nonce,accusative_backness,Dün töyeyi gördüm.,Dün töyeyı gördüm.
+657,töye,harmonic_nonce,accusative_rounding,Dün töyeyi gördüm.,Dün töyeyü gördüm.
+658,türez,harmonic_nonce,plural_vowel_harmony,Bahçedeki türezler çok güzeldi.,Bahçedeki türezlar çok güzeldi.
+659,türez,harmonic_nonce,locative_vowel_harmony,Kedi türezde uyuyordu.,Kedi türezda uyuyordu.
+660,türez,harmonic_nonce,locative_consonant_assimilation,Kedi türezde uyuyordu.,Kedi türezte uyuyordu.
+661,türez,harmonic_nonce,ablative_vowel_harmony,Çocuk türezden korkuyordu.,Çocuk türezdan korkuyordu.
+662,türez,harmonic_nonce,ablative_consonant_assimilation,Çocuk türezden korkuyordu.,Çocuk türezten korkuyordu.
+663,türez,harmonic_nonce,accusative_backness,Dün türezi gördüm.,Dün türezı gördüm.
+664,türez,harmonic_nonce,accusative_rounding,Dün türezi gördüm.,Dün türezü gördüm.
+665,türüş,harmonic_nonce,plural_vowel_harmony,Bahçedeki türüşler çok güzeldi.,Bahçedeki türüşlar çok güzeldi.
+666,türüş,harmonic_nonce,locative_vowel_harmony,Kedi türüşte uyuyordu.,Kedi türüşta uyuyordu.
+667,türüş,harmonic_nonce,locative_consonant_assimilation,Kedi türüşte uyuyordu.,Kedi türüşde uyuyordu.
+668,türüş,harmonic_nonce,ablative_vowel_harmony,Çocuk türüşten korkuyordu.,Çocuk türüştan korkuyordu.
+669,türüş,harmonic_nonce,ablative_consonant_assimilation,Çocuk türüşten korkuyordu.,Çocuk türüşden korkuyordu.
+670,türüş,harmonic_nonce,accusative_backness,Dün türüşü gördüm.,Dün türüşu gördüm.
+671,türüş,harmonic_nonce,accusative_rounding,Dün türüşü gördüm.,Dün türüşi gördüm.
+672,tüşel,harmonic_nonce,plural_vowel_harmony,Bahçedeki tüşeller çok güzeldi.,Bahçedeki tüşellar çok güzeldi.
+673,tüşel,harmonic_nonce,locative_vowel_harmony,Kedi tüşelde uyuyordu.,Kedi tüşelda uyuyordu.
+674,tüşel,harmonic_nonce,locative_consonant_assimilation,Kedi tüşelde uyuyordu.,Kedi tüşelte uyuyordu.
+675,tüşel,harmonic_nonce,ablative_vowel_harmony,Çocuk tüşelden korkuyordu.,Çocuk tüşeldan korkuyordu.
+676,tüşel,harmonic_nonce,ablative_consonant_assimilation,Çocuk tüşelden korkuyordu.,Çocuk tüşelten korkuyordu.
+677,tüşel,harmonic_nonce,accusative_backness,Dün tüşeli gördüm.,Dün tüşelı gördüm.
+678,tüşel,harmonic_nonce,accusative_rounding,Dün tüşeli gördüm.,Dün tüşelü gördüm.
+679,vibin,harmonic_nonce,plural_vowel_harmony,Bahçedeki vibinler çok güzeldi.,Bahçedeki vibinlar çok güzeldi.
+680,vibin,harmonic_nonce,locative_vowel_harmony,Kedi vibinde uyuyordu.,Kedi vibinda uyuyordu.
+681,vibin,harmonic_nonce,locative_consonant_assimilation,Kedi vibinde uyuyordu.,Kedi vibinte uyuyordu.
+682,vibin,harmonic_nonce,ablative_vowel_harmony,Çocuk vibinden korkuyordu.,Çocuk vibindan korkuyordu.
+683,vibin,harmonic_nonce,ablative_consonant_assimilation,Çocuk vibinden korkuyordu.,Çocuk vibinten korkuyordu.
+684,vibin,harmonic_nonce,accusative_backness,Dün vibini gördüm.,Dün vibinı gördüm.
+685,vibin,harmonic_nonce,accusative_rounding,Dün vibini gördüm.,Dün vibinü gördüm.
+686,vihez,harmonic_nonce,plural_vowel_harmony,Bahçedeki vihezler çok güzeldi.,Bahçedeki vihezlar çok güzeldi.
+687,vihez,harmonic_nonce,locative_vowel_harmony,Kedi vihezde uyuyordu.,Kedi vihezda uyuyordu.
+688,vihez,harmonic_nonce,locative_consonant_assimilation,Kedi vihezde uyuyordu.,Kedi vihezte uyuyordu.
+689,vihez,harmonic_nonce,ablative_vowel_harmony,Çocuk vihezden korkuyordu.,Çocuk vihezdan korkuyordu.
+690,vihez,harmonic_nonce,ablative_consonant_assimilation,Çocuk vihezden korkuyordu.,Çocuk vihezten korkuyordu.
+691,vihez,harmonic_nonce,accusative_backness,Dün vihezi gördüm.,Dün vihezı gördüm.
+692,vihez,harmonic_nonce,accusative_rounding,Dün vihezi gördüm.,Dün vihezü gördüm.
+693,vopu,harmonic_nonce,plural_vowel_harmony,Bahçedeki vopular çok güzeldi.,Bahçedeki vopuler çok güzeldi.
+694,vopu,harmonic_nonce,locative_vowel_harmony,Kedi vopuda uyuyordu.,Kedi vopude uyuyordu.
+695,vopu,harmonic_nonce,locative_consonant_assimilation,Kedi vopuda uyuyordu.,Kedi voputa uyuyordu.
+696,vopu,harmonic_nonce,ablative_vowel_harmony,Çocuk vopudan korkuyordu.,Çocuk vopuden korkuyordu.
+697,vopu,harmonic_nonce,ablative_consonant_assimilation,Çocuk vopudan korkuyordu.,Çocuk voputan korkuyordu.
+698,vopu,harmonic_nonce,accusative_backness,Dün vopuyu gördüm.,Dün vopuyü gördüm.
+699,vopu,harmonic_nonce,accusative_rounding,Dün vopuyu gördüm.,Dün vopuyı gördüm.
+700,vufa,harmonic_nonce,plural_vowel_harmony,Bahçedeki vufalar çok güzeldi.,Bahçedeki vufaler çok güzeldi.
+701,vufa,harmonic_nonce,locative_vowel_harmony,Kedi vufada uyuyordu.,Kedi vufade uyuyordu.
+702,vufa,harmonic_nonce,locative_consonant_assimilation,Kedi vufada uyuyordu.,Kedi vufata uyuyordu.
+703,vufa,harmonic_nonce,ablative_vowel_harmony,Çocuk vufadan korkuyordu.,Çocuk vufaden korkuyordu.
+704,vufa,harmonic_nonce,ablative_consonant_assimilation,Çocuk vufadan korkuyordu.,Çocuk vufatan korkuyordu.
+705,vufa,harmonic_nonce,accusative_backness,Dün vufayı gördüm.,Dün vufayi gördüm.
+706,vufa,harmonic_nonce,accusative_rounding,Dün vufayı gördüm.,Dün vufayu gördüm.
+707,vötü,harmonic_nonce,plural_vowel_harmony,Bahçedeki vötüler çok güzeldi.,Bahçedeki vötülar çok güzeldi.
+708,vötü,harmonic_nonce,locative_vowel_harmony,Kedi vötüde uyuyordu.,Kedi vötüda uyuyordu.
+709,vötü,harmonic_nonce,locative_consonant_assimilation,Kedi vötüde uyuyordu.,Kedi vötüte uyuyordu.
+710,vötü,harmonic_nonce,ablative_vowel_harmony,Çocuk vötüden korkuyordu.,Çocuk vötüdan korkuyordu.
+711,vötü,harmonic_nonce,ablative_consonant_assimilation,Çocuk vötüden korkuyordu.,Çocuk vötüten korkuyordu.
+712,vötü,harmonic_nonce,accusative_backness,Dün vötüyü gördüm.,Dün vötüyu gördüm.
+713,vötü,harmonic_nonce,accusative_rounding,Dün vötüyü gördüm.,Dün vötüyi gördüm.
+714,vüşüy,harmonic_nonce,plural_vowel_harmony,Bahçedeki vüşüyler çok güzeldi.,Bahçedeki vüşüylar çok güzeldi.
+715,vüşüy,harmonic_nonce,locative_vowel_harmony,Kedi vüşüyde uyuyordu.,Kedi vüşüyda uyuyordu.
+716,vüşüy,harmonic_nonce,locative_consonant_assimilation,Kedi vüşüyde uyuyordu.,Kedi vüşüyte uyuyordu.
+717,vüşüy,harmonic_nonce,ablative_vowel_harmony,Çocuk vüşüyden korkuyordu.,Çocuk vüşüydan korkuyordu.
+718,vüşüy,harmonic_nonce,ablative_consonant_assimilation,Çocuk vüşüyden korkuyordu.,Çocuk vüşüyten korkuyordu.
+719,vüşüy,harmonic_nonce,accusative_backness,Dün vüşüyü gördüm.,Dün vüşüyu gördüm.
+720,vüşüy,harmonic_nonce,accusative_rounding,Dün vüşüyü gördüm.,Dün vüşüyi gördüm.
+721,yupus,harmonic_nonce,plural_vowel_harmony,Bahçedeki yupuslar çok güzeldi.,Bahçedeki yupusler çok güzeldi.
+722,yupus,harmonic_nonce,locative_vowel_harmony,Kedi yupusta uyuyordu.,Kedi yupuste uyuyordu.
+723,yupus,harmonic_nonce,locative_consonant_assimilation,Kedi yupusta uyuyordu.,Kedi yupusda uyuyordu.
+724,yupus,harmonic_nonce,ablative_vowel_harmony,Çocuk yupustan korkuyordu.,Çocuk yupusten korkuyordu.
+725,yupus,harmonic_nonce,ablative_consonant_assimilation,Çocuk yupustan korkuyordu.,Çocuk yupusdan korkuyordu.
+726,yupus,harmonic_nonce,accusative_backness,Dün yupusu gördüm.,Dün yupusü gördüm.
+727,yupus,harmonic_nonce,accusative_rounding,Dün yupusu gördüm.,Dün yupusı gördüm.
+728,yöze,harmonic_nonce,plural_vowel_harmony,Bahçedeki yözeler çok güzeldi.,Bahçedeki yözelar çok güzeldi.
+729,yöze,harmonic_nonce,locative_vowel_harmony,Kedi yözede uyuyordu.,Kedi yözeda uyuyordu.
+730,yöze,harmonic_nonce,locative_consonant_assimilation,Kedi yözede uyuyordu.,Kedi yözete uyuyordu.
+731,yöze,harmonic_nonce,ablative_vowel_harmony,Çocuk yözeden korkuyordu.,Çocuk yözedan korkuyordu.
+732,yöze,harmonic_nonce,ablative_consonant_assimilation,Çocuk yözeden korkuyordu.,Çocuk yözeten korkuyordu.
+733,yöze,harmonic_nonce,accusative_backness,Dün yözeyi gördüm.,Dün yözeyı gördüm.
+734,yöze,harmonic_nonce,accusative_rounding,Dün yözeyi gördüm.,Dün yözeyü gördüm.
+735,yüşem,harmonic_nonce,plural_vowel_harmony,Bahçedeki yüşemler çok güzeldi.,Bahçedeki yüşemlar çok güzeldi.
+736,yüşem,harmonic_nonce,locative_vowel_harmony,Kedi yüşemde uyuyordu.,Kedi yüşemda uyuyordu.
+737,yüşem,harmonic_nonce,locative_consonant_assimilation,Kedi yüşemde uyuyordu.,Kedi yüşemte uyuyordu.
+738,yüşem,harmonic_nonce,ablative_vowel_harmony,Çocuk yüşemden korkuyordu.,Çocuk yüşemdan korkuyordu.
+739,yüşem,harmonic_nonce,ablative_consonant_assimilation,Çocuk yüşemden korkuyordu.,Çocuk yüşemten korkuyordu.
+740,yüşem,harmonic_nonce,accusative_backness,Dün yüşemi gördüm.,Dün yüşemı gördüm.
+741,yüşem,harmonic_nonce,accusative_rounding,Dün yüşemi gördüm.,Dün yüşemü gördüm.
+742,ziçin,harmonic_nonce,plural_vowel_harmony,Bahçedeki ziçinler çok güzeldi.,Bahçedeki ziçinlar çok güzeldi.
+743,ziçin,harmonic_nonce,locative_vowel_harmony,Kedi ziçinde uyuyordu.,Kedi ziçinda uyuyordu.
+744,ziçin,harmonic_nonce,locative_consonant_assimilation,Kedi ziçinde uyuyordu.,Kedi ziçinte uyuyordu.
+745,ziçin,harmonic_nonce,ablative_vowel_harmony,Çocuk ziçinden korkuyordu.,Çocuk ziçindan korkuyordu.
+746,ziçin,harmonic_nonce,ablative_consonant_assimilation,Çocuk ziçinden korkuyordu.,Çocuk ziçinten korkuyordu.
+747,ziçin,harmonic_nonce,accusative_backness,Dün ziçini gördüm.,Dün ziçinı gördüm.
+748,ziçin,harmonic_nonce,accusative_rounding,Dün ziçini gördüm.,Dün ziçinü gördüm.
+749,zişer,harmonic_nonce,plural_vowel_harmony,Bahçedeki zişerler çok güzeldi.,Bahçedeki zişerlar çok güzeldi.
+750,zişer,harmonic_nonce,locative_vowel_harmony,Kedi zişerde uyuyordu.,Kedi zişerda uyuyordu.
+751,zişer,harmonic_nonce,locative_consonant_assimilation,Kedi zişerde uyuyordu.,Kedi zişerte uyuyordu.
+752,zişer,harmonic_nonce,ablative_vowel_harmony,Çocuk zişerden korkuyordu.,Çocuk zişerdan korkuyordu.
+753,zişer,harmonic_nonce,ablative_consonant_assimilation,Çocuk zişerden korkuyordu.,Çocuk zişerten korkuyordu.
+754,zişer,harmonic_nonce,accusative_backness,Dün zişeri gördüm.,Dün zişerı gördüm.
+755,zişer,harmonic_nonce,accusative_rounding,Dün zişeri gördüm.,Dün zişerü gördüm.
+756,zomuf,harmonic_nonce,plural_vowel_harmony,Bahçedeki zomuflar çok güzeldi.,Bahçedeki zomufler çok güzeldi.
+757,zomuf,harmonic_nonce,locative_vowel_harmony,Kedi zomufta uyuyordu.,Kedi zomufte uyuyordu.
+758,zomuf,harmonic_nonce,locative_consonant_assimilation,Kedi zomufta uyuyordu.,Kedi zomufda uyuyordu.
+759,zomuf,harmonic_nonce,ablative_vowel_harmony,Çocuk zomuftan korkuyordu.,Çocuk zomuften korkuyordu.
+760,zomuf,harmonic_nonce,ablative_consonant_assimilation,Çocuk zomuftan korkuyordu.,Çocuk zomufdan korkuyordu.
+761,zomuf,harmonic_nonce,accusative_backness,Dün zomufu gördüm.,Dün zomufü gördüm.
+762,zomuf,harmonic_nonce,accusative_rounding,Dün zomufu gördüm.,Dün zomufı gördüm.
+763,zumah,harmonic_nonce,plural_vowel_harmony,Bahçedeki zumahlar çok güzeldi.,Bahçedeki zumahler çok güzeldi.
+764,zumah,harmonic_nonce,locative_vowel_harmony,Kedi zumahta uyuyordu.,Kedi zumahte uyuyordu.
+765,zumah,harmonic_nonce,locative_consonant_assimilation,Kedi zumahta uyuyordu.,Kedi zumahda uyuyordu.
+766,zumah,harmonic_nonce,ablative_vowel_harmony,Çocuk zumahtan korkuyordu.,Çocuk zumahten korkuyordu.
+767,zumah,harmonic_nonce,ablative_consonant_assimilation,Çocuk zumahtan korkuyordu.,Çocuk zumahdan korkuyordu.
+768,zumah,harmonic_nonce,accusative_backness,Dün zumahı gördüm.,Dün zumahi gördüm.
+769,zumah,harmonic_nonce,accusative_rounding,Dün zumahı gördüm.,Dün zumahu gördüm.
+770,zılış,harmonic_nonce,plural_vowel_harmony,Bahçedeki zılışlar çok güzeldi.,Bahçedeki zılışler çok güzeldi.
+771,zılış,harmonic_nonce,locative_vowel_harmony,Kedi zılışta uyuyordu.,Kedi zılışte uyuyordu.
+772,zılış,harmonic_nonce,locative_consonant_assimilation,Kedi zılışta uyuyordu.,Kedi zılışda uyuyordu.
+773,zılış,harmonic_nonce,ablative_vowel_harmony,Çocuk zılıştan korkuyordu.,Çocuk zılışten korkuyordu.
+774,zılış,harmonic_nonce,ablative_consonant_assimilation,Çocuk zılıştan korkuyordu.,Çocuk zılışdan korkuyordu.
+775,zılış,harmonic_nonce,accusative_backness,Dün zılışı gördüm.,Dün zılışi gördüm.
+776,zılış,harmonic_nonce,accusative_rounding,Dün zılışı gördüm.,Dün zılışu gördüm.
+777,zısam,harmonic_nonce,plural_vowel_harmony,Bahçedeki zısamlar çok güzeldi.,Bahçedeki zısamler çok güzeldi.
+778,zısam,harmonic_nonce,locative_vowel_harmony,Kedi zısamda uyuyordu.,Kedi zısamde uyuyordu.
+779,zısam,harmonic_nonce,locative_consonant_assimilation,Kedi zısamda uyuyordu.,Kedi zısamta uyuyordu.
+780,zısam,harmonic_nonce,ablative_vowel_harmony,Çocuk zısamdan korkuyordu.,Çocuk zısamden korkuyordu.
+781,zısam,harmonic_nonce,ablative_consonant_assimilation,Çocuk zısamdan korkuyordu.,Çocuk zısamtan korkuyordu.
+782,zısam,harmonic_nonce,accusative_backness,Dün zısamı gördüm.,Dün zısami gördüm.
+783,zısam,harmonic_nonce,accusative_rounding,Dün zısamı gördüm.,Dün zısamu gördüm.
+784,çegim,harmonic_nonce,plural_vowel_harmony,Bahçedeki çegimler çok güzeldi.,Bahçedeki çegimlar çok güzeldi.
+785,çegim,harmonic_nonce,locative_vowel_harmony,Kedi çegimde uyuyordu.,Kedi çegimda uyuyordu.
+786,çegim,harmonic_nonce,locative_consonant_assimilation,Kedi çegimde uyuyordu.,Kedi çegimte uyuyordu.
+787,çegim,harmonic_nonce,ablative_vowel_harmony,Çocuk çegimden korkuyordu.,Çocuk çegimdan korkuyordu.
+788,çegim,harmonic_nonce,ablative_consonant_assimilation,Çocuk çegimden korkuyordu.,Çocuk çegimten korkuyordu.
+789,çegim,harmonic_nonce,accusative_backness,Dün çegimi gördüm.,Dün çegimı gördüm.
+790,çegim,harmonic_nonce,accusative_rounding,Dün çegimi gördüm.,Dün çegimü gördüm.
+791,çemis,harmonic_nonce,plural_vowel_harmony,Bahçedeki çemisler çok güzeldi.,Bahçedeki çemislar çok güzeldi.
+792,çemis,harmonic_nonce,locative_vowel_harmony,Kedi çemiste uyuyordu.,Kedi çemista uyuyordu.
+793,çemis,harmonic_nonce,locative_consonant_assimilation,Kedi çemiste uyuyordu.,Kedi çemisde uyuyordu.
+794,çemis,harmonic_nonce,ablative_vowel_harmony,Çocuk çemisten korkuyordu.,Çocuk çemistan korkuyordu.
+795,çemis,harmonic_nonce,ablative_consonant_assimilation,Çocuk çemisten korkuyordu.,Çocuk çemisden korkuyordu.
+796,çemis,harmonic_nonce,accusative_backness,Dün çemisi gördüm.,Dün çemisı gördüm.
+797,çemis,harmonic_nonce,accusative_rounding,Dün çemisi gördüm.,Dün çemisü gördüm.
+798,çöyeş,harmonic_nonce,plural_vowel_harmony,Bahçedeki çöyeşler çok güzeldi.,Bahçedeki çöyeşlar çok güzeldi.
+799,çöyeş,harmonic_nonce,locative_vowel_harmony,Kedi çöyeşte uyuyordu.,Kedi çöyeşta uyuyordu.
+800,çöyeş,harmonic_nonce,locative_consonant_assimilation,Kedi çöyeşte uyuyordu.,Kedi çöyeşde uyuyordu.
+801,çöyeş,harmonic_nonce,ablative_vowel_harmony,Çocuk çöyeşten korkuyordu.,Çocuk çöyeştan korkuyordu.
+802,çöyeş,harmonic_nonce,ablative_consonant_assimilation,Çocuk çöyeşten korkuyordu.,Çocuk çöyeşden korkuyordu.
+803,çöyeş,harmonic_nonce,accusative_backness,Dün çöyeşi gördüm.,Dün çöyeşı gördüm.
+804,çöyeş,harmonic_nonce,accusative_rounding,Dün çöyeşi gördüm.,Dün çöyeşü gördüm.
+805,çülü,harmonic_nonce,plural_vowel_harmony,Bahçedeki çülüler çok güzeldi.,Bahçedeki çülülar çok güzeldi.
+806,çülü,harmonic_nonce,locative_vowel_harmony,Kedi çülüde uyuyordu.,Kedi çülüda uyuyordu.
+807,çülü,harmonic_nonce,locative_consonant_assimilation,Kedi çülüde uyuyordu.,Kedi çülüte uyuyordu.
+808,çülü,harmonic_nonce,ablative_vowel_harmony,Çocuk çülüden korkuyordu.,Çocuk çülüdan korkuyordu.
+809,çülü,harmonic_nonce,ablative_consonant_assimilation,Çocuk çülüden korkuyordu.,Çocuk çülüten korkuyordu.
+810,çülü,harmonic_nonce,accusative_backness,Dün çülüyü gördüm.,Dün çülüyu gördüm.
+811,çülü,harmonic_nonce,accusative_rounding,Dün çülüyü gördüm.,Dün çülüyi gördüm.
+812,şagış,harmonic_nonce,plural_vowel_harmony,Bahçedeki şagışlar çok güzeldi.,Bahçedeki şagışler çok güzeldi.
+813,şagış,harmonic_nonce,locative_vowel_harmony,Kedi şagışta uyuyordu.,Kedi şagışte uyuyordu.
+814,şagış,harmonic_nonce,locative_consonant_assimilation,Kedi şagışta uyuyordu.,Kedi şagışda uyuyordu.
+815,şagış,harmonic_nonce,ablative_vowel_harmony,Çocuk şagıştan korkuyordu.,Çocuk şagışten korkuyordu.
+816,şagış,harmonic_nonce,ablative_consonant_assimilation,Çocuk şagıştan korkuyordu.,Çocuk şagışdan korkuyordu.
+817,şagış,harmonic_nonce,accusative_backness,Dün şagışı gördüm.,Dün şagışi gördüm.
+818,şagış,harmonic_nonce,accusative_rounding,Dün şagışı gördüm.,Dün şagışu gördüm.
+819,şanas,harmonic_nonce,plural_vowel_harmony,Bahçedeki şanaslar çok güzeldi.,Bahçedeki şanasler çok güzeldi.
+820,şanas,harmonic_nonce,locative_vowel_harmony,Kedi şanasta uyuyordu.,Kedi şanaste uyuyordu.
+821,şanas,harmonic_nonce,locative_consonant_assimilation,Kedi şanasta uyuyordu.,Kedi şanasda uyuyordu.
+822,şanas,harmonic_nonce,ablative_vowel_harmony,Çocuk şanastan korkuyordu.,Çocuk şanasten korkuyordu.
+823,şanas,harmonic_nonce,ablative_consonant_assimilation,Çocuk şanastan korkuyordu.,Çocuk şanasdan korkuyordu.
+824,şanas,harmonic_nonce,accusative_backness,Dün şanası gördüm.,Dün şanasi gördüm.
+825,şanas,harmonic_nonce,accusative_rounding,Dün şanası gördüm.,Dün şanasu gördüm.
+826,şefeh,harmonic_nonce,plural_vowel_harmony,Bahçedeki şefehler çok güzeldi.,Bahçedeki şefehlar çok güzeldi.
+827,şefeh,harmonic_nonce,locative_vowel_harmony,Kedi şefehte uyuyordu.,Kedi şefehta uyuyordu.
+828,şefeh,harmonic_nonce,locative_consonant_assimilation,Kedi şefehte uyuyordu.,Kedi şefehde uyuyordu.
+829,şefeh,harmonic_nonce,ablative_vowel_harmony,Çocuk şefehten korkuyordu.,Çocuk şefehtan korkuyordu.
+830,şefeh,harmonic_nonce,ablative_consonant_assimilation,Çocuk şefehten korkuyordu.,Çocuk şefehden korkuyordu.
+831,şefeh,harmonic_nonce,accusative_backness,Dün şefehi gördüm.,Dün şefehı gördüm.
+832,şefeh,harmonic_nonce,accusative_rounding,Dün şefehi gördüm.,Dün şefehü gördüm.
+833,şobas,harmonic_nonce,plural_vowel_harmony,Bahçedeki şobaslar çok güzeldi.,Bahçedeki şobasler çok güzeldi.
+834,şobas,harmonic_nonce,locative_vowel_harmony,Kedi şobasta uyuyordu.,Kedi şobaste uyuyordu.
+835,şobas,harmonic_nonce,locative_consonant_assimilation,Kedi şobasta uyuyordu.,Kedi şobasda uyuyordu.
+836,şobas,harmonic_nonce,ablative_vowel_harmony,Çocuk şobastan korkuyordu.,Çocuk şobasten korkuyordu.
+837,şobas,harmonic_nonce,ablative_consonant_assimilation,Çocuk şobastan korkuyordu.,Çocuk şobasdan korkuyordu.
+838,şobas,harmonic_nonce,accusative_backness,Dün şobası gördüm.,Dün şobasi gördüm.
+839,şobas,harmonic_nonce,accusative_rounding,Dün şobası gördüm.,Dün şobasu gördüm.
+840,şoruy,harmonic_nonce,plural_vowel_harmony,Bahçedeki şoruylar çok güzeldi.,Bahçedeki şoruyler çok güzeldi.
+841,şoruy,harmonic_nonce,locative_vowel_harmony,Kedi şoruyda uyuyordu.,Kedi şoruyde uyuyordu.
+842,şoruy,harmonic_nonce,locative_consonant_assimilation,Kedi şoruyda uyuyordu.,Kedi şoruyta uyuyordu.
+843,şoruy,harmonic_nonce,ablative_vowel_harmony,Çocuk şoruydan korkuyordu.,Çocuk şoruyden korkuyordu.
+844,şoruy,harmonic_nonce,ablative_consonant_assimilation,Çocuk şoruydan korkuyordu.,Çocuk şoruytan korkuyordu.
+845,şoruy,harmonic_nonce,accusative_backness,Dün şoruyu gördüm.,Dün şoruyü gördüm.
+846,şoruy,harmonic_nonce,accusative_rounding,Dün şoruyu gördüm.,Dün şoruyı gördüm.
+847,şöve,harmonic_nonce,plural_vowel_harmony,Bahçedeki şöveler çok güzeldi.,Bahçedeki şövelar çok güzeldi.
+848,şöve,harmonic_nonce,locative_vowel_harmony,Kedi şövede uyuyordu.,Kedi şöveda uyuyordu.
+849,şöve,harmonic_nonce,locative_consonant_assimilation,Kedi şövede uyuyordu.,Kedi şövete uyuyordu.
+850,şöve,harmonic_nonce,ablative_vowel_harmony,Çocuk şöveden korkuyordu.,Çocuk şövedan korkuyordu.
+851,şöve,harmonic_nonce,ablative_consonant_assimilation,Çocuk şöveden korkuyordu.,Çocuk şöveten korkuyordu.
+852,şöve,harmonic_nonce,accusative_backness,Dün şöveyi gördüm.,Dün şöveyı gördüm.
+853,şöve,harmonic_nonce,accusative_rounding,Dün şöveyi gördüm.,Dün şöveyü gördüm.
+854,şüküh,harmonic_nonce,plural_vowel_harmony,Bahçedeki şükühler çok güzeldi.,Bahçedeki şükühlar çok güzeldi.
+855,şüküh,harmonic_nonce,locative_vowel_harmony,Kedi şükühte uyuyordu.,Kedi şükühta uyuyordu.
+856,şüküh,harmonic_nonce,locative_consonant_assimilation,Kedi şükühte uyuyordu.,Kedi şükühde uyuyordu.
+857,şüküh,harmonic_nonce,ablative_vowel_harmony,Çocuk şükühten korkuyordu.,Çocuk şükühtan korkuyordu.
+858,şüküh,harmonic_nonce,ablative_consonant_assimilation,Çocuk şükühten korkuyordu.,Çocuk şükühden korkuyordu.
+859,şüküh,harmonic_nonce,accusative_backness,Dün şükühü gördüm.,Dün şükühu gördüm.
+860,şüküh,harmonic_nonce,accusative_rounding,Dün şükühü gördüm.,Dün şükühi gördüm.
+861,şüşüm,harmonic_nonce,plural_vowel_harmony,Bahçedeki şüşümler çok güzeldi.,Bahçedeki şüşümlar çok güzeldi.
+862,şüşüm,harmonic_nonce,locative_vowel_harmony,Kedi şüşümde uyuyordu.,Kedi şüşümda uyuyordu.
+863,şüşüm,harmonic_nonce,locative_consonant_assimilation,Kedi şüşümde uyuyordu.,Kedi şüşümte uyuyordu.
+864,şüşüm,harmonic_nonce,ablative_vowel_harmony,Çocuk şüşümden korkuyordu.,Çocuk şüşümdan korkuyordu.
+865,şüşüm,harmonic_nonce,ablative_consonant_assimilation,Çocuk şüşümden korkuyordu.,Çocuk şüşümten korkuyordu.
+866,şüşüm,harmonic_nonce,accusative_backness,Dün şüşümü gördüm.,Dün şüşümu gördüm.
+867,şüşüm,harmonic_nonce,accusative_rounding,Dün şüşümü gördüm.,Dün şüşümi gördüm.
+868,şıhal,harmonic_nonce,plural_vowel_harmony,Bahçedeki şıhallar çok güzeldi.,Bahçedeki şıhaller çok güzeldi.
+869,şıhal,harmonic_nonce,locative_vowel_harmony,Kedi şıhalda uyuyordu.,Kedi şıhalde uyuyordu.
+870,şıhal,harmonic_nonce,locative_consonant_assimilation,Kedi şıhalda uyuyordu.,Kedi şıhalta uyuyordu.
+871,şıhal,harmonic_nonce,ablative_vowel_harmony,Çocuk şıhaldan korkuyordu.,Çocuk şıhalden korkuyordu.
+872,şıhal,harmonic_nonce,ablative_consonant_assimilation,Çocuk şıhaldan korkuyordu.,Çocuk şıhaltan korkuyordu.
+873,şıhal,harmonic_nonce,accusative_backness,Dün şıhalı gördüm.,Dün şıhali gördüm.
+874,şıhal,harmonic_nonce,accusative_rounding,Dün şıhalı gördüm.,Dün şıhalu gördüm.
+875,bidef,harmonic_nonce,plural_vowel_harmony,Bahçedeki bidefler çok güzeldi.,Bahçedeki bideflar çok güzeldi.
+876,bidef,harmonic_nonce,locative_vowel_harmony,Kedi bidefte uyuyordu.,Kedi bidefta uyuyordu.
+877,bidef,harmonic_nonce,locative_consonant_assimilation,Kedi bidefte uyuyordu.,Kedi bidefde uyuyordu.
+878,bidef,harmonic_nonce,ablative_vowel_harmony,Çocuk bideften korkuyordu.,Çocuk bideftan korkuyordu.
+879,bidef,harmonic_nonce,ablative_consonant_assimilation,Çocuk bideften korkuyordu.,Çocuk bidefden korkuyordu.
+880,bidef,harmonic_nonce,accusative_backness,Dün bidefi gördüm.,Dün bidefı gördüm.
+881,bidef,harmonic_nonce,accusative_rounding,Dün bidefi gördüm.,Dün bidefü gördüm.
+882,bigiş,harmonic_nonce,plural_vowel_harmony,Bahçedeki bigişler çok güzeldi.,Bahçedeki bigişlar çok güzeldi.
+883,bigiş,harmonic_nonce,locative_vowel_harmony,Kedi bigişte uyuyordu.,Kedi bigişta uyuyordu.
+884,bigiş,harmonic_nonce,locative_consonant_assimilation,Kedi bigişte uyuyordu.,Kedi bigişde uyuyordu.
+885,bigiş,harmonic_nonce,ablative_vowel_harmony,Çocuk bigişten korkuyordu.,Çocuk bigiştan korkuyordu.
+886,bigiş,harmonic_nonce,ablative_consonant_assimilation,Çocuk bigişten korkuyordu.,Çocuk bigişden korkuyordu.
+887,bigiş,harmonic_nonce,accusative_backness,Dün bigişi gördüm.,Dün bigişı gördüm.
+888,bigiş,harmonic_nonce,accusative_rounding,Dün bigişi gördüm.,Dün bigişü gördüm.
+889,bimel,harmonic_nonce,plural_vowel_harmony,Bahçedeki bimeller çok güzeldi.,Bahçedeki bimellar çok güzeldi.
+890,bimel,harmonic_nonce,locative_vowel_harmony,Kedi bimelde uyuyordu.,Kedi bimelda uyuyordu.
+891,bimel,harmonic_nonce,locative_consonant_assimilation,Kedi bimelde uyuyordu.,Kedi bimelte uyuyordu.
+892,bimel,harmonic_nonce,ablative_vowel_harmony,Çocuk bimelden korkuyordu.,Çocuk bimeldan korkuyordu.
+893,bimel,harmonic_nonce,ablative_consonant_assimilation,Çocuk bimelden korkuyordu.,Çocuk bimelten korkuyordu.
+894,bimel,harmonic_nonce,accusative_backness,Dün bimeli gördüm.,Dün bimelı gördüm.
+895,bimel,harmonic_nonce,accusative_rounding,Dün bimeli gördüm.,Dün bimelü gördüm.
+896,boduf,harmonic_nonce,plural_vowel_harmony,Bahçedeki boduflar çok güzeldi.,Bahçedeki bodufler çok güzeldi.
+897,boduf,harmonic_nonce,locative_vowel_harmony,Kedi bodufta uyuyordu.,Kedi bodufte uyuyordu.
+898,boduf,harmonic_nonce,locative_consonant_assimilation,Kedi bodufta uyuyordu.,Kedi bodufda uyuyordu.
+899,boduf,harmonic_nonce,ablative_vowel_harmony,Çocuk boduftan korkuyordu.,Çocuk boduften korkuyordu.
+900,boduf,harmonic_nonce,ablative_consonant_assimilation,Çocuk boduftan korkuyordu.,Çocuk bodufdan korkuyordu.
+901,boduf,harmonic_nonce,accusative_backness,Dün bodufu gördüm.,Dün bodufü gördüm.
+902,boduf,harmonic_nonce,accusative_rounding,Dün bodufu gördüm.,Dün bodufı gördüm.
+903,boyaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki boyaflar çok güzeldi.,Bahçedeki boyafler çok güzeldi.
+904,boyaf,harmonic_nonce,locative_vowel_harmony,Kedi boyafta uyuyordu.,Kedi boyafte uyuyordu.
+905,boyaf,harmonic_nonce,locative_consonant_assimilation,Kedi boyafta uyuyordu.,Kedi boyafda uyuyordu.
+906,boyaf,harmonic_nonce,ablative_vowel_harmony,Çocuk boyaftan korkuyordu.,Çocuk boyaften korkuyordu.
+907,boyaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk boyaftan korkuyordu.,Çocuk boyafdan korkuyordu.
+908,boyaf,harmonic_nonce,accusative_backness,Dün boyafı gördüm.,Dün boyafi gördüm.
+909,boyaf,harmonic_nonce,accusative_rounding,Dün boyafı gördüm.,Dün boyafu gördüm.
+910,boşus,harmonic_nonce,plural_vowel_harmony,Bahçedeki boşuslar çok güzeldi.,Bahçedeki boşusler çok güzeldi.
+911,boşus,harmonic_nonce,locative_vowel_harmony,Kedi boşusta uyuyordu.,Kedi boşuste uyuyordu.
+912,boşus,harmonic_nonce,locative_consonant_assimilation,Kedi boşusta uyuyordu.,Kedi boşusda uyuyordu.
+913,boşus,harmonic_nonce,ablative_vowel_harmony,Çocuk boşustan korkuyordu.,Çocuk boşusten korkuyordu.
+914,boşus,harmonic_nonce,ablative_consonant_assimilation,Çocuk boşustan korkuyordu.,Çocuk boşusdan korkuyordu.
+915,boşus,harmonic_nonce,accusative_backness,Dün boşusu gördüm.,Dün boşusü gördüm.
+916,boşus,harmonic_nonce,accusative_rounding,Dün boşusu gördüm.,Dün boşusı gördüm.
+917,bömüf,harmonic_nonce,plural_vowel_harmony,Bahçedeki bömüfler çok güzeldi.,Bahçedeki bömüflar çok güzeldi.
+918,bömüf,harmonic_nonce,locative_vowel_harmony,Kedi bömüfte uyuyordu.,Kedi bömüfta uyuyordu.
+919,bömüf,harmonic_nonce,locative_consonant_assimilation,Kedi bömüfte uyuyordu.,Kedi bömüfde uyuyordu.
+920,bömüf,harmonic_nonce,ablative_vowel_harmony,Çocuk bömüften korkuyordu.,Çocuk bömüftan korkuyordu.
+921,bömüf,harmonic_nonce,ablative_consonant_assimilation,Çocuk bömüften korkuyordu.,Çocuk bömüfden korkuyordu.
+922,bömüf,harmonic_nonce,accusative_backness,Dün bömüfü gördüm.,Dün bömüfu gördüm.
+923,bömüf,harmonic_nonce,accusative_rounding,Dün bömüfü gördüm.,Dün bömüfi gördüm.
+924,bövüy,harmonic_nonce,plural_vowel_harmony,Bahçedeki bövüyler çok güzeldi.,Bahçedeki bövüylar çok güzeldi.
+925,bövüy,harmonic_nonce,locative_vowel_harmony,Kedi bövüyde uyuyordu.,Kedi bövüyda uyuyordu.
+926,bövüy,harmonic_nonce,locative_consonant_assimilation,Kedi bövüyde uyuyordu.,Kedi bövüyte uyuyordu.
+927,bövüy,harmonic_nonce,ablative_vowel_harmony,Çocuk bövüyden korkuyordu.,Çocuk bövüydan korkuyordu.
+928,bövüy,harmonic_nonce,ablative_consonant_assimilation,Çocuk bövüyden korkuyordu.,Çocuk bövüyten korkuyordu.
+929,bövüy,harmonic_nonce,accusative_backness,Dün bövüyü gördüm.,Dün bövüyu gördüm.
+930,bövüy,harmonic_nonce,accusative_rounding,Dün bövüyü gördüm.,Dün bövüyi gördüm.
+931,bümüy,harmonic_nonce,plural_vowel_harmony,Bahçedeki bümüyler çok güzeldi.,Bahçedeki bümüylar çok güzeldi.
+932,bümüy,harmonic_nonce,locative_vowel_harmony,Kedi bümüyde uyuyordu.,Kedi bümüyda uyuyordu.
+933,bümüy,harmonic_nonce,locative_consonant_assimilation,Kedi bümüyde uyuyordu.,Kedi bümüyte uyuyordu.
+934,bümüy,harmonic_nonce,ablative_vowel_harmony,Çocuk bümüyden korkuyordu.,Çocuk bümüydan korkuyordu.
+935,bümüy,harmonic_nonce,ablative_consonant_assimilation,Çocuk bümüyden korkuyordu.,Çocuk bümüyten korkuyordu.
+936,bümüy,harmonic_nonce,accusative_backness,Dün bümüyü gördüm.,Dün bümüyu gördüm.
+937,bümüy,harmonic_nonce,accusative_rounding,Dün bümüyü gördüm.,Dün bümüyi gördüm.
+938,cehiz,harmonic_nonce,plural_vowel_harmony,Bahçedeki cehizler çok güzeldi.,Bahçedeki cehizlar çok güzeldi.
+939,cehiz,harmonic_nonce,locative_vowel_harmony,Kedi cehizde uyuyordu.,Kedi cehizda uyuyordu.
+940,cehiz,harmonic_nonce,locative_consonant_assimilation,Kedi cehizde uyuyordu.,Kedi cehizte uyuyordu.
+941,cehiz,harmonic_nonce,ablative_vowel_harmony,Çocuk cehizden korkuyordu.,Çocuk cehizdan korkuyordu.
+942,cehiz,harmonic_nonce,ablative_consonant_assimilation,Çocuk cehizden korkuyordu.,Çocuk cehizten korkuyordu.
+943,cehiz,harmonic_nonce,accusative_backness,Dün cehizi gördüm.,Dün cehizı gördüm.
+944,cehiz,harmonic_nonce,accusative_rounding,Dün cehizi gördüm.,Dün cehizü gördüm.
+945,cekes,harmonic_nonce,plural_vowel_harmony,Bahçedeki cekesler çok güzeldi.,Bahçedeki cekeslar çok güzeldi.
+946,cekes,harmonic_nonce,locative_vowel_harmony,Kedi cekeste uyuyordu.,Kedi cekesta uyuyordu.
+947,cekes,harmonic_nonce,locative_consonant_assimilation,Kedi cekeste uyuyordu.,Kedi cekesde uyuyordu.
+948,cekes,harmonic_nonce,ablative_vowel_harmony,Çocuk cekesten korkuyordu.,Çocuk cekestan korkuyordu.
+949,cekes,harmonic_nonce,ablative_consonant_assimilation,Çocuk cekesten korkuyordu.,Çocuk cekesden korkuyordu.
+950,cekes,harmonic_nonce,accusative_backness,Dün cekesi gördüm.,Dün cekesı gördüm.
+951,cekes,harmonic_nonce,accusative_rounding,Dün cekesi gördüm.,Dün cekesü gördüm.
+952,cofay,harmonic_nonce,plural_vowel_harmony,Bahçedeki cofaylar çok güzeldi.,Bahçedeki cofayler çok güzeldi.
+953,cofay,harmonic_nonce,locative_vowel_harmony,Kedi cofayda uyuyordu.,Kedi cofayde uyuyordu.
+954,cofay,harmonic_nonce,locative_consonant_assimilation,Kedi cofayda uyuyordu.,Kedi cofayta uyuyordu.
+955,cofay,harmonic_nonce,ablative_vowel_harmony,Çocuk cofaydan korkuyordu.,Çocuk cofayden korkuyordu.
+956,cofay,harmonic_nonce,ablative_consonant_assimilation,Çocuk cofaydan korkuyordu.,Çocuk cofaytan korkuyordu.
+957,cofay,harmonic_nonce,accusative_backness,Dün cofayı gördüm.,Dün cofayi gördüm.
+958,cofay,harmonic_nonce,accusative_rounding,Dün cofayı gördüm.,Dün cofayu gördüm.
+959,cucu,harmonic_nonce,plural_vowel_harmony,Bahçedeki cucular çok güzeldi.,Bahçedeki cuculer çok güzeldi.
+960,cucu,harmonic_nonce,locative_vowel_harmony,Kedi cucuda uyuyordu.,Kedi cucude uyuyordu.
+961,cucu,harmonic_nonce,locative_consonant_assimilation,Kedi cucuda uyuyordu.,Kedi cucuta uyuyordu.
+962,cucu,harmonic_nonce,ablative_vowel_harmony,Çocuk cucudan korkuyordu.,Çocuk cucuden korkuyordu.
+963,cucu,harmonic_nonce,ablative_consonant_assimilation,Çocuk cucudan korkuyordu.,Çocuk cucutan korkuyordu.
+964,cucu,harmonic_nonce,accusative_backness,Dün cucuyu gördüm.,Dün cucuyü gördüm.
+965,cucu,harmonic_nonce,accusative_rounding,Dün cucuyu gördüm.,Dün cucuyı gördüm.
+966,cuvuş,harmonic_nonce,plural_vowel_harmony,Bahçedeki cuvuşlar çok güzeldi.,Bahçedeki cuvuşler çok güzeldi.
+967,cuvuş,harmonic_nonce,locative_vowel_harmony,Kedi cuvuşta uyuyordu.,Kedi cuvuşte uyuyordu.
+968,cuvuş,harmonic_nonce,locative_consonant_assimilation,Kedi cuvuşta uyuyordu.,Kedi cuvuşda uyuyordu.
+969,cuvuş,harmonic_nonce,ablative_vowel_harmony,Çocuk cuvuştan korkuyordu.,Çocuk cuvuşten korkuyordu.
+970,cuvuş,harmonic_nonce,ablative_consonant_assimilation,Çocuk cuvuştan korkuyordu.,Çocuk cuvuşdan korkuyordu.
+971,cuvuş,harmonic_nonce,accusative_backness,Dün cuvuşu gördüm.,Dün cuvuşü gördüm.
+972,cuvuş,harmonic_nonce,accusative_rounding,Dün cuvuşu gördüm.,Dün cuvuşı gördüm.
+973,cüşes,harmonic_nonce,plural_vowel_harmony,Bahçedeki cüşesler çok güzeldi.,Bahçedeki cüşeslar çok güzeldi.
+974,cüşes,harmonic_nonce,locative_vowel_harmony,Kedi cüşeste uyuyordu.,Kedi cüşesta uyuyordu.
+975,cüşes,harmonic_nonce,locative_consonant_assimilation,Kedi cüşeste uyuyordu.,Kedi cüşesde uyuyordu.
+976,cüşes,harmonic_nonce,ablative_vowel_harmony,Çocuk cüşesten korkuyordu.,Çocuk cüşestan korkuyordu.
+977,cüşes,harmonic_nonce,ablative_consonant_assimilation,Çocuk cüşesten korkuyordu.,Çocuk cüşesden korkuyordu.
+978,cüşes,harmonic_nonce,accusative_backness,Dün cüşesi gördüm.,Dün cüşesı gördüm.
+979,cüşes,harmonic_nonce,accusative_rounding,Dün cüşesi gördüm.,Dün cüşesü gördüm.
+980,dadıs,harmonic_nonce,plural_vowel_harmony,Bahçedeki dadıslar çok güzeldi.,Bahçedeki dadısler çok güzeldi.
+981,dadıs,harmonic_nonce,locative_vowel_harmony,Kedi dadısta uyuyordu.,Kedi dadıste uyuyordu.
+982,dadıs,harmonic_nonce,locative_consonant_assimilation,Kedi dadısta uyuyordu.,Kedi dadısda uyuyordu.
+983,dadıs,harmonic_nonce,ablative_vowel_harmony,Çocuk dadıstan korkuyordu.,Çocuk dadısten korkuyordu.
+984,dadıs,harmonic_nonce,ablative_consonant_assimilation,Çocuk dadıstan korkuyordu.,Çocuk dadısdan korkuyordu.
+985,dadıs,harmonic_nonce,accusative_backness,Dün dadısı gördüm.,Dün dadısi gördüm.
+986,dadıs,harmonic_nonce,accusative_rounding,Dün dadısı gördüm.,Dün dadısu gördüm.
+987,depiy,harmonic_nonce,plural_vowel_harmony,Bahçedeki depiyler çok güzeldi.,Bahçedeki depiylar çok güzeldi.
+988,depiy,harmonic_nonce,locative_vowel_harmony,Kedi depiyde uyuyordu.,Kedi depiyda uyuyordu.
+989,depiy,harmonic_nonce,locative_consonant_assimilation,Kedi depiyde uyuyordu.,Kedi depiyte uyuyordu.
+990,depiy,harmonic_nonce,ablative_vowel_harmony,Çocuk depiyden korkuyordu.,Çocuk depiydan korkuyordu.
+991,depiy,harmonic_nonce,ablative_consonant_assimilation,Çocuk depiyden korkuyordu.,Çocuk depiyten korkuyordu.
+992,depiy,harmonic_nonce,accusative_backness,Dün depiyi gördüm.,Dün depiyı gördüm.
+993,depiy,harmonic_nonce,accusative_rounding,Dün depiyi gördüm.,Dün depiyü gördüm.
+994,dizeş,harmonic_nonce,plural_vowel_harmony,Bahçedeki dizeşler çok güzeldi.,Bahçedeki dizeşlar çok güzeldi.
+995,dizeş,harmonic_nonce,locative_vowel_harmony,Kedi dizeşte uyuyordu.,Kedi dizeşta uyuyordu.
+996,dizeş,harmonic_nonce,locative_consonant_assimilation,Kedi dizeşte uyuyordu.,Kedi dizeşde uyuyordu.
+997,dizeş,harmonic_nonce,ablative_vowel_harmony,Çocuk dizeşten korkuyordu.,Çocuk dizeştan korkuyordu.
+998,dizeş,harmonic_nonce,ablative_consonant_assimilation,Çocuk dizeşten korkuyordu.,Çocuk dizeşden korkuyordu.
+999,dizeş,harmonic_nonce,accusative_backness,Dün dizeşi gördüm.,Dün dizeşı gördüm.
+1000,dizeş,harmonic_nonce,accusative_rounding,Dün dizeşi gördüm.,Dün dizeşü gördüm.
+1001,döse,harmonic_nonce,plural_vowel_harmony,Bahçedeki döseler çok güzeldi.,Bahçedeki döselar çok güzeldi.
+1002,döse,harmonic_nonce,locative_vowel_harmony,Kedi dösede uyuyordu.,Kedi döseda uyuyordu.
+1003,döse,harmonic_nonce,locative_consonant_assimilation,Kedi dösede uyuyordu.,Kedi dösete uyuyordu.
+1004,döse,harmonic_nonce,ablative_vowel_harmony,Çocuk döseden korkuyordu.,Çocuk dösedan korkuyordu.
+1005,döse,harmonic_nonce,ablative_consonant_assimilation,Çocuk döseden korkuyordu.,Çocuk döseten korkuyordu.
+1006,döse,harmonic_nonce,accusative_backness,Dün döseyi gördüm.,Dün döseyı gördüm.
+1007,döse,harmonic_nonce,accusative_rounding,Dün döseyi gördüm.,Dün döseyü gördüm.
+1008,dıcaf,harmonic_nonce,plural_vowel_harmony,Bahçedeki dıcaflar çok güzeldi.,Bahçedeki dıcafler çok güzeldi.
+1009,dıcaf,harmonic_nonce,locative_vowel_harmony,Kedi dıcafta uyuyordu.,Kedi dıcafte uyuyordu.
+1010,dıcaf,harmonic_nonce,locative_consonant_assimilation,Kedi dıcafta uyuyordu.,Kedi dıcafda uyuyordu.
+1011,dıcaf,harmonic_nonce,ablative_vowel_harmony,Çocuk dıcaftan korkuyordu.,Çocuk dıcaften korkuyordu.
+1012,dıcaf,harmonic_nonce,ablative_consonant_assimilation,Çocuk dıcaftan korkuyordu.,Çocuk dıcafdan korkuyordu.
+1013,dıcaf,harmonic_nonce,accusative_backness,Dün dıcafı gördüm.,Dün dıcafi gördüm.
+1014,dıcaf,harmonic_nonce,accusative_rounding,Dün dıcafı gördüm.,Dün dıcafu gördüm.
+1015,fakıf,harmonic_nonce,plural_vowel_harmony,Bahçedeki fakıflar çok güzeldi.,Bahçedeki fakıfler çok güzeldi.
+1016,fakıf,harmonic_nonce,locative_vowel_harmony,Kedi fakıfta uyuyordu.,Kedi fakıfte uyuyordu.
+1017,fakıf,harmonic_nonce,locative_consonant_assimilation,Kedi fakıfta uyuyordu.,Kedi fakıfda uyuyordu.
+1018,fakıf,harmonic_nonce,ablative_vowel_harmony,Çocuk fakıftan korkuyordu.,Çocuk fakıften korkuyordu.
+1019,fakıf,harmonic_nonce,ablative_consonant_assimilation,Çocuk fakıftan korkuyordu.,Çocuk fakıfdan korkuyordu.
+1020,fakıf,harmonic_nonce,accusative_backness,Dün fakıfı gördüm.,Dün fakıfi gördüm.
+1021,fakıf,harmonic_nonce,accusative_rounding,Dün fakıfı gördüm.,Dün fakıfu gördüm.
+1022,fisis,harmonic_nonce,plural_vowel_harmony,Bahçedeki fisisler çok güzeldi.,Bahçedeki fisislar çok güzeldi.
+1023,fisis,harmonic_nonce,locative_vowel_harmony,Kedi fisiste uyuyordu.,Kedi fisista uyuyordu.
+1024,fisis,harmonic_nonce,locative_consonant_assimilation,Kedi fisiste uyuyordu.,Kedi fisisde uyuyordu.
+1025,fisis,harmonic_nonce,ablative_vowel_harmony,Çocuk fisisten korkuyordu.,Çocuk fisistan korkuyordu.
+1026,fisis,harmonic_nonce,ablative_consonant_assimilation,Çocuk fisisten korkuyordu.,Çocuk fisisden korkuyordu.
+1027,fisis,harmonic_nonce,accusative_backness,Dün fisisi gördüm.,Dün fisisı gördüm.
+1028,fisis,harmonic_nonce,accusative_rounding,Dün fisisi gördüm.,Dün fisisü gördüm.
+1029,fotur,harmonic_nonce,plural_vowel_harmony,Bahçedeki foturlar çok güzeldi.,Bahçedeki foturler çok güzeldi.
+1030,fotur,harmonic_nonce,locative_vowel_harmony,Kedi foturda uyuyordu.,Kedi foturde uyuyordu.
+1031,fotur,harmonic_nonce,locative_consonant_assimilation,Kedi foturda uyuyordu.,Kedi foturta uyuyordu.
+1032,fotur,harmonic_nonce,ablative_vowel_harmony,Çocuk foturdan korkuyordu.,Çocuk foturden korkuyordu.
+1033,fotur,harmonic_nonce,ablative_consonant_assimilation,Çocuk foturdan korkuyordu.,Çocuk foturtan korkuyordu.
+1034,fotur,harmonic_nonce,accusative_backness,Dün foturu gördüm.,Dün foturü gördüm.
+1035,fotur,harmonic_nonce,accusative_rounding,Dün foturu gördüm.,Dün foturı gördüm.
+1036,fuvaş,harmonic_nonce,plural_vowel_harmony,Bahçedeki fuvaşlar çok güzeldi.,Bahçedeki fuvaşler çok güzeldi.
+1037,fuvaş,harmonic_nonce,locative_vowel_harmony,Kedi fuvaşta uyuyordu.,Kedi fuvaşte uyuyordu.
+1038,fuvaş,harmonic_nonce,locative_consonant_assimilation,Kedi fuvaşta uyuyordu.,Kedi fuvaşda uyuyordu.
+1039,fuvaş,harmonic_nonce,ablative_vowel_harmony,Çocuk fuvaştan korkuyordu.,Çocuk fuvaşten korkuyordu.
+1040,fuvaş,harmonic_nonce,ablative_consonant_assimilation,Çocuk fuvaştan korkuyordu.,Çocuk fuvaşdan korkuyordu.
+1041,fuvaş,harmonic_nonce,accusative_backness,Dün fuvaşı gördüm.,Dün fuvaşi gördüm.
+1042,fuvaş,harmonic_nonce,accusative_rounding,Dün fuvaşı gördüm.,Dün fuvaşu gördüm.
+1043,fünef,harmonic_nonce,plural_vowel_harmony,Bahçedeki fünefler çok güzeldi.,Bahçedeki füneflar çok güzeldi.
+1044,fünef,harmonic_nonce,locative_vowel_harmony,Kedi fünefte uyuyordu.,Kedi fünefta uyuyordu.
+1045,fünef,harmonic_nonce,locative_consonant_assimilation,Kedi fünefte uyuyordu.,Kedi fünefde uyuyordu.
+1046,fünef,harmonic_nonce,ablative_vowel_harmony,Çocuk füneften korkuyordu.,Çocuk füneftan korkuyordu.
+1047,fünef,harmonic_nonce,ablative_consonant_assimilation,Çocuk füneften korkuyordu.,Çocuk fünefden korkuyordu.
+1048,fünef,harmonic_nonce,accusative_backness,Dün fünefi gördüm.,Dün fünefı gördüm.
+1049,fünef,harmonic_nonce,accusative_rounding,Dün fünefi gördüm.,Dün fünefü gördüm.
+1050,bifu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki bifular çok güzeldi.,Bahçedeki bifuler çok güzeldi.
+1051,bifu,disharmonic_nonce,locative_vowel_harmony,Kedi bifuda uyuyordu.,Kedi bifude uyuyordu.
+1052,bifu,disharmonic_nonce,locative_consonant_assimilation,Kedi bifuda uyuyordu.,Kedi bifuta uyuyordu.
+1053,bifu,disharmonic_nonce,ablative_vowel_harmony,Çocuk bifudan korkuyordu.,Çocuk bifuden korkuyordu.
+1054,bifu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk bifudan korkuyordu.,Çocuk bifutan korkuyordu.
+1055,bifu,disharmonic_nonce,accusative_backness,Dün bifuyu gördüm.,Dün bifuyü gördüm.
+1056,bifu,disharmonic_nonce,accusative_rounding,Dün bifuyu gördüm.,Dün bifuyı gördüm.
+1057,bölaş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki bölaşlar çok güzeldi.,Bahçedeki bölaşler çok güzeldi.
+1058,bölaş,disharmonic_nonce,locative_vowel_harmony,Kedi bölaşta uyuyordu.,Kedi bölaşte uyuyordu.
+1059,bölaş,disharmonic_nonce,locative_consonant_assimilation,Kedi bölaşta uyuyordu.,Kedi bölaşda uyuyordu.
+1060,bölaş,disharmonic_nonce,ablative_vowel_harmony,Çocuk bölaştan korkuyordu.,Çocuk bölaşten korkuyordu.
+1061,bölaş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk bölaştan korkuyordu.,Çocuk bölaşdan korkuyordu.
+1062,bölaş,disharmonic_nonce,accusative_backness,Dün bölaşı gördüm.,Dün bölaşi gördüm.
+1063,bölaş,disharmonic_nonce,accusative_rounding,Dün bölaşı gördüm.,Dün bölaşu gördüm.
+1064,bövah,disharmonic_nonce,plural_vowel_harmony,Bahçedeki bövahlar çok güzeldi.,Bahçedeki bövahler çok güzeldi.
+1065,bövah,disharmonic_nonce,locative_vowel_harmony,Kedi bövahta uyuyordu.,Kedi bövahte uyuyordu.
+1066,bövah,disharmonic_nonce,locative_consonant_assimilation,Kedi bövahta uyuyordu.,Kedi bövahda uyuyordu.
+1067,bövah,disharmonic_nonce,ablative_vowel_harmony,Çocuk bövahtan korkuyordu.,Çocuk bövahten korkuyordu.
+1068,bövah,disharmonic_nonce,ablative_consonant_assimilation,Çocuk bövahtan korkuyordu.,Çocuk bövahdan korkuyordu.
+1069,bövah,disharmonic_nonce,accusative_backness,Dün bövahı gördüm.,Dün bövahi gördüm.
+1070,bövah,disharmonic_nonce,accusative_rounding,Dün bövahı gördüm.,Dün bövahu gördüm.
+1071,bükas,disharmonic_nonce,plural_vowel_harmony,Bahçedeki bükaslar çok güzeldi.,Bahçedeki bükasler çok güzeldi.
+1072,bükas,disharmonic_nonce,locative_vowel_harmony,Kedi bükasta uyuyordu.,Kedi bükaste uyuyordu.
+1073,bükas,disharmonic_nonce,locative_consonant_assimilation,Kedi bükasta uyuyordu.,Kedi bükasda uyuyordu.
+1074,bükas,disharmonic_nonce,ablative_vowel_harmony,Çocuk bükastan korkuyordu.,Çocuk bükasten korkuyordu.
+1075,bükas,disharmonic_nonce,ablative_consonant_assimilation,Çocuk bükastan korkuyordu.,Çocuk bükasdan korkuyordu.
+1076,bükas,disharmonic_nonce,accusative_backness,Dün bükası gördüm.,Dün bükasi gördüm.
+1077,bükas,disharmonic_nonce,accusative_rounding,Dün bükası gördüm.,Dün bükasu gördüm.
+1078,cefo,disharmonic_nonce,plural_vowel_harmony,Bahçedeki cefolar çok güzeldi.,Bahçedeki cefoler çok güzeldi.
+1079,cefo,disharmonic_nonce,locative_vowel_harmony,Kedi cefoda uyuyordu.,Kedi cefode uyuyordu.
+1080,cefo,disharmonic_nonce,locative_consonant_assimilation,Kedi cefoda uyuyordu.,Kedi cefota uyuyordu.
+1081,cefo,disharmonic_nonce,ablative_vowel_harmony,Çocuk cefodan korkuyordu.,Çocuk cefoden korkuyordu.
+1082,cefo,disharmonic_nonce,ablative_consonant_assimilation,Çocuk cefodan korkuyordu.,Çocuk cefotan korkuyordu.
+1083,cefo,disharmonic_nonce,accusative_backness,Dün cefoyu gördüm.,Dün cefoyü gördüm.
+1084,cefo,disharmonic_nonce,accusative_rounding,Dün cefoyu gördüm.,Dün cefoyı gördüm.
+1085,cicus,disharmonic_nonce,plural_vowel_harmony,Bahçedeki cicuslar çok güzeldi.,Bahçedeki cicusler çok güzeldi.
+1086,cicus,disharmonic_nonce,locative_vowel_harmony,Kedi cicusta uyuyordu.,Kedi cicuste uyuyordu.
+1087,cicus,disharmonic_nonce,locative_consonant_assimilation,Kedi cicusta uyuyordu.,Kedi cicusda uyuyordu.
+1088,cicus,disharmonic_nonce,ablative_vowel_harmony,Çocuk cicustan korkuyordu.,Çocuk cicusten korkuyordu.
+1089,cicus,disharmonic_nonce,ablative_consonant_assimilation,Çocuk cicustan korkuyordu.,Çocuk cicusdan korkuyordu.
+1090,cicus,disharmonic_nonce,accusative_backness,Dün cicusu gördüm.,Dün cicusü gördüm.
+1091,cicus,disharmonic_nonce,accusative_rounding,Dün cicusu gördüm.,Dün cicusı gördüm.
+1092,cugiş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki cugişler çok güzeldi.,Bahçedeki cugişlar çok güzeldi.
+1093,cugiş,disharmonic_nonce,locative_vowel_harmony,Kedi cugişte uyuyordu.,Kedi cugişta uyuyordu.
+1094,cugiş,disharmonic_nonce,locative_consonant_assimilation,Kedi cugişte uyuyordu.,Kedi cugişde uyuyordu.
+1095,cugiş,disharmonic_nonce,ablative_vowel_harmony,Çocuk cugişten korkuyordu.,Çocuk cugiştan korkuyordu.
+1096,cugiş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk cugişten korkuyordu.,Çocuk cugişden korkuyordu.
+1097,cugiş,disharmonic_nonce,accusative_backness,Dün cugişi gördüm.,Dün cugişı gördüm.
+1098,cugiş,disharmonic_nonce,accusative_rounding,Dün cugişi gördüm.,Dün cugişü gördüm.
+1099,curös,disharmonic_nonce,plural_vowel_harmony,Bahçedeki curösler çok güzeldi.,Bahçedeki curöslar çok güzeldi.
+1100,curös,disharmonic_nonce,locative_vowel_harmony,Kedi curöste uyuyordu.,Kedi curösta uyuyordu.
+1101,curös,disharmonic_nonce,locative_consonant_assimilation,Kedi curöste uyuyordu.,Kedi curösde uyuyordu.
+1102,curös,disharmonic_nonce,ablative_vowel_harmony,Çocuk curösten korkuyordu.,Çocuk curöstan korkuyordu.
+1103,curös,disharmonic_nonce,ablative_consonant_assimilation,Çocuk curösten korkuyordu.,Çocuk curösden korkuyordu.
+1104,curös,disharmonic_nonce,accusative_backness,Dün curösü gördüm.,Dün curösu gördüm.
+1105,curös,disharmonic_nonce,accusative_rounding,Dün curösü gördüm.,Dün curösi gördüm.
+1106,cötı,disharmonic_nonce,plural_vowel_harmony,Bahçedeki cötılar çok güzeldi.,Bahçedeki cötıler çok güzeldi.
+1107,cötı,disharmonic_nonce,locative_vowel_harmony,Kedi cötıda uyuyordu.,Kedi cötıde uyuyordu.
+1108,cötı,disharmonic_nonce,locative_consonant_assimilation,Kedi cötıda uyuyordu.,Kedi cötıta uyuyordu.
+1109,cötı,disharmonic_nonce,ablative_vowel_harmony,Çocuk cötıdan korkuyordu.,Çocuk cötıden korkuyordu.
+1110,cötı,disharmonic_nonce,ablative_consonant_assimilation,Çocuk cötıdan korkuyordu.,Çocuk cötıtan korkuyordu.
+1111,cötı,disharmonic_nonce,accusative_backness,Dün cötıyı gördüm.,Dün cötıyi gördüm.
+1112,cötı,disharmonic_nonce,accusative_rounding,Dün cötıyı gördüm.,Dün cötıyu gördüm.
+1113,cüpuh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki cüpuhlar çok güzeldi.,Bahçedeki cüpuhler çok güzeldi.
+1114,cüpuh,disharmonic_nonce,locative_vowel_harmony,Kedi cüpuhta uyuyordu.,Kedi cüpuhte uyuyordu.
+1115,cüpuh,disharmonic_nonce,locative_consonant_assimilation,Kedi cüpuhta uyuyordu.,Kedi cüpuhda uyuyordu.
+1116,cüpuh,disharmonic_nonce,ablative_vowel_harmony,Çocuk cüpuhtan korkuyordu.,Çocuk cüpuhten korkuyordu.
+1117,cüpuh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk cüpuhtan korkuyordu.,Çocuk cüpuhdan korkuyordu.
+1118,cüpuh,disharmonic_nonce,accusative_backness,Dün cüpuhu gördüm.,Dün cüpuhü gördüm.
+1119,cüpuh,disharmonic_nonce,accusative_rounding,Dün cüpuhu gördüm.,Dün cüpuhı gördüm.
+1120,divu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki divular çok güzeldi.,Bahçedeki divuler çok güzeldi.
+1121,divu,disharmonic_nonce,locative_vowel_harmony,Kedi divuda uyuyordu.,Kedi divude uyuyordu.
+1122,divu,disharmonic_nonce,locative_consonant_assimilation,Kedi divuda uyuyordu.,Kedi divuta uyuyordu.
+1123,divu,disharmonic_nonce,ablative_vowel_harmony,Çocuk divudan korkuyordu.,Çocuk divuden korkuyordu.
+1124,divu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk divudan korkuyordu.,Çocuk divutan korkuyordu.
+1125,divu,disharmonic_nonce,accusative_backness,Dün divuyu gördüm.,Dün divuyü gördüm.
+1126,divu,disharmonic_nonce,accusative_rounding,Dün divuyu gördüm.,Dün divuyı gördüm.
+1127,dımös,disharmonic_nonce,plural_vowel_harmony,Bahçedeki dımösler çok güzeldi.,Bahçedeki dımöslar çok güzeldi.
+1128,dımös,disharmonic_nonce,locative_vowel_harmony,Kedi dımöste uyuyordu.,Kedi dımösta uyuyordu.
+1129,dımös,disharmonic_nonce,locative_consonant_assimilation,Kedi dımöste uyuyordu.,Kedi dımösde uyuyordu.
+1130,dımös,disharmonic_nonce,ablative_vowel_harmony,Çocuk dımösten korkuyordu.,Çocuk dımöstan korkuyordu.
+1131,dımös,disharmonic_nonce,ablative_consonant_assimilation,Çocuk dımösten korkuyordu.,Çocuk dımösden korkuyordu.
+1132,dımös,disharmonic_nonce,accusative_backness,Dün dımösü gördüm.,Dün dımösu gördüm.
+1133,dımös,disharmonic_nonce,accusative_rounding,Dün dımösü gördüm.,Dün dımösi gördüm.
+1134,dıçir,disharmonic_nonce,plural_vowel_harmony,Bahçedeki dıçirler çok güzeldi.,Bahçedeki dıçirlar çok güzeldi.
+1135,dıçir,disharmonic_nonce,locative_vowel_harmony,Kedi dıçirde uyuyordu.,Kedi dıçirda uyuyordu.
+1136,dıçir,disharmonic_nonce,locative_consonant_assimilation,Kedi dıçirde uyuyordu.,Kedi dıçirte uyuyordu.
+1137,dıçir,disharmonic_nonce,ablative_vowel_harmony,Çocuk dıçirden korkuyordu.,Çocuk dıçirdan korkuyordu.
+1138,dıçir,disharmonic_nonce,ablative_consonant_assimilation,Çocuk dıçirden korkuyordu.,Çocuk dıçirten korkuyordu.
+1139,dıçir,disharmonic_nonce,accusative_backness,Dün dıçiri gördüm.,Dün dıçirı gördüm.
+1140,dıçir,disharmonic_nonce,accusative_rounding,Dün dıçiri gördüm.,Dün dıçirü gördüm.
+1141,famim,disharmonic_nonce,plural_vowel_harmony,Bahçedeki famimler çok güzeldi.,Bahçedeki famimlar çok güzeldi.
+1142,famim,disharmonic_nonce,locative_vowel_harmony,Kedi famimde uyuyordu.,Kedi famimda uyuyordu.
+1143,famim,disharmonic_nonce,locative_consonant_assimilation,Kedi famimde uyuyordu.,Kedi famimte uyuyordu.
+1144,famim,disharmonic_nonce,ablative_vowel_harmony,Çocuk famimden korkuyordu.,Çocuk famimdan korkuyordu.
+1145,famim,disharmonic_nonce,ablative_consonant_assimilation,Çocuk famimden korkuyordu.,Çocuk famimten korkuyordu.
+1146,famim,disharmonic_nonce,accusative_backness,Dün famimi gördüm.,Dün famimı gördüm.
+1147,famim,disharmonic_nonce,accusative_rounding,Dün famimi gördüm.,Dün famimü gördüm.
+1148,fısöş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki fısöşler çok güzeldi.,Bahçedeki fısöşlar çok güzeldi.
+1149,fısöş,disharmonic_nonce,locative_vowel_harmony,Kedi fısöşte uyuyordu.,Kedi fısöşta uyuyordu.
+1150,fısöş,disharmonic_nonce,locative_consonant_assimilation,Kedi fısöşte uyuyordu.,Kedi fısöşde uyuyordu.
+1151,fısöş,disharmonic_nonce,ablative_vowel_harmony,Çocuk fısöşten korkuyordu.,Çocuk fısöştan korkuyordu.
+1152,fısöş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk fısöşten korkuyordu.,Çocuk fısöşden korkuyordu.
+1153,fısöş,disharmonic_nonce,accusative_backness,Dün fısöşü gördüm.,Dün fısöşu gördüm.
+1154,fısöş,disharmonic_nonce,accusative_rounding,Dün fısöşü gördüm.,Dün fısöşi gördüm.
+1155,geşo,disharmonic_nonce,plural_vowel_harmony,Bahçedeki geşolar çok güzeldi.,Bahçedeki geşoler çok güzeldi.
+1156,geşo,disharmonic_nonce,locative_vowel_harmony,Kedi geşoda uyuyordu.,Kedi geşode uyuyordu.
+1157,geşo,disharmonic_nonce,locative_consonant_assimilation,Kedi geşoda uyuyordu.,Kedi geşota uyuyordu.
+1158,geşo,disharmonic_nonce,ablative_vowel_harmony,Çocuk geşodan korkuyordu.,Çocuk geşoden korkuyordu.
+1159,geşo,disharmonic_nonce,ablative_consonant_assimilation,Çocuk geşodan korkuyordu.,Çocuk geşotan korkuyordu.
+1160,geşo,disharmonic_nonce,accusative_backness,Dün geşoyu gördüm.,Dün geşoyü gördüm.
+1161,geşo,disharmonic_nonce,accusative_rounding,Dün geşoyu gördüm.,Dün geşoyı gördüm.
+1162,gibız,disharmonic_nonce,plural_vowel_harmony,Bahçedeki gibızlar çok güzeldi.,Bahçedeki gibızler çok güzeldi.
+1163,gibız,disharmonic_nonce,locative_vowel_harmony,Kedi gibızda uyuyordu.,Kedi gibızde uyuyordu.
+1164,gibız,disharmonic_nonce,locative_consonant_assimilation,Kedi gibızda uyuyordu.,Kedi gibızta uyuyordu.
+1165,gibız,disharmonic_nonce,ablative_vowel_harmony,Çocuk gibızdan korkuyordu.,Çocuk gibızden korkuyordu.
+1166,gibız,disharmonic_nonce,ablative_consonant_assimilation,Çocuk gibızdan korkuyordu.,Çocuk gibıztan korkuyordu.
+1167,gibız,disharmonic_nonce,accusative_backness,Dün gibızı gördüm.,Dün gibızi gördüm.
+1168,gibız,disharmonic_nonce,accusative_rounding,Dün gibızı gördüm.,Dün gibızu gördüm.
+1169,gica,disharmonic_nonce,plural_vowel_harmony,Bahçedeki gicalar çok güzeldi.,Bahçedeki gicaler çok güzeldi.
+1170,gica,disharmonic_nonce,locative_vowel_harmony,Kedi gicada uyuyordu.,Kedi gicade uyuyordu.
+1171,gica,disharmonic_nonce,locative_consonant_assimilation,Kedi gicada uyuyordu.,Kedi gicata uyuyordu.
+1172,gica,disharmonic_nonce,ablative_vowel_harmony,Çocuk gicadan korkuyordu.,Çocuk gicaden korkuyordu.
+1173,gica,disharmonic_nonce,ablative_consonant_assimilation,Çocuk gicadan korkuyordu.,Çocuk gicatan korkuyordu.
+1174,gica,disharmonic_nonce,accusative_backness,Dün gicayı gördüm.,Dün gicayi gördüm.
+1175,gica,disharmonic_nonce,accusative_rounding,Dün gicayı gördüm.,Dün gicayu gördüm.
+1176,gobön,disharmonic_nonce,plural_vowel_harmony,Bahçedeki gobönler çok güzeldi.,Bahçedeki gobönlar çok güzeldi.
+1177,gobön,disharmonic_nonce,locative_vowel_harmony,Kedi gobönde uyuyordu.,Kedi gobönda uyuyordu.
+1178,gobön,disharmonic_nonce,locative_consonant_assimilation,Kedi gobönde uyuyordu.,Kedi gobönte uyuyordu.
+1179,gobön,disharmonic_nonce,ablative_vowel_harmony,Çocuk gobönden korkuyordu.,Çocuk goböndan korkuyordu.
+1180,gobön,disharmonic_nonce,ablative_consonant_assimilation,Çocuk gobönden korkuyordu.,Çocuk gobönten korkuyordu.
+1181,gobön,disharmonic_nonce,accusative_backness,Dün gobönü gördüm.,Dün gobönu gördüm.
+1182,gobön,disharmonic_nonce,accusative_rounding,Dün gobönü gördüm.,Dün goböni gördüm.
+1183,gufeş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki gufeşler çok güzeldi.,Bahçedeki gufeşlar çok güzeldi.
+1184,gufeş,disharmonic_nonce,locative_vowel_harmony,Kedi gufeşte uyuyordu.,Kedi gufeşta uyuyordu.
+1185,gufeş,disharmonic_nonce,locative_consonant_assimilation,Kedi gufeşte uyuyordu.,Kedi gufeşde uyuyordu.
+1186,gufeş,disharmonic_nonce,ablative_vowel_harmony,Çocuk gufeşten korkuyordu.,Çocuk gufeştan korkuyordu.
+1187,gufeş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk gufeşten korkuyordu.,Çocuk gufeşden korkuyordu.
+1188,gufeş,disharmonic_nonce,accusative_backness,Dün gufeşi gördüm.,Dün gufeşı gördüm.
+1189,gufeş,disharmonic_nonce,accusative_rounding,Dün gufeşi gördüm.,Dün gufeşü gördüm.
+1190,guyüş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki guyüşler çok güzeldi.,Bahçedeki guyüşlar çok güzeldi.
+1191,guyüş,disharmonic_nonce,locative_vowel_harmony,Kedi guyüşte uyuyordu.,Kedi guyüşta uyuyordu.
+1192,guyüş,disharmonic_nonce,locative_consonant_assimilation,Kedi guyüşte uyuyordu.,Kedi guyüşde uyuyordu.
+1193,guyüş,disharmonic_nonce,ablative_vowel_harmony,Çocuk guyüşten korkuyordu.,Çocuk guyüştan korkuyordu.
+1194,guyüş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk guyüşten korkuyordu.,Çocuk guyüşden korkuyordu.
+1195,guyüş,disharmonic_nonce,accusative_backness,Dün guyüşü gördüm.,Dün guyüşu gördüm.
+1196,guyüş,disharmonic_nonce,accusative_rounding,Dün guyüşü gördüm.,Dün guyüşi gördüm.
+1197,güzuy,disharmonic_nonce,plural_vowel_harmony,Bahçedeki güzuylar çok güzeldi.,Bahçedeki güzuyler çok güzeldi.
+1198,güzuy,disharmonic_nonce,locative_vowel_harmony,Kedi güzuyda uyuyordu.,Kedi güzuyde uyuyordu.
+1199,güzuy,disharmonic_nonce,locative_consonant_assimilation,Kedi güzuyda uyuyordu.,Kedi güzuyta uyuyordu.
+1200,güzuy,disharmonic_nonce,ablative_vowel_harmony,Çocuk güzuydan korkuyordu.,Çocuk güzuyden korkuyordu.
+1201,güzuy,disharmonic_nonce,ablative_consonant_assimilation,Çocuk güzuydan korkuyordu.,Çocuk güzuytan korkuyordu.
+1202,güzuy,disharmonic_nonce,accusative_backness,Dün güzuyu gördüm.,Dün güzuyü gördüm.
+1203,güzuy,disharmonic_nonce,accusative_rounding,Dün güzuyu gördüm.,Dün güzuyı gördüm.
+1204,hifun,disharmonic_nonce,plural_vowel_harmony,Bahçedeki hifunlar çok güzeldi.,Bahçedeki hifunler çok güzeldi.
+1205,hifun,disharmonic_nonce,locative_vowel_harmony,Kedi hifunda uyuyordu.,Kedi hifunde uyuyordu.
+1206,hifun,disharmonic_nonce,locative_consonant_assimilation,Kedi hifunda uyuyordu.,Kedi hifunta uyuyordu.
+1207,hifun,disharmonic_nonce,ablative_vowel_harmony,Çocuk hifundan korkuyordu.,Çocuk hifunden korkuyordu.
+1208,hifun,disharmonic_nonce,ablative_consonant_assimilation,Çocuk hifundan korkuyordu.,Çocuk hifuntan korkuyordu.
+1209,hifun,disharmonic_nonce,accusative_backness,Dün hifunu gördüm.,Dün hifunü gördüm.
+1210,hifun,disharmonic_nonce,accusative_rounding,Dün hifunu gördüm.,Dün hifunı gördüm.
+1211,hupü,disharmonic_nonce,plural_vowel_harmony,Bahçedeki hupüler çok güzeldi.,Bahçedeki hupülar çok güzeldi.
+1212,hupü,disharmonic_nonce,locative_vowel_harmony,Kedi hupüde uyuyordu.,Kedi hupüda uyuyordu.
+1213,hupü,disharmonic_nonce,locative_consonant_assimilation,Kedi hupüde uyuyordu.,Kedi hupüte uyuyordu.
+1214,hupü,disharmonic_nonce,ablative_vowel_harmony,Çocuk hupüden korkuyordu.,Çocuk hupüdan korkuyordu.
+1215,hupü,disharmonic_nonce,ablative_consonant_assimilation,Çocuk hupüden korkuyordu.,Çocuk hupüten korkuyordu.
+1216,hupü,disharmonic_nonce,accusative_backness,Dün hupüyü gördüm.,Dün hupüyu gördüm.
+1217,hupü,disharmonic_nonce,accusative_rounding,Dün hupüyü gördüm.,Dün hupüyi gördüm.
+1218,höhuş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki höhuşlar çok güzeldi.,Bahçedeki höhuşler çok güzeldi.
+1219,höhuş,disharmonic_nonce,locative_vowel_harmony,Kedi höhuşta uyuyordu.,Kedi höhuşte uyuyordu.
+1220,höhuş,disharmonic_nonce,locative_consonant_assimilation,Kedi höhuşta uyuyordu.,Kedi höhuşda uyuyordu.
+1221,höhuş,disharmonic_nonce,ablative_vowel_harmony,Çocuk höhuştan korkuyordu.,Çocuk höhuşten korkuyordu.
+1222,höhuş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk höhuştan korkuyordu.,Çocuk höhuşdan korkuyordu.
+1223,höhuş,disharmonic_nonce,accusative_backness,Dün höhuşu gördüm.,Dün höhuşü gördüm.
+1224,höhuş,disharmonic_nonce,accusative_rounding,Dün höhuşu gördüm.,Dün höhuşı gördüm.
+1225,höyu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki höyular çok güzeldi.,Bahçedeki höyuler çok güzeldi.
+1226,höyu,disharmonic_nonce,locative_vowel_harmony,Kedi höyuda uyuyordu.,Kedi höyude uyuyordu.
+1227,höyu,disharmonic_nonce,locative_consonant_assimilation,Kedi höyuda uyuyordu.,Kedi höyuta uyuyordu.
+1228,höyu,disharmonic_nonce,ablative_vowel_harmony,Çocuk höyudan korkuyordu.,Çocuk höyuden korkuyordu.
+1229,höyu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk höyudan korkuyordu.,Çocuk höyutan korkuyordu.
+1230,höyu,disharmonic_nonce,accusative_backness,Dün höyuyu gördüm.,Dün höyuyü gördüm.
+1231,höyu,disharmonic_nonce,accusative_rounding,Dün höyuyu gördüm.,Dün höyuyı gördüm.
+1232,hülu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki hülular çok güzeldi.,Bahçedeki hüluler çok güzeldi.
+1233,hülu,disharmonic_nonce,locative_vowel_harmony,Kedi hüluda uyuyordu.,Kedi hülude uyuyordu.
+1234,hülu,disharmonic_nonce,locative_consonant_assimilation,Kedi hüluda uyuyordu.,Kedi hüluta uyuyordu.
+1235,hülu,disharmonic_nonce,ablative_vowel_harmony,Çocuk hüludan korkuyordu.,Çocuk hüluden korkuyordu.
+1236,hülu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk hüludan korkuyordu.,Çocuk hülutan korkuyordu.
+1237,hülu,disharmonic_nonce,accusative_backness,Dün hüluyu gördüm.,Dün hüluyü gördüm.
+1238,hülu,disharmonic_nonce,accusative_rounding,Dün hüluyu gördüm.,Dün hüluyı gördüm.
+1239,hümu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki hümular çok güzeldi.,Bahçedeki hümuler çok güzeldi.
+1240,hümu,disharmonic_nonce,locative_vowel_harmony,Kedi hümuda uyuyordu.,Kedi hümude uyuyordu.
+1241,hümu,disharmonic_nonce,locative_consonant_assimilation,Kedi hümuda uyuyordu.,Kedi hümuta uyuyordu.
+1242,hümu,disharmonic_nonce,ablative_vowel_harmony,Çocuk hümudan korkuyordu.,Çocuk hümuden korkuyordu.
+1243,hümu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk hümudan korkuyordu.,Çocuk hümutan korkuyordu.
+1244,hümu,disharmonic_nonce,accusative_backness,Dün hümuyu gördüm.,Dün hümuyü gördüm.
+1245,hümu,disharmonic_nonce,accusative_rounding,Dün hümuyu gördüm.,Dün hümuyı gördüm.
+1246,hıfi,disharmonic_nonce,plural_vowel_harmony,Bahçedeki hıfiler çok güzeldi.,Bahçedeki hıfilar çok güzeldi.
+1247,hıfi,disharmonic_nonce,locative_vowel_harmony,Kedi hıfide uyuyordu.,Kedi hıfida uyuyordu.
+1248,hıfi,disharmonic_nonce,locative_consonant_assimilation,Kedi hıfide uyuyordu.,Kedi hıfite uyuyordu.
+1249,hıfi,disharmonic_nonce,ablative_vowel_harmony,Çocuk hıfiden korkuyordu.,Çocuk hıfidan korkuyordu.
+1250,hıfi,disharmonic_nonce,ablative_consonant_assimilation,Çocuk hıfiden korkuyordu.,Çocuk hıfiten korkuyordu.
+1251,hıfi,disharmonic_nonce,accusative_backness,Dün hıfiyi gördüm.,Dün hıfiyı gördüm.
+1252,hıfi,disharmonic_nonce,accusative_rounding,Dün hıfiyi gördüm.,Dün hıfiyü gördüm.
+1253,keyol,disharmonic_nonce,plural_vowel_harmony,Bahçedeki keyollar çok güzeldi.,Bahçedeki keyoller çok güzeldi.
+1254,keyol,disharmonic_nonce,locative_vowel_harmony,Kedi keyolda uyuyordu.,Kedi keyolde uyuyordu.
+1255,keyol,disharmonic_nonce,locative_consonant_assimilation,Kedi keyolda uyuyordu.,Kedi keyolta uyuyordu.
+1256,keyol,disharmonic_nonce,ablative_vowel_harmony,Çocuk keyoldan korkuyordu.,Çocuk keyolden korkuyordu.
+1257,keyol,disharmonic_nonce,ablative_consonant_assimilation,Çocuk keyoldan korkuyordu.,Çocuk keyoltan korkuyordu.
+1258,keyol,disharmonic_nonce,accusative_backness,Dün keyolu gördüm.,Dün keyolü gördüm.
+1259,keyol,disharmonic_nonce,accusative_rounding,Dün keyolu gördüm.,Dün keyolı gördüm.
+1260,kucös,disharmonic_nonce,plural_vowel_harmony,Bahçedeki kucösler çok güzeldi.,Bahçedeki kucöslar çok güzeldi.
+1261,kucös,disharmonic_nonce,locative_vowel_harmony,Kedi kucöste uyuyordu.,Kedi kucösta uyuyordu.
+1262,kucös,disharmonic_nonce,locative_consonant_assimilation,Kedi kucöste uyuyordu.,Kedi kucösde uyuyordu.
+1263,kucös,disharmonic_nonce,ablative_vowel_harmony,Çocuk kucösten korkuyordu.,Çocuk kucöstan korkuyordu.
+1264,kucös,disharmonic_nonce,ablative_consonant_assimilation,Çocuk kucösten korkuyordu.,Çocuk kucösden korkuyordu.
+1265,kucös,disharmonic_nonce,accusative_backness,Dün kucösü gördüm.,Dün kucösu gördüm.
+1266,kucös,disharmonic_nonce,accusative_rounding,Dün kucösü gördüm.,Dün kucösi gördüm.
+1267,kuyür,disharmonic_nonce,plural_vowel_harmony,Bahçedeki kuyürler çok güzeldi.,Bahçedeki kuyürlar çok güzeldi.
+1268,kuyür,disharmonic_nonce,locative_vowel_harmony,Kedi kuyürde uyuyordu.,Kedi kuyürda uyuyordu.
+1269,kuyür,disharmonic_nonce,locative_consonant_assimilation,Kedi kuyürde uyuyordu.,Kedi kuyürte uyuyordu.
+1270,kuyür,disharmonic_nonce,ablative_vowel_harmony,Çocuk kuyürden korkuyordu.,Çocuk kuyürdan korkuyordu.
+1271,kuyür,disharmonic_nonce,ablative_consonant_assimilation,Çocuk kuyürden korkuyordu.,Çocuk kuyürten korkuyordu.
+1272,kuyür,disharmonic_nonce,accusative_backness,Dün kuyürü gördüm.,Dün kuyüru gördüm.
+1273,kuyür,disharmonic_nonce,accusative_rounding,Dün kuyürü gördüm.,Dün kuyüri gördüm.
+1274,köçu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki köçular çok güzeldi.,Bahçedeki köçuler çok güzeldi.
+1275,köçu,disharmonic_nonce,locative_vowel_harmony,Kedi köçuda uyuyordu.,Kedi köçude uyuyordu.
+1276,köçu,disharmonic_nonce,locative_consonant_assimilation,Kedi köçuda uyuyordu.,Kedi köçuta uyuyordu.
+1277,köçu,disharmonic_nonce,ablative_vowel_harmony,Çocuk köçudan korkuyordu.,Çocuk köçuden korkuyordu.
+1278,köçu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk köçudan korkuyordu.,Çocuk köçutan korkuyordu.
+1279,köçu,disharmonic_nonce,accusative_backness,Dün köçuyu gördüm.,Dün köçuyü gördüm.
+1280,köçu,disharmonic_nonce,accusative_rounding,Dün köçuyu gördüm.,Dün köçuyı gördüm.
+1281,kımüş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki kımüşler çok güzeldi.,Bahçedeki kımüşlar çok güzeldi.
+1282,kımüş,disharmonic_nonce,locative_vowel_harmony,Kedi kımüşte uyuyordu.,Kedi kımüşta uyuyordu.
+1283,kımüş,disharmonic_nonce,locative_consonant_assimilation,Kedi kımüşte uyuyordu.,Kedi kımüşde uyuyordu.
+1284,kımüş,disharmonic_nonce,ablative_vowel_harmony,Çocuk kımüşten korkuyordu.,Çocuk kımüştan korkuyordu.
+1285,kımüş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk kımüşten korkuyordu.,Çocuk kımüşden korkuyordu.
+1286,kımüş,disharmonic_nonce,accusative_backness,Dün kımüşü gördüm.,Dün kımüşu gördüm.
+1287,kımüş,disharmonic_nonce,accusative_rounding,Dün kımüşü gördüm.,Dün kımüşi gördüm.
+1288,layöh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki layöhler çok güzeldi.,Bahçedeki layöhlar çok güzeldi.
+1289,layöh,disharmonic_nonce,locative_vowel_harmony,Kedi layöhte uyuyordu.,Kedi layöhta uyuyordu.
+1290,layöh,disharmonic_nonce,locative_consonant_assimilation,Kedi layöhte uyuyordu.,Kedi layöhde uyuyordu.
+1291,layöh,disharmonic_nonce,ablative_vowel_harmony,Çocuk layöhten korkuyordu.,Çocuk layöhtan korkuyordu.
+1292,layöh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk layöhten korkuyordu.,Çocuk layöhden korkuyordu.
+1293,layöh,disharmonic_nonce,accusative_backness,Dün layöhü gördüm.,Dün layöhu gördüm.
+1294,layöh,disharmonic_nonce,accusative_rounding,Dün layöhü gördüm.,Dün layöhi gördüm.
+1295,legos,disharmonic_nonce,plural_vowel_harmony,Bahçedeki legoslar çok güzeldi.,Bahçedeki legosler çok güzeldi.
+1296,legos,disharmonic_nonce,locative_vowel_harmony,Kedi legosta uyuyordu.,Kedi legoste uyuyordu.
+1297,legos,disharmonic_nonce,locative_consonant_assimilation,Kedi legosta uyuyordu.,Kedi legosda uyuyordu.
+1298,legos,disharmonic_nonce,ablative_vowel_harmony,Çocuk legostan korkuyordu.,Çocuk legosten korkuyordu.
+1299,legos,disharmonic_nonce,ablative_consonant_assimilation,Çocuk legostan korkuyordu.,Çocuk legosdan korkuyordu.
+1300,legos,disharmonic_nonce,accusative_backness,Dün legosu gördüm.,Dün legosü gördüm.
+1301,legos,disharmonic_nonce,accusative_rounding,Dün legosu gördüm.,Dün legosı gördüm.
+1302,lödus,disharmonic_nonce,plural_vowel_harmony,Bahçedeki löduslar çok güzeldi.,Bahçedeki lödusler çok güzeldi.
+1303,lödus,disharmonic_nonce,locative_vowel_harmony,Kedi lödusta uyuyordu.,Kedi löduste uyuyordu.
+1304,lödus,disharmonic_nonce,locative_consonant_assimilation,Kedi lödusta uyuyordu.,Kedi lödusda uyuyordu.
+1305,lödus,disharmonic_nonce,ablative_vowel_harmony,Çocuk lödustan korkuyordu.,Çocuk lödusten korkuyordu.
+1306,lödus,disharmonic_nonce,ablative_consonant_assimilation,Çocuk lödustan korkuyordu.,Çocuk lödusdan korkuyordu.
+1307,lödus,disharmonic_nonce,accusative_backness,Dün lödusu gördüm.,Dün lödusü gördüm.
+1308,lödus,disharmonic_nonce,accusative_rounding,Dün lödusu gördüm.,Dün lödusı gördüm.
+1309,lübıl,disharmonic_nonce,plural_vowel_harmony,Bahçedeki lübıllar çok güzeldi.,Bahçedeki lübıller çok güzeldi.
+1310,lübıl,disharmonic_nonce,locative_vowel_harmony,Kedi lübılda uyuyordu.,Kedi lübılde uyuyordu.
+1311,lübıl,disharmonic_nonce,locative_consonant_assimilation,Kedi lübılda uyuyordu.,Kedi lübılta uyuyordu.
+1312,lübıl,disharmonic_nonce,ablative_vowel_harmony,Çocuk lübıldan korkuyordu.,Çocuk lübılden korkuyordu.
+1313,lübıl,disharmonic_nonce,ablative_consonant_assimilation,Çocuk lübıldan korkuyordu.,Çocuk lübıltan korkuyordu.
+1314,lübıl,disharmonic_nonce,accusative_backness,Dün lübılı gördüm.,Dün lübıli gördüm.
+1315,lübıl,disharmonic_nonce,accusative_rounding,Dün lübılı gördüm.,Dün lübılu gördüm.
+1316,lüçaş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki lüçaşlar çok güzeldi.,Bahçedeki lüçaşler çok güzeldi.
+1317,lüçaş,disharmonic_nonce,locative_vowel_harmony,Kedi lüçaşta uyuyordu.,Kedi lüçaşte uyuyordu.
+1318,lüçaş,disharmonic_nonce,locative_consonant_assimilation,Kedi lüçaşta uyuyordu.,Kedi lüçaşda uyuyordu.
+1319,lüçaş,disharmonic_nonce,ablative_vowel_harmony,Çocuk lüçaştan korkuyordu.,Çocuk lüçaşten korkuyordu.
+1320,lüçaş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk lüçaştan korkuyordu.,Çocuk lüçaşdan korkuyordu.
+1321,lüçaş,disharmonic_nonce,accusative_backness,Dün lüçaşı gördüm.,Dün lüçaşi gördüm.
+1322,lüçaş,disharmonic_nonce,accusative_rounding,Dün lüçaşı gördüm.,Dün lüçaşu gördüm.
+1323,maşiz,disharmonic_nonce,plural_vowel_harmony,Bahçedeki maşizler çok güzeldi.,Bahçedeki maşizlar çok güzeldi.
+1324,maşiz,disharmonic_nonce,locative_vowel_harmony,Kedi maşizde uyuyordu.,Kedi maşizda uyuyordu.
+1325,maşiz,disharmonic_nonce,locative_consonant_assimilation,Kedi maşizde uyuyordu.,Kedi maşizte uyuyordu.
+1326,maşiz,disharmonic_nonce,ablative_vowel_harmony,Çocuk maşizden korkuyordu.,Çocuk maşizdan korkuyordu.
+1327,maşiz,disharmonic_nonce,ablative_consonant_assimilation,Çocuk maşizden korkuyordu.,Çocuk maşizten korkuyordu.
+1328,maşiz,disharmonic_nonce,accusative_backness,Dün maşizi gördüm.,Dün maşizı gördüm.
+1329,maşiz,disharmonic_nonce,accusative_rounding,Dün maşizi gördüm.,Dün maşizü gördüm.
+1330,möraf,disharmonic_nonce,plural_vowel_harmony,Bahçedeki möraflar çok güzeldi.,Bahçedeki mörafler çok güzeldi.
+1331,möraf,disharmonic_nonce,locative_vowel_harmony,Kedi mörafta uyuyordu.,Kedi mörafte uyuyordu.
+1332,möraf,disharmonic_nonce,locative_consonant_assimilation,Kedi mörafta uyuyordu.,Kedi mörafda uyuyordu.
+1333,möraf,disharmonic_nonce,ablative_vowel_harmony,Çocuk möraftan korkuyordu.,Çocuk möraften korkuyordu.
+1334,möraf,disharmonic_nonce,ablative_consonant_assimilation,Çocuk möraftan korkuyordu.,Çocuk mörafdan korkuyordu.
+1335,möraf,disharmonic_nonce,accusative_backness,Dün mörafı gördüm.,Dün mörafi gördüm.
+1336,möraf,disharmonic_nonce,accusative_rounding,Dün mörafı gördüm.,Dün mörafu gördüm.
+1337,mıgiş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki mıgişler çok güzeldi.,Bahçedeki mıgişlar çok güzeldi.
+1338,mıgiş,disharmonic_nonce,locative_vowel_harmony,Kedi mıgişte uyuyordu.,Kedi mıgişta uyuyordu.
+1339,mıgiş,disharmonic_nonce,locative_consonant_assimilation,Kedi mıgişte uyuyordu.,Kedi mıgişde uyuyordu.
+1340,mıgiş,disharmonic_nonce,ablative_vowel_harmony,Çocuk mıgişten korkuyordu.,Çocuk mıgiştan korkuyordu.
+1341,mıgiş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk mıgişten korkuyordu.,Çocuk mıgişden korkuyordu.
+1342,mıgiş,disharmonic_nonce,accusative_backness,Dün mıgişi gördüm.,Dün mıgişı gördüm.
+1343,mıgiş,disharmonic_nonce,accusative_rounding,Dün mıgişi gördüm.,Dün mıgişü gördüm.
+1344,mımey,disharmonic_nonce,plural_vowel_harmony,Bahçedeki mımeyler çok güzeldi.,Bahçedeki mımeylar çok güzeldi.
+1345,mımey,disharmonic_nonce,locative_vowel_harmony,Kedi mımeyde uyuyordu.,Kedi mımeyda uyuyordu.
+1346,mımey,disharmonic_nonce,locative_consonant_assimilation,Kedi mımeyde uyuyordu.,Kedi mımeyte uyuyordu.
+1347,mımey,disharmonic_nonce,ablative_vowel_harmony,Çocuk mımeyden korkuyordu.,Çocuk mımeydan korkuyordu.
+1348,mımey,disharmonic_nonce,ablative_consonant_assimilation,Çocuk mımeyden korkuyordu.,Çocuk mımeyten korkuyordu.
+1349,mımey,disharmonic_nonce,accusative_backness,Dün mımeyi gördüm.,Dün mımeyı gördüm.
+1350,mımey,disharmonic_nonce,accusative_rounding,Dün mımeyi gördüm.,Dün mımeyü gördüm.
+1351,mımez,disharmonic_nonce,plural_vowel_harmony,Bahçedeki mımezler çok güzeldi.,Bahçedeki mımezlar çok güzeldi.
+1352,mımez,disharmonic_nonce,locative_vowel_harmony,Kedi mımezde uyuyordu.,Kedi mımezda uyuyordu.
+1353,mımez,disharmonic_nonce,locative_consonant_assimilation,Kedi mımezde uyuyordu.,Kedi mımezte uyuyordu.
+1354,mımez,disharmonic_nonce,ablative_vowel_harmony,Çocuk mımezden korkuyordu.,Çocuk mımezdan korkuyordu.
+1355,mımez,disharmonic_nonce,ablative_consonant_assimilation,Çocuk mımezden korkuyordu.,Çocuk mımezten korkuyordu.
+1356,mımez,disharmonic_nonce,accusative_backness,Dün mımezi gördüm.,Dün mımezı gördüm.
+1357,mımez,disharmonic_nonce,accusative_rounding,Dün mımezi gördüm.,Dün mımezü gördüm.
+1358,nifaş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki nifaşlar çok güzeldi.,Bahçedeki nifaşler çok güzeldi.
+1359,nifaş,disharmonic_nonce,locative_vowel_harmony,Kedi nifaşta uyuyordu.,Kedi nifaşte uyuyordu.
+1360,nifaş,disharmonic_nonce,locative_consonant_assimilation,Kedi nifaşta uyuyordu.,Kedi nifaşda uyuyordu.
+1361,nifaş,disharmonic_nonce,ablative_vowel_harmony,Çocuk nifaştan korkuyordu.,Çocuk nifaşten korkuyordu.
+1362,nifaş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk nifaştan korkuyordu.,Çocuk nifaşdan korkuyordu.
+1363,nifaş,disharmonic_nonce,accusative_backness,Dün nifaşı gördüm.,Dün nifaşi gördüm.
+1364,nifaş,disharmonic_nonce,accusative_rounding,Dün nifaşı gördüm.,Dün nifaşu gördüm.
+1365,niçuş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki niçuşlar çok güzeldi.,Bahçedeki niçuşler çok güzeldi.
+1366,niçuş,disharmonic_nonce,locative_vowel_harmony,Kedi niçuşta uyuyordu.,Kedi niçuşte uyuyordu.
+1367,niçuş,disharmonic_nonce,locative_consonant_assimilation,Kedi niçuşta uyuyordu.,Kedi niçuşda uyuyordu.
+1368,niçuş,disharmonic_nonce,ablative_vowel_harmony,Çocuk niçuştan korkuyordu.,Çocuk niçuşten korkuyordu.
+1369,niçuş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk niçuştan korkuyordu.,Çocuk niçuşdan korkuyordu.
+1370,niçuş,disharmonic_nonce,accusative_backness,Dün niçuşu gördüm.,Dün niçuşü gördüm.
+1371,niçuş,disharmonic_nonce,accusative_rounding,Dün niçuşu gördüm.,Dün niçuşı gördüm.
+1372,nuföh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki nuföhler çok güzeldi.,Bahçedeki nuföhlar çok güzeldi.
+1373,nuföh,disharmonic_nonce,locative_vowel_harmony,Kedi nuföhte uyuyordu.,Kedi nuföhta uyuyordu.
+1374,nuföh,disharmonic_nonce,locative_consonant_assimilation,Kedi nuföhte uyuyordu.,Kedi nuföhde uyuyordu.
+1375,nuföh,disharmonic_nonce,ablative_vowel_harmony,Çocuk nuföhten korkuyordu.,Çocuk nuföhtan korkuyordu.
+1376,nuföh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk nuföhten korkuyordu.,Çocuk nuföhden korkuyordu.
+1377,nuföh,disharmonic_nonce,accusative_backness,Dün nuföhü gördüm.,Dün nuföhu gördüm.
+1378,nuföh,disharmonic_nonce,accusative_rounding,Dün nuföhü gördüm.,Dün nuföhi gördüm.
+1379,nulü,disharmonic_nonce,plural_vowel_harmony,Bahçedeki nulüler çok güzeldi.,Bahçedeki nulülar çok güzeldi.
+1380,nulü,disharmonic_nonce,locative_vowel_harmony,Kedi nulüde uyuyordu.,Kedi nulüda uyuyordu.
+1381,nulü,disharmonic_nonce,locative_consonant_assimilation,Kedi nulüde uyuyordu.,Kedi nulüte uyuyordu.
+1382,nulü,disharmonic_nonce,ablative_vowel_harmony,Çocuk nulüden korkuyordu.,Çocuk nulüdan korkuyordu.
+1383,nulü,disharmonic_nonce,ablative_consonant_assimilation,Çocuk nulüden korkuyordu.,Çocuk nulüten korkuyordu.
+1384,nulü,disharmonic_nonce,accusative_backness,Dün nulüyü gördüm.,Dün nulüyu gördüm.
+1385,nulü,disharmonic_nonce,accusative_rounding,Dün nulüyü gördüm.,Dün nulüyi gördüm.
+1386,nurüş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki nurüşler çok güzeldi.,Bahçedeki nurüşlar çok güzeldi.
+1387,nurüş,disharmonic_nonce,locative_vowel_harmony,Kedi nurüşte uyuyordu.,Kedi nurüşta uyuyordu.
+1388,nurüş,disharmonic_nonce,locative_consonant_assimilation,Kedi nurüşte uyuyordu.,Kedi nurüşde uyuyordu.
+1389,nurüş,disharmonic_nonce,ablative_vowel_harmony,Çocuk nurüşten korkuyordu.,Çocuk nurüştan korkuyordu.
+1390,nurüş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk nurüşten korkuyordu.,Çocuk nurüşden korkuyordu.
+1391,nurüş,disharmonic_nonce,accusative_backness,Dün nurüşü gördüm.,Dün nurüşu gördüm.
+1392,nurüş,disharmonic_nonce,accusative_rounding,Dün nurüşü gördüm.,Dün nurüşi gördüm.
+1393,pügoş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki pügoşlar çok güzeldi.,Bahçedeki pügoşler çok güzeldi.
+1394,pügoş,disharmonic_nonce,locative_vowel_harmony,Kedi pügoşta uyuyordu.,Kedi pügoşte uyuyordu.
+1395,pügoş,disharmonic_nonce,locative_consonant_assimilation,Kedi pügoşta uyuyordu.,Kedi pügoşda uyuyordu.
+1396,pügoş,disharmonic_nonce,ablative_vowel_harmony,Çocuk pügoştan korkuyordu.,Çocuk pügoşten korkuyordu.
+1397,pügoş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk pügoştan korkuyordu.,Çocuk pügoşdan korkuyordu.
+1398,pügoş,disharmonic_nonce,accusative_backness,Dün pügoşu gördüm.,Dün pügoşü gördüm.
+1399,pügoş,disharmonic_nonce,accusative_rounding,Dün pügoşu gördüm.,Dün pügoşı gördüm.
+1400,rüsaş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki rüsaşlar çok güzeldi.,Bahçedeki rüsaşler çok güzeldi.
+1401,rüsaş,disharmonic_nonce,locative_vowel_harmony,Kedi rüsaşta uyuyordu.,Kedi rüsaşte uyuyordu.
+1402,rüsaş,disharmonic_nonce,locative_consonant_assimilation,Kedi rüsaşta uyuyordu.,Kedi rüsaşda uyuyordu.
+1403,rüsaş,disharmonic_nonce,ablative_vowel_harmony,Çocuk rüsaştan korkuyordu.,Çocuk rüsaşten korkuyordu.
+1404,rüsaş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk rüsaştan korkuyordu.,Çocuk rüsaşdan korkuyordu.
+1405,rüsaş,disharmonic_nonce,accusative_backness,Dün rüsaşı gördüm.,Dün rüsaşi gördüm.
+1406,rüsaş,disharmonic_nonce,accusative_rounding,Dün rüsaşı gördüm.,Dün rüsaşu gördüm.
+1407,rıcö,disharmonic_nonce,plural_vowel_harmony,Bahçedeki rıcöler çok güzeldi.,Bahçedeki rıcölar çok güzeldi.
+1408,rıcö,disharmonic_nonce,locative_vowel_harmony,Kedi rıcöde uyuyordu.,Kedi rıcöda uyuyordu.
+1409,rıcö,disharmonic_nonce,locative_consonant_assimilation,Kedi rıcöde uyuyordu.,Kedi rıcöte uyuyordu.
+1410,rıcö,disharmonic_nonce,ablative_vowel_harmony,Çocuk rıcöden korkuyordu.,Çocuk rıcödan korkuyordu.
+1411,rıcö,disharmonic_nonce,ablative_consonant_assimilation,Çocuk rıcöden korkuyordu.,Çocuk rıcöten korkuyordu.
+1412,rıcö,disharmonic_nonce,accusative_backness,Dün rıcöyü gördüm.,Dün rıcöyu gördüm.
+1413,rıcö,disharmonic_nonce,accusative_rounding,Dün rıcöyü gördüm.,Dün rıcöyi gördüm.
+1414,saşür,disharmonic_nonce,plural_vowel_harmony,Bahçedeki saşürler çok güzeldi.,Bahçedeki saşürlar çok güzeldi.
+1415,saşür,disharmonic_nonce,locative_vowel_harmony,Kedi saşürde uyuyordu.,Kedi saşürda uyuyordu.
+1416,saşür,disharmonic_nonce,locative_consonant_assimilation,Kedi saşürde uyuyordu.,Kedi saşürte uyuyordu.
+1417,saşür,disharmonic_nonce,ablative_vowel_harmony,Çocuk saşürden korkuyordu.,Çocuk saşürdan korkuyordu.
+1418,saşür,disharmonic_nonce,ablative_consonant_assimilation,Çocuk saşürden korkuyordu.,Çocuk saşürten korkuyordu.
+1419,saşür,disharmonic_nonce,accusative_backness,Dün saşürü gördüm.,Dün saşüru gördüm.
+1420,saşür,disharmonic_nonce,accusative_rounding,Dün saşürü gördüm.,Dün saşüri gördüm.
+1421,soköş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki soköşler çok güzeldi.,Bahçedeki soköşlar çok güzeldi.
+1422,soköş,disharmonic_nonce,locative_vowel_harmony,Kedi soköşte uyuyordu.,Kedi soköşta uyuyordu.
+1423,soköş,disharmonic_nonce,locative_consonant_assimilation,Kedi soköşte uyuyordu.,Kedi soköşde uyuyordu.
+1424,soköş,disharmonic_nonce,ablative_vowel_harmony,Çocuk soköşten korkuyordu.,Çocuk soköştan korkuyordu.
+1425,soköş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk soköşten korkuyordu.,Çocuk soköşden korkuyordu.
+1426,soköş,disharmonic_nonce,accusative_backness,Dün soköşü gördüm.,Dün soköşu gördüm.
+1427,soköş,disharmonic_nonce,accusative_rounding,Dün soköşü gördüm.,Dün soköşi gördüm.
+1428,söşu,disharmonic_nonce,plural_vowel_harmony,Bahçedeki söşular çok güzeldi.,Bahçedeki söşuler çok güzeldi.
+1429,söşu,disharmonic_nonce,locative_vowel_harmony,Kedi söşuda uyuyordu.,Kedi söşude uyuyordu.
+1430,söşu,disharmonic_nonce,locative_consonant_assimilation,Kedi söşuda uyuyordu.,Kedi söşuta uyuyordu.
+1431,söşu,disharmonic_nonce,ablative_vowel_harmony,Çocuk söşudan korkuyordu.,Çocuk söşuden korkuyordu.
+1432,söşu,disharmonic_nonce,ablative_consonant_assimilation,Çocuk söşudan korkuyordu.,Çocuk söşutan korkuyordu.
+1433,söşu,disharmonic_nonce,accusative_backness,Dün söşuyu gördüm.,Dün söşuyü gördüm.
+1434,söşu,disharmonic_nonce,accusative_rounding,Dün söşuyu gördüm.,Dün söşuyı gördüm.
+1435,sıtüz,disharmonic_nonce,plural_vowel_harmony,Bahçedeki sıtüzler çok güzeldi.,Bahçedeki sıtüzlar çok güzeldi.
+1436,sıtüz,disharmonic_nonce,locative_vowel_harmony,Kedi sıtüzde uyuyordu.,Kedi sıtüzda uyuyordu.
+1437,sıtüz,disharmonic_nonce,locative_consonant_assimilation,Kedi sıtüzde uyuyordu.,Kedi sıtüzte uyuyordu.
+1438,sıtüz,disharmonic_nonce,ablative_vowel_harmony,Çocuk sıtüzden korkuyordu.,Çocuk sıtüzdan korkuyordu.
+1439,sıtüz,disharmonic_nonce,ablative_consonant_assimilation,Çocuk sıtüzden korkuyordu.,Çocuk sıtüzten korkuyordu.
+1440,sıtüz,disharmonic_nonce,accusative_backness,Dün sıtüzü gördüm.,Dün sıtüzu gördüm.
+1441,sıtüz,disharmonic_nonce,accusative_rounding,Dün sıtüzü gördüm.,Dün sıtüzi gördüm.
+1442,tacüh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki tacühler çok güzeldi.,Bahçedeki tacühlar çok güzeldi.
+1443,tacüh,disharmonic_nonce,locative_vowel_harmony,Kedi tacühte uyuyordu.,Kedi tacühta uyuyordu.
+1444,tacüh,disharmonic_nonce,locative_consonant_assimilation,Kedi tacühte uyuyordu.,Kedi tacühde uyuyordu.
+1445,tacüh,disharmonic_nonce,ablative_vowel_harmony,Çocuk tacühten korkuyordu.,Çocuk tacühtan korkuyordu.
+1446,tacüh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk tacühten korkuyordu.,Çocuk tacühden korkuyordu.
+1447,tacüh,disharmonic_nonce,accusative_backness,Dün tacühü gördüm.,Dün tacühu gördüm.
+1448,tacüh,disharmonic_nonce,accusative_rounding,Dün tacühü gördüm.,Dün tacühi gördüm.
+1449,talöf,disharmonic_nonce,plural_vowel_harmony,Bahçedeki talöfler çok güzeldi.,Bahçedeki talöflar çok güzeldi.
+1450,talöf,disharmonic_nonce,locative_vowel_harmony,Kedi talöfte uyuyordu.,Kedi talöfta uyuyordu.
+1451,talöf,disharmonic_nonce,locative_consonant_assimilation,Kedi talöfte uyuyordu.,Kedi talöfde uyuyordu.
+1452,talöf,disharmonic_nonce,ablative_vowel_harmony,Çocuk talöften korkuyordu.,Çocuk talöftan korkuyordu.
+1453,talöf,disharmonic_nonce,ablative_consonant_assimilation,Çocuk talöften korkuyordu.,Çocuk talöfden korkuyordu.
+1454,talöf,disharmonic_nonce,accusative_backness,Dün talöfü gördüm.,Dün talöfu gördüm.
+1455,talöf,disharmonic_nonce,accusative_rounding,Dün talöfü gördüm.,Dün talöfi gördüm.
+1456,temus,disharmonic_nonce,plural_vowel_harmony,Bahçedeki temuslar çok güzeldi.,Bahçedeki temusler çok güzeldi.
+1457,temus,disharmonic_nonce,locative_vowel_harmony,Kedi temusta uyuyordu.,Kedi temuste uyuyordu.
+1458,temus,disharmonic_nonce,locative_consonant_assimilation,Kedi temusta uyuyordu.,Kedi temusda uyuyordu.
+1459,temus,disharmonic_nonce,ablative_vowel_harmony,Çocuk temustan korkuyordu.,Çocuk temusten korkuyordu.
+1460,temus,disharmonic_nonce,ablative_consonant_assimilation,Çocuk temustan korkuyordu.,Çocuk temusdan korkuyordu.
+1461,temus,disharmonic_nonce,accusative_backness,Dün temusu gördüm.,Dün temusü gördüm.
+1462,temus,disharmonic_nonce,accusative_rounding,Dün temusu gördüm.,Dün temusı gördüm.
+1463,viga,disharmonic_nonce,plural_vowel_harmony,Bahçedeki vigalar çok güzeldi.,Bahçedeki vigaler çok güzeldi.
+1464,viga,disharmonic_nonce,locative_vowel_harmony,Kedi vigada uyuyordu.,Kedi vigade uyuyordu.
+1465,viga,disharmonic_nonce,locative_consonant_assimilation,Kedi vigada uyuyordu.,Kedi vigata uyuyordu.
+1466,viga,disharmonic_nonce,ablative_vowel_harmony,Çocuk vigadan korkuyordu.,Çocuk vigaden korkuyordu.
+1467,viga,disharmonic_nonce,ablative_consonant_assimilation,Çocuk vigadan korkuyordu.,Çocuk vigatan korkuyordu.
+1468,viga,disharmonic_nonce,accusative_backness,Dün vigayı gördüm.,Dün vigayi gördüm.
+1469,viga,disharmonic_nonce,accusative_rounding,Dün vigayı gördüm.,Dün vigayu gördüm.
+1470,vobü,disharmonic_nonce,plural_vowel_harmony,Bahçedeki vobüler çok güzeldi.,Bahçedeki vobülar çok güzeldi.
+1471,vobü,disharmonic_nonce,locative_vowel_harmony,Kedi vobüde uyuyordu.,Kedi vobüda uyuyordu.
+1472,vobü,disharmonic_nonce,locative_consonant_assimilation,Kedi vobüde uyuyordu.,Kedi vobüte uyuyordu.
+1473,vobü,disharmonic_nonce,ablative_vowel_harmony,Çocuk vobüden korkuyordu.,Çocuk vobüdan korkuyordu.
+1474,vobü,disharmonic_nonce,ablative_consonant_assimilation,Çocuk vobüden korkuyordu.,Çocuk vobüten korkuyordu.
+1475,vobü,disharmonic_nonce,accusative_backness,Dün vobüyü gördüm.,Dün vobüyu gördüm.
+1476,vobü,disharmonic_nonce,accusative_rounding,Dün vobüyü gördüm.,Dün vobüyi gördüm.
+1477,voriş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki vorişler çok güzeldi.,Bahçedeki vorişlar çok güzeldi.
+1478,voriş,disharmonic_nonce,locative_vowel_harmony,Kedi vorişte uyuyordu.,Kedi vorişta uyuyordu.
+1479,voriş,disharmonic_nonce,locative_consonant_assimilation,Kedi vorişte uyuyordu.,Kedi vorişde uyuyordu.
+1480,voriş,disharmonic_nonce,ablative_vowel_harmony,Çocuk vorişten korkuyordu.,Çocuk voriştan korkuyordu.
+1481,voriş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk vorişten korkuyordu.,Çocuk vorişden korkuyordu.
+1482,voriş,disharmonic_nonce,accusative_backness,Dün vorişi gördüm.,Dün vorişı gördüm.
+1483,voriş,disharmonic_nonce,accusative_rounding,Dün vorişi gördüm.,Dün vorişü gördüm.
+1484,vucöh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki vucöhler çok güzeldi.,Bahçedeki vucöhlar çok güzeldi.
+1485,vucöh,disharmonic_nonce,locative_vowel_harmony,Kedi vucöhte uyuyordu.,Kedi vucöhta uyuyordu.
+1486,vucöh,disharmonic_nonce,locative_consonant_assimilation,Kedi vucöhte uyuyordu.,Kedi vucöhde uyuyordu.
+1487,vucöh,disharmonic_nonce,ablative_vowel_harmony,Çocuk vucöhten korkuyordu.,Çocuk vucöhtan korkuyordu.
+1488,vucöh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk vucöhten korkuyordu.,Çocuk vucöhden korkuyordu.
+1489,vucöh,disharmonic_nonce,accusative_backness,Dün vucöhü gördüm.,Dün vucöhu gördüm.
+1490,vucöh,disharmonic_nonce,accusative_rounding,Dün vucöhü gördüm.,Dün vucöhi gördüm.
+1491,vufüş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki vufüşler çok güzeldi.,Bahçedeki vufüşlar çok güzeldi.
+1492,vufüş,disharmonic_nonce,locative_vowel_harmony,Kedi vufüşte uyuyordu.,Kedi vufüşta uyuyordu.
+1493,vufüş,disharmonic_nonce,locative_consonant_assimilation,Kedi vufüşte uyuyordu.,Kedi vufüşde uyuyordu.
+1494,vufüş,disharmonic_nonce,ablative_vowel_harmony,Çocuk vufüşten korkuyordu.,Çocuk vufüştan korkuyordu.
+1495,vufüş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk vufüşten korkuyordu.,Çocuk vufüşden korkuyordu.
+1496,vufüş,disharmonic_nonce,accusative_backness,Dün vufüşü gördüm.,Dün vufüşu gördüm.
+1497,vufüş,disharmonic_nonce,accusative_rounding,Dün vufüşü gördüm.,Dün vufüşi gördüm.
+1498,vübıy,disharmonic_nonce,plural_vowel_harmony,Bahçedeki vübıylar çok güzeldi.,Bahçedeki vübıyler çok güzeldi.
+1499,vübıy,disharmonic_nonce,locative_vowel_harmony,Kedi vübıyda uyuyordu.,Kedi vübıyde uyuyordu.
+1500,vübıy,disharmonic_nonce,locative_consonant_assimilation,Kedi vübıyda uyuyordu.,Kedi vübıyta uyuyordu.
+1501,vübıy,disharmonic_nonce,ablative_vowel_harmony,Çocuk vübıydan korkuyordu.,Çocuk vübıyden korkuyordu.
+1502,vübıy,disharmonic_nonce,ablative_consonant_assimilation,Çocuk vübıydan korkuyordu.,Çocuk vübıytan korkuyordu.
+1503,vübıy,disharmonic_nonce,accusative_backness,Dün vübıyı gördüm.,Dün vübıyi gördüm.
+1504,vübıy,disharmonic_nonce,accusative_rounding,Dün vübıyı gördüm.,Dün vübıyu gördüm.
+1505,yahü,disharmonic_nonce,plural_vowel_harmony,Bahçedeki yahüler çok güzeldi.,Bahçedeki yahülar çok güzeldi.
+1506,yahü,disharmonic_nonce,locative_vowel_harmony,Kedi yahüde uyuyordu.,Kedi yahüda uyuyordu.
+1507,yahü,disharmonic_nonce,locative_consonant_assimilation,Kedi yahüde uyuyordu.,Kedi yahüte uyuyordu.
+1508,yahü,disharmonic_nonce,ablative_vowel_harmony,Çocuk yahüden korkuyordu.,Çocuk yahüdan korkuyordu.
+1509,yahü,disharmonic_nonce,ablative_consonant_assimilation,Çocuk yahüden korkuyordu.,Çocuk yahüten korkuyordu.
+1510,yahü,disharmonic_nonce,accusative_backness,Dün yahüyü gördüm.,Dün yahüyu gördüm.
+1511,yahü,disharmonic_nonce,accusative_rounding,Dün yahüyü gördüm.,Dün yahüyi gördüm.
+1512,yetos,disharmonic_nonce,plural_vowel_harmony,Bahçedeki yetoslar çok güzeldi.,Bahçedeki yetosler çok güzeldi.
+1513,yetos,disharmonic_nonce,locative_vowel_harmony,Kedi yetosta uyuyordu.,Kedi yetoste uyuyordu.
+1514,yetos,disharmonic_nonce,locative_consonant_assimilation,Kedi yetosta uyuyordu.,Kedi yetosda uyuyordu.
+1515,yetos,disharmonic_nonce,ablative_vowel_harmony,Çocuk yetostan korkuyordu.,Çocuk yetosten korkuyordu.
+1516,yetos,disharmonic_nonce,ablative_consonant_assimilation,Çocuk yetostan korkuyordu.,Çocuk yetosdan korkuyordu.
+1517,yetos,disharmonic_nonce,accusative_backness,Dün yetosu gördüm.,Dün yetosü gördüm.
+1518,yetos,disharmonic_nonce,accusative_rounding,Dün yetosu gördüm.,Dün yetosı gördüm.
+1519,yorös,disharmonic_nonce,plural_vowel_harmony,Bahçedeki yorösler çok güzeldi.,Bahçedeki yoröslar çok güzeldi.
+1520,yorös,disharmonic_nonce,locative_vowel_harmony,Kedi yoröste uyuyordu.,Kedi yorösta uyuyordu.
+1521,yorös,disharmonic_nonce,locative_consonant_assimilation,Kedi yoröste uyuyordu.,Kedi yorösde uyuyordu.
+1522,yorös,disharmonic_nonce,ablative_vowel_harmony,Çocuk yorösten korkuyordu.,Çocuk yoröstan korkuyordu.
+1523,yorös,disharmonic_nonce,ablative_consonant_assimilation,Çocuk yorösten korkuyordu.,Çocuk yorösden korkuyordu.
+1524,yorös,disharmonic_nonce,accusative_backness,Dün yorösü gördüm.,Dün yorösu gördüm.
+1525,yorös,disharmonic_nonce,accusative_rounding,Dün yorösü gördüm.,Dün yorösi gördüm.
+1526,yumiş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki yumişler çok güzeldi.,Bahçedeki yumişlar çok güzeldi.
+1527,yumiş,disharmonic_nonce,locative_vowel_harmony,Kedi yumişte uyuyordu.,Kedi yumişta uyuyordu.
+1528,yumiş,disharmonic_nonce,locative_consonant_assimilation,Kedi yumişte uyuyordu.,Kedi yumişde uyuyordu.
+1529,yumiş,disharmonic_nonce,ablative_vowel_harmony,Çocuk yumişten korkuyordu.,Çocuk yumiştan korkuyordu.
+1530,yumiş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk yumişten korkuyordu.,Çocuk yumişden korkuyordu.
+1531,yumiş,disharmonic_nonce,accusative_backness,Dün yumişi gördüm.,Dün yumişı gördüm.
+1532,yumiş,disharmonic_nonce,accusative_rounding,Dün yumişi gördüm.,Dün yumişü gördüm.
+1533,yüşır,disharmonic_nonce,plural_vowel_harmony,Bahçedeki yüşırlar çok güzeldi.,Bahçedeki yüşırler çok güzeldi.
+1534,yüşır,disharmonic_nonce,locative_vowel_harmony,Kedi yüşırda uyuyordu.,Kedi yüşırde uyuyordu.
+1535,yüşır,disharmonic_nonce,locative_consonant_assimilation,Kedi yüşırda uyuyordu.,Kedi yüşırta uyuyordu.
+1536,yüşır,disharmonic_nonce,ablative_vowel_harmony,Çocuk yüşırdan korkuyordu.,Çocuk yüşırden korkuyordu.
+1537,yüşır,disharmonic_nonce,ablative_consonant_assimilation,Çocuk yüşırdan korkuyordu.,Çocuk yüşırtan korkuyordu.
+1538,yüşır,disharmonic_nonce,accusative_backness,Dün yüşırı gördüm.,Dün yüşıri gördüm.
+1539,yüşır,disharmonic_nonce,accusative_rounding,Dün yüşırı gördüm.,Dün yüşıru gördüm.
+1540,yıfi,disharmonic_nonce,plural_vowel_harmony,Bahçedeki yıfiler çok güzeldi.,Bahçedeki yıfilar çok güzeldi.
+1541,yıfi,disharmonic_nonce,locative_vowel_harmony,Kedi yıfide uyuyordu.,Kedi yıfida uyuyordu.
+1542,yıfi,disharmonic_nonce,locative_consonant_assimilation,Kedi yıfide uyuyordu.,Kedi yıfite uyuyordu.
+1543,yıfi,disharmonic_nonce,ablative_vowel_harmony,Çocuk yıfiden korkuyordu.,Çocuk yıfidan korkuyordu.
+1544,yıfi,disharmonic_nonce,ablative_consonant_assimilation,Çocuk yıfiden korkuyordu.,Çocuk yıfiten korkuyordu.
+1545,yıfi,disharmonic_nonce,accusative_backness,Dün yıfiyi gördüm.,Dün yıfiyı gördüm.
+1546,yıfi,disharmonic_nonce,accusative_rounding,Dün yıfiyi gördüm.,Dün yıfiyü gördüm.
+1547,zalüh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki zalühler çok güzeldi.,Bahçedeki zalühlar çok güzeldi.
+1548,zalüh,disharmonic_nonce,locative_vowel_harmony,Kedi zalühte uyuyordu.,Kedi zalühta uyuyordu.
+1549,zalüh,disharmonic_nonce,locative_consonant_assimilation,Kedi zalühte uyuyordu.,Kedi zalühde uyuyordu.
+1550,zalüh,disharmonic_nonce,ablative_vowel_harmony,Çocuk zalühten korkuyordu.,Çocuk zalühtan korkuyordu.
+1551,zalüh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk zalühten korkuyordu.,Çocuk zalühden korkuyordu.
+1552,zalüh,disharmonic_nonce,accusative_backness,Dün zalühü gördüm.,Dün zalühu gördüm.
+1553,zalüh,disharmonic_nonce,accusative_rounding,Dün zalühü gördüm.,Dün zalühi gördüm.
+1554,zönor,disharmonic_nonce,plural_vowel_harmony,Bahçedeki zönorlar çok güzeldi.,Bahçedeki zönorler çok güzeldi.
+1555,zönor,disharmonic_nonce,locative_vowel_harmony,Kedi zönorda uyuyordu.,Kedi zönorde uyuyordu.
+1556,zönor,disharmonic_nonce,locative_consonant_assimilation,Kedi zönorda uyuyordu.,Kedi zönorta uyuyordu.
+1557,zönor,disharmonic_nonce,ablative_vowel_harmony,Çocuk zönordan korkuyordu.,Çocuk zönorden korkuyordu.
+1558,zönor,disharmonic_nonce,ablative_consonant_assimilation,Çocuk zönordan korkuyordu.,Çocuk zönortan korkuyordu.
+1559,zönor,disharmonic_nonce,accusative_backness,Dün zönoru gördüm.,Dün zönorü gördüm.
+1560,zönor,disharmonic_nonce,accusative_rounding,Dün zönoru gördüm.,Dün zönorı gördüm.
+1561,çusüm,disharmonic_nonce,plural_vowel_harmony,Bahçedeki çusümler çok güzeldi.,Bahçedeki çusümlar çok güzeldi.
+1562,çusüm,disharmonic_nonce,locative_vowel_harmony,Kedi çusümde uyuyordu.,Kedi çusümda uyuyordu.
+1563,çusüm,disharmonic_nonce,locative_consonant_assimilation,Kedi çusümde uyuyordu.,Kedi çusümte uyuyordu.
+1564,çusüm,disharmonic_nonce,ablative_vowel_harmony,Çocuk çusümden korkuyordu.,Çocuk çusümdan korkuyordu.
+1565,çusüm,disharmonic_nonce,ablative_consonant_assimilation,Çocuk çusümden korkuyordu.,Çocuk çusümten korkuyordu.
+1566,çusüm,disharmonic_nonce,accusative_backness,Dün çusümü gördüm.,Dün çusümu gördüm.
+1567,çusüm,disharmonic_nonce,accusative_rounding,Dün çusümü gördüm.,Dün çusümi gördüm.
+1568,çöyoş,disharmonic_nonce,plural_vowel_harmony,Bahçedeki çöyoşlar çok güzeldi.,Bahçedeki çöyoşler çok güzeldi.
+1569,çöyoş,disharmonic_nonce,locative_vowel_harmony,Kedi çöyoşta uyuyordu.,Kedi çöyoşte uyuyordu.
+1570,çöyoş,disharmonic_nonce,locative_consonant_assimilation,Kedi çöyoşta uyuyordu.,Kedi çöyoşda uyuyordu.
+1571,çöyoş,disharmonic_nonce,ablative_vowel_harmony,Çocuk çöyoştan korkuyordu.,Çocuk çöyoşten korkuyordu.
+1572,çöyoş,disharmonic_nonce,ablative_consonant_assimilation,Çocuk çöyoştan korkuyordu.,Çocuk çöyoşdan korkuyordu.
+1573,çöyoş,disharmonic_nonce,accusative_backness,Dün çöyoşu gördüm.,Dün çöyoşü gördüm.
+1574,çöyoş,disharmonic_nonce,accusative_rounding,Dün çöyoşu gördüm.,Dün çöyoşı gördüm.
+1575,çımes,disharmonic_nonce,plural_vowel_harmony,Bahçedeki çımesler çok güzeldi.,Bahçedeki çımeslar çok güzeldi.
+1576,çımes,disharmonic_nonce,locative_vowel_harmony,Kedi çımeste uyuyordu.,Kedi çımesta uyuyordu.
+1577,çımes,disharmonic_nonce,locative_consonant_assimilation,Kedi çımeste uyuyordu.,Kedi çımesde uyuyordu.
+1578,çımes,disharmonic_nonce,ablative_vowel_harmony,Çocuk çımesten korkuyordu.,Çocuk çımestan korkuyordu.
+1579,çımes,disharmonic_nonce,ablative_consonant_assimilation,Çocuk çımesten korkuyordu.,Çocuk çımesden korkuyordu.
+1580,çımes,disharmonic_nonce,accusative_backness,Dün çımesi gördüm.,Dün çımesı gördüm.
+1581,çımes,disharmonic_nonce,accusative_rounding,Dün çımesi gördüm.,Dün çımesü gördüm.
+1582,şeyo,disharmonic_nonce,plural_vowel_harmony,Bahçedeki şeyolar çok güzeldi.,Bahçedeki şeyoler çok güzeldi.
+1583,şeyo,disharmonic_nonce,locative_vowel_harmony,Kedi şeyoda uyuyordu.,Kedi şeyode uyuyordu.
+1584,şeyo,disharmonic_nonce,locative_consonant_assimilation,Kedi şeyoda uyuyordu.,Kedi şeyota uyuyordu.
+1585,şeyo,disharmonic_nonce,ablative_vowel_harmony,Çocuk şeyodan korkuyordu.,Çocuk şeyoden korkuyordu.
+1586,şeyo,disharmonic_nonce,ablative_consonant_assimilation,Çocuk şeyodan korkuyordu.,Çocuk şeyotan korkuyordu.
+1587,şeyo,disharmonic_nonce,accusative_backness,Dün şeyoyu gördüm.,Dün şeyoyü gördüm.
+1588,şeyo,disharmonic_nonce,accusative_rounding,Dün şeyoyu gördüm.,Dün şeyoyı gördüm.
+1589,şuböh,disharmonic_nonce,plural_vowel_harmony,Bahçedeki şuböhler çok güzeldi.,Bahçedeki şuböhlar çok güzeldi.
+1590,şuböh,disharmonic_nonce,locative_vowel_harmony,Kedi şuböhte uyuyordu.,Kedi şuböhta uyuyordu.
+1591,şuböh,disharmonic_nonce,locative_consonant_assimilation,Kedi şuböhte uyuyordu.,Kedi şuböhde uyuyordu.
+1592,şuböh,disharmonic_nonce,ablative_vowel_harmony,Çocuk şuböhten korkuyordu.,Çocuk şuböhtan korkuyordu.
+1593,şuböh,disharmonic_nonce,ablative_consonant_assimilation,Çocuk şuböhten korkuyordu.,Çocuk şuböhden korkuyordu.
+1594,şuböh,disharmonic_nonce,accusative_backness,Dün şuböhü gördüm.,Dün şuböhu gördüm.
+1595,şuböh,disharmonic_nonce,accusative_rounding,Dün şuböhü gördüm.,Dün şuböhi gördüm.
+1596,şöka,disharmonic_nonce,plural_vowel_harmony,Bahçedeki şökalar çok güzeldi.,Bahçedeki şökaler çok güzeldi.
+1597,şöka,disharmonic_nonce,locative_vowel_harmony,Kedi şökada uyuyordu.,Kedi şökade uyuyordu.
+1598,şöka,disharmonic_nonce,locative_consonant_assimilation,Kedi şökada uyuyordu.,Kedi şökata uyuyordu.
+1599,şöka,disharmonic_nonce,ablative_vowel_harmony,Çocuk şökadan korkuyordu.,Çocuk şökaden korkuyordu.
+1600,şöka,disharmonic_nonce,ablative_consonant_assimilation,Çocuk şökadan korkuyordu.,Çocuk şökatan korkuyordu.
+1601,şöka,disharmonic_nonce,accusative_backness,Dün şökayı gördüm.,Dün şökayi gördüm.
+1602,şöka,disharmonic_nonce,accusative_rounding,Dün şökayı gördüm.,Dün şökayu gördüm.
+1603,şışür,disharmonic_nonce,plural_vowel_harmony,Bahçedeki şışürler çok güzeldi.,Bahçedeki şışürlar çok güzeldi.
+1604,şışür,disharmonic_nonce,locative_vowel_harmony,Kedi şışürde uyuyordu.,Kedi şışürda uyuyordu.
+1605,şışür,disharmonic_nonce,locative_consonant_assimilation,Kedi şışürde uyuyordu.,Kedi şışürte uyuyordu.
+1606,şışür,disharmonic_nonce,ablative_vowel_harmony,Çocuk şışürden korkuyordu.,Çocuk şışürdan korkuyordu.
+1607,şışür,disharmonic_nonce,ablative_consonant_assimilation,Çocuk şışürden korkuyordu.,Çocuk şışürten korkuyordu.
+1608,şışür,disharmonic_nonce,accusative_backness,Dün şışürü gördüm.,Dün şışüru gördüm.
+1609,şışür,disharmonic_nonce,accusative_rounding,Dün şışürü gördüm.,Dün şışüri gördüm.
+1610,ev,real,plural_vowel_harmony,Bahçedeki evler çok güzeldi.,Bahçedeki evlar çok güzeldi.
+1611,ev,real,locative_vowel_harmony,Kedi evde uyuyordu.,Kedi evda uyuyordu.
+1612,ev,real,locative_consonant_assimilation,Kedi evde uyuyordu.,Kedi evte uyuyordu.
+1613,ev,real,ablative_vowel_harmony,Çocuk evden korkuyordu.,Çocuk evdan korkuyordu.
+1614,ev,real,ablative_consonant_assimilation,Çocuk evden korkuyordu.,Çocuk evten korkuyordu.
+1615,ev,real,accusative_backness,Dün evi gördüm.,Dün evı gördüm.
+1616,ev,real,accusative_rounding,Dün evi gördüm.,Dün evü gördüm.
+1617,okul,real,plural_vowel_harmony,Bahçedeki okullar çok güzeldi.,Bahçedeki okuller çok güzeldi.
+1618,okul,real,locative_vowel_harmony,Kedi okulda uyuyordu.,Kedi okulde uyuyordu.
+1619,okul,real,locative_consonant_assimilation,Kedi okulda uyuyordu.,Kedi okulta uyuyordu.
+1620,okul,real,ablative_vowel_harmony,Çocuk okuldan korkuyordu.,Çocuk okulden korkuyordu.
+1621,okul,real,ablative_consonant_assimilation,Çocuk okuldan korkuyordu.,Çocuk okultan korkuyordu.
+1622,okul,real,accusative_backness,Dün okulu gördüm.,Dün okulü gördüm.
+1623,okul,real,accusative_rounding,Dün okulu gördüm.,Dün okulı gördüm.
+1624,kalem,real,plural_vowel_harmony,Bahçedeki kalemler çok güzeldi.,Bahçedeki kalemlar çok güzeldi.
+1625,kalem,real,locative_vowel_harmony,Kedi kalemde uyuyordu.,Kedi kalemda uyuyordu.
+1626,kalem,real,locative_consonant_assimilation,Kedi kalemde uyuyordu.,Kedi kalemte uyuyordu.
+1627,kalem,real,ablative_vowel_harmony,Çocuk kalemden korkuyordu.,Çocuk kalemdan korkuyordu.
+1628,kalem,real,ablative_consonant_assimilation,Çocuk kalemden korkuyordu.,Çocuk kalemten korkuyordu.
+1629,kalem,real,accusative_backness,Dün kalemi gördüm.,Dün kalemı gördüm.
+1630,kalem,real,accusative_rounding,Dün kalemi gördüm.,Dün kalemü gördüm.
+1631,masa,real,plural_vowel_harmony,Bahçedeki masalar çok güzeldi.,Bahçedeki masaler çok güzeldi.
+1632,masa,real,locative_vowel_harmony,Kedi masada uyuyordu.,Kedi masade uyuyordu.
+1633,masa,real,locative_consonant_assimilation,Kedi masada uyuyordu.,Kedi masata uyuyordu.
+1634,masa,real,ablative_vowel_harmony,Çocuk masadan korkuyordu.,Çocuk masaden korkuyordu.
+1635,masa,real,ablative_consonant_assimilation,Çocuk masadan korkuyordu.,Çocuk masatan korkuyordu.
+1636,masa,real,accusative_backness,Dün masayı gördüm.,Dün masayi gördüm.
+1637,masa,real,accusative_rounding,Dün masayı gördüm.,Dün masayu gördüm.
+1638,kapı,real,plural_vowel_harmony,Bahçedeki kapılar çok güzeldi.,Bahçedeki kapıler çok güzeldi.
+1639,kapı,real,locative_vowel_harmony,Kedi kapıda uyuyordu.,Kedi kapıde uyuyordu.
+1640,kapı,real,locative_consonant_assimilation,Kedi kapıda uyuyordu.,Kedi kapıta uyuyordu.
+1641,kapı,real,ablative_vowel_harmony,Çocuk kapıdan korkuyordu.,Çocuk kapıden korkuyordu.
+1642,kapı,real,ablative_consonant_assimilation,Çocuk kapıdan korkuyordu.,Çocuk kapıtan korkuyordu.
+1643,kapı,real,accusative_backness,Dün kapıyı gördüm.,Dün kapıyi gördüm.
+1644,kapı,real,accusative_rounding,Dün kapıyı gördüm.,Dün kapıyu gördüm.
+1645,araba,real,plural_vowel_harmony,Bahçedeki arabalar çok güzeldi.,Bahçedeki arabaler çok güzeldi.
+1646,araba,real,locative_vowel_harmony,Kedi arabada uyuyordu.,Kedi arabade uyuyordu.
+1647,araba,real,locative_consonant_assimilation,Kedi arabada uyuyordu.,Kedi arabata uyuyordu.
+1648,araba,real,ablative_vowel_harmony,Çocuk arabadan korkuyordu.,Çocuk arabaden korkuyordu.
+1649,araba,real,ablative_consonant_assimilation,Çocuk arabadan korkuyordu.,Çocuk arabatan korkuyordu.
+1650,araba,real,accusative_backness,Dün arabayı gördüm.,Dün arabayi gördüm.
+1651,araba,real,accusative_rounding,Dün arabayı gördüm.,Dün arabayu gördüm.
+1652,köprü,real,plural_vowel_harmony,Bahçedeki köprüler çok güzeldi.,Bahçedeki köprülar çok güzeldi.
+1653,köprü,real,locative_vowel_harmony,Kedi köprüde uyuyordu.,Kedi köprüda uyuyordu.
+1654,köprü,real,locative_consonant_assimilation,Kedi köprüde uyuyordu.,Kedi köprüte uyuyordu.
+1655,köprü,real,ablative_vowel_harmony,Çocuk köprüden korkuyordu.,Çocuk köprüdan korkuyordu.
+1656,köprü,real,ablative_consonant_assimilation,Çocuk köprüden korkuyordu.,Çocuk köprüten korkuyordu.
+1657,köprü,real,accusative_backness,Dün köprüyü gördüm.,Dün köprüyu gördüm.
+1658,köprü,real,accusative_rounding,Dün köprüyü gördüm.,Dün köprüyi gördüm.
+1659,kuş,real,plural_vowel_harmony,Bahçedeki kuşlar çok güzeldi.,Bahçedeki kuşler çok güzeldi.
+1660,kuş,real,locative_vowel_harmony,Kedi kuşta uyuyordu.,Kedi kuşte uyuyordu.
+1661,kuş,real,locative_consonant_assimilation,Kedi kuşta uyuyordu.,Kedi kuşda uyuyordu.
+1662,kuş,real,ablative_vowel_harmony,Çocuk kuştan korkuyordu.,Çocuk kuşten korkuyordu.
+1663,kuş,real,ablative_consonant_assimilation,Çocuk kuştan korkuyordu.,Çocuk kuşdan korkuyordu.
+1664,kuş,real,accusative_backness,Dün kuşu gördüm.,Dün kuşü gördüm.
+1665,kuş,real,accusative_rounding,Dün kuşu gördüm.,Dün kuşı gördüm.
+1666,göz,real,plural_vowel_harmony,Bahçedeki gözler çok güzeldi.,Bahçedeki gözlar çok güzeldi.
+1667,göz,real,locative_vowel_harmony,Kedi gözde uyuyordu.,Kedi gözda uyuyordu.
+1668,göz,real,locative_consonant_assimilation,Kedi gözde uyuyordu.,Kedi gözte uyuyordu.
+1669,göz,real,ablative_vowel_harmony,Çocuk gözden korkuyordu.,Çocuk gözdan korkuyordu.
+1670,göz,real,ablative_consonant_assimilation,Çocuk gözden korkuyordu.,Çocuk gözten korkuyordu.
+1671,göz,real,accusative_backness,Dün gözü gördüm.,Dün gözu gördüm.
+1672,göz,real,accusative_rounding,Dün gözü gördüm.,Dün gözi gördüm.
+1673,deniz,real,plural_vowel_harmony,Bahçedeki denizler çok güzeldi.,Bahçedeki denizlar çok güzeldi.
+1674,deniz,real,locative_vowel_harmony,Kedi denizde uyuyordu.,Kedi denizda uyuyordu.
+1675,deniz,real,locative_consonant_assimilation,Kedi denizde uyuyordu.,Kedi denizte uyuyordu.
+1676,deniz,real,ablative_vowel_harmony,Çocuk denizden korkuyordu.,Çocuk denizdan korkuyordu.
+1677,deniz,real,ablative_consonant_assimilation,Çocuk denizden korkuyordu.,Çocuk denizten korkuyordu.
+1678,deniz,real,accusative_backness,Dün denizi gördüm.,Dün denizı gördüm.
+1679,deniz,real,accusative_rounding,Dün denizi gördüm.,Dün denizü gördüm.
+1680,orman,real,plural_vowel_harmony,Bahçedeki ormanlar çok güzeldi.,Bahçedeki ormanler çok güzeldi.
+1681,orman,real,locative_vowel_harmony,Kedi ormanda uyuyordu.,Kedi ormande uyuyordu.
+1682,orman,real,locative_consonant_assimilation,Kedi ormanda uyuyordu.,Kedi ormanta uyuyordu.
+1683,orman,real,ablative_vowel_harmony,Çocuk ormandan korkuyordu.,Çocuk ormanden korkuyordu.
+1684,orman,real,ablative_consonant_assimilation,Çocuk ormandan korkuyordu.,Çocuk ormantan korkuyordu.
+1685,orman,real,accusative_backness,Dün ormanı gördüm.,Dün ormani gördüm.
+1686,orman,real,accusative_rounding,Dün ormanı gördüm.,Dün ormanu gördüm.
+1687,yol,real,plural_vowel_harmony,Bahçedeki yollar çok güzeldi.,Bahçedeki yoller çok güzeldi.
+1688,yol,real,locative_vowel_harmony,Kedi yolda uyuyordu.,Kedi yolde uyuyordu.
+1689,yol,real,locative_consonant_assimilation,Kedi yolda uyuyordu.,Kedi yolta uyuyordu.
+1690,yol,real,ablative_vowel_harmony,Çocuk yoldan korkuyordu.,Çocuk yolden korkuyordu.
+1691,yol,real,ablative_consonant_assimilation,Çocuk yoldan korkuyordu.,Çocuk yoltan korkuyordu.
+1692,yol,real,accusative_backness,Dün yolu gördüm.,Dün yolü gördüm.
+1693,yol,real,accusative_rounding,Dün yolu gördüm.,Dün yolı gördüm.
+1694,gül,real,plural_vowel_harmony,Bahçedeki güller çok güzeldi.,Bahçedeki güllar çok güzeldi.
+1695,gül,real,locative_vowel_harmony,Kedi gülde uyuyordu.,Kedi gülda uyuyordu.
+1696,gül,real,locative_consonant_assimilation,Kedi gülde uyuyordu.,Kedi gülte uyuyordu.
+1697,gül,real,ablative_vowel_harmony,Çocuk gülden korkuyordu.,Çocuk güldan korkuyordu.
+1698,gül,real,ablative_consonant_assimilation,Çocuk gülden korkuyordu.,Çocuk gülten korkuyordu.
+1699,gül,real,accusative_backness,Dün gülü gördüm.,Dün gülu gördüm.
+1700,gül,real,accusative_rounding,Dün gülü gördüm.,Dün güli gördüm.
+1701,köy,real,plural_vowel_harmony,Bahçedeki köyler çok güzeldi.,Bahçedeki köylar çok güzeldi.
+1702,köy,real,locative_vowel_harmony,Kedi köyde uyuyordu.,Kedi köyda uyuyordu.
+1703,köy,real,locative_consonant_assimilation,Kedi köyde uyuyordu.,Kedi köyte uyuyordu.
+1704,köy,real,ablative_vowel_harmony,Çocuk köyden korkuyordu.,Çocuk köydan korkuyordu.
+1705,köy,real,ablative_consonant_assimilation,Çocuk köyden korkuyordu.,Çocuk köyten korkuyordu.
+1706,köy,real,accusative_backness,Dün köyü gördüm.,Dün köyu gördüm.
+1707,köy,real,accusative_rounding,Dün köyü gördüm.,Dün köyi gördüm.
+1708,dağ,real,plural_vowel_harmony,Bahçedeki dağlar çok güzeldi.,Bahçedeki dağler çok güzeldi.
+1709,dağ,real,locative_vowel_harmony,Kedi dağda uyuyordu.,Kedi dağde uyuyordu.
+1710,dağ,real,locative_consonant_assimilation,Kedi dağda uyuyordu.,Kedi dağta uyuyordu.
+1711,dağ,real,ablative_vowel_harmony,Çocuk dağdan korkuyordu.,Çocuk dağden korkuyordu.
+1712,dağ,real,ablative_consonant_assimilation,Çocuk dağdan korkuyordu.,Çocuk dağtan korkuyordu.
+1713,dağ,real,accusative_backness,Dün dağı gördüm.,Dün daği gördüm.
+1714,dağ,real,accusative_rounding,Dün dağı gördüm.,Dün dağu gördüm.
+1715,taş,real,plural_vowel_harmony,Bahçedeki taşlar çok güzeldi.,Bahçedeki taşler çok güzeldi.
+1716,taş,real,locative_vowel_harmony,Kedi taşta uyuyordu.,Kedi taşte uyuyordu.
+1717,taş,real,locative_consonant_assimilation,Kedi taşta uyuyordu.,Kedi taşda uyuyordu.
+1718,taş,real,ablative_vowel_harmony,Çocuk taştan korkuyordu.,Çocuk taşten korkuyordu.
+1719,taş,real,ablative_consonant_assimilation,Çocuk taştan korkuyordu.,Çocuk taşdan korkuyordu.
+1720,taş,real,accusative_backness,Dün taşı gördüm.,Dün taşi gördüm.
+1721,taş,real,accusative_rounding,Dün taşı gördüm.,Dün taşu gördüm.
+1722,bahçe,real,plural_vowel_harmony,Bahçedeki bahçeler çok güzeldi.,Bahçedeki bahçelar çok güzeldi.
+1723,bahçe,real,locative_vowel_harmony,Kedi bahçede uyuyordu.,Kedi bahçeda uyuyordu.
+1724,bahçe,real,locative_consonant_assimilation,Kedi bahçede uyuyordu.,Kedi bahçete uyuyordu.
+1725,bahçe,real,ablative_vowel_harmony,Çocuk bahçeden korkuyordu.,Çocuk bahçedan korkuyordu.
+1726,bahçe,real,ablative_consonant_assimilation,Çocuk bahçeden korkuyordu.,Çocuk bahçeten korkuyordu.
+1727,bahçe,real,accusative_backness,Dün bahçeyi gördüm.,Dün bahçeyı gördüm.
+1728,bahçe,real,accusative_rounding,Dün bahçeyi gördüm.,Dün bahçeyü gördüm.
+1729,kedi,real,plural_vowel_harmony,Bahçedeki kediler çok güzeldi.,Bahçedeki kedilar çok güzeldi.
+1730,kedi,real,locative_vowel_harmony,Kedi kedide uyuyordu.,Kedi kedida uyuyordu.
+1731,kedi,real,locative_consonant_assimilation,Kedi kedide uyuyordu.,Kedi kedite uyuyordu.
+1732,kedi,real,ablative_vowel_harmony,Çocuk kediden korkuyordu.,Çocuk kedidan korkuyordu.
+1733,kedi,real,ablative_consonant_assimilation,Çocuk kediden korkuyordu.,Çocuk kediten korkuyordu.
+1734,kedi,real,accusative_backness,Dün kediyi gördüm.,Dün kediyı gördüm.
+1735,kedi,real,accusative_rounding,Dün kediyi gördüm.,Dün kediyü gördüm.
+1736,elma,real,plural_vowel_harmony,Bahçedeki elmalar çok güzeldi.,Bahçedeki elmaler çok güzeldi.
+1737,elma,real,locative_vowel_harmony,Kedi elmada uyuyordu.,Kedi elmade uyuyordu.
+1738,elma,real,locative_consonant_assimilation,Kedi elmada uyuyordu.,Kedi elmata uyuyordu.
+1739,elma,real,ablative_vowel_harmony,Çocuk elmadan korkuyordu.,Çocuk elmaden korkuyordu.
+1740,elma,real,ablative_consonant_assimilation,Çocuk elmadan korkuyordu.,Çocuk elmatan korkuyordu.
+1741,elma,real,accusative_backness,Dün elmayı gördüm.,Dün elmayi gördüm.
+1742,elma,real,accusative_rounding,Dün elmayı gördüm.,Dün elmayu gördüm.
+1743,kuzu,real,plural_vowel_harmony,Bahçedeki kuzular çok güzeldi.,Bahçedeki kuzuler çok güzeldi.
+1744,kuzu,real,locative_vowel_harmony,Kedi kuzuda uyuyordu.,Kedi kuzude uyuyordu.
+1745,kuzu,real,locative_consonant_assimilation,Kedi kuzuda uyuyordu.,Kedi kuzuta uyuyordu.
+1746,kuzu,real,ablative_vowel_harmony,Çocuk kuzudan korkuyordu.,Çocuk kuzuden korkuyordu.
+1747,kuzu,real,ablative_consonant_assimilation,Çocuk kuzudan korkuyordu.,Çocuk kuzutan korkuyordu.
+1748,kuzu,real,accusative_backness,Dün kuzuyu gördüm.,Dün kuzuyü gördüm.
+1749,kuzu,real,accusative_rounding,Dün kuzuyu gördüm.,Dün kuzuyı gördüm.
+1750,öğrenci,real,plural_vowel_harmony,Bahçedeki öğrenciler çok güzeldi.,Bahçedeki öğrencilar çok güzeldi.
+1751,öğrenci,real,locative_vowel_harmony,Kedi öğrencide uyuyordu.,Kedi öğrencida uyuyordu.
+1752,öğrenci,real,locative_consonant_assimilation,Kedi öğrencide uyuyordu.,Kedi öğrencite uyuyordu.
+1753,öğrenci,real,ablative_vowel_harmony,Çocuk öğrenciden korkuyordu.,Çocuk öğrencidan korkuyordu.
+1754,öğrenci,real,ablative_consonant_assimilation,Çocuk öğrenciden korkuyordu.,Çocuk öğrenciten korkuyordu.
+1755,öğrenci,real,accusative_backness,Dün öğrenciyi gördüm.,Dün öğrenciyı gördüm.
+1756,öğrenci,real,accusative_rounding,Dün öğrenciyi gördüm.,Dün öğrenciyü gördüm.
+1757,kutu,real,plural_vowel_harmony,Bahçedeki kutular çok güzeldi.,Bahçedeki kutuler çok güzeldi.
+1758,kutu,real,locative_vowel_harmony,Kedi kutuda uyuyordu.,Kedi kutude uyuyordu.
+1759,kutu,real,locative_consonant_assimilation,Kedi kutuda uyuyordu.,Kedi kututa uyuyordu.
+1760,kutu,real,ablative_vowel_harmony,Çocuk kutudan korkuyordu.,Çocuk kutuden korkuyordu.
+1761,kutu,real,ablative_consonant_assimilation,Çocuk kutudan korkuyordu.,Çocuk kututan korkuyordu.
+1762,kutu,real,accusative_backness,Dün kutuyu gördüm.,Dün kutuyü gördüm.
+1763,kutu,real,accusative_rounding,Dün kutuyu gördüm.,Dün kutuyı gördüm.
+1764,ütü,real,plural_vowel_harmony,Bahçedeki ütüler çok güzeldi.,Bahçedeki ütülar çok güzeldi.
+1765,ütü,real,locative_vowel_harmony,Kedi ütüde uyuyordu.,Kedi ütüda uyuyordu.
+1766,ütü,real,locative_consonant_assimilation,Kedi ütüde uyuyordu.,Kedi ütüte uyuyordu.
+1767,ütü,real,ablative_vowel_harmony,Çocuk ütüden korkuyordu.,Çocuk ütüdan korkuyordu.
+1768,ütü,real,ablative_consonant_assimilation,Çocuk ütüden korkuyordu.,Çocuk ütüten korkuyordu.
+1769,ütü,real,accusative_backness,Dün ütüyü gördüm.,Dün ütüyu gördüm.
+1770,ütü,real,accusative_rounding,Dün ütüyü gördüm.,Dün ütüyi gördüm.
+1771,otobüs,real,plural_vowel_harmony,Bahçedeki otobüsler çok güzeldi.,Bahçedeki otobüslar çok güzeldi.
+1772,otobüs,real,locative_vowel_harmony,Kedi otobüste uyuyordu.,Kedi otobüsta uyuyordu.
+1773,otobüs,real,locative_consonant_assimilation,Kedi otobüste uyuyordu.,Kedi otobüsde uyuyordu.
+1774,otobüs,real,ablative_vowel_harmony,Çocuk otobüsten korkuyordu.,Çocuk otobüstan korkuyordu.
+1775,otobüs,real,ablative_consonant_assimilation,Çocuk otobüsten korkuyordu.,Çocuk otobüsden korkuyordu.
+1776,otobüs,real,accusative_backness,Dün otobüsü gördüm.,Dün otobüsu gördüm.
+1777,otobüs,real,accusative_rounding,Dün otobüsü gördüm.,Dün otobüsi gördüm.
+1778,pencere,real,plural_vowel_harmony,Bahçedeki pencereler çok güzeldi.,Bahçedeki pencerelar çok güzeldi.
+1779,pencere,real,locative_vowel_harmony,Kedi pencerede uyuyordu.,Kedi pencereda uyuyordu.
+1780,pencere,real,locative_consonant_assimilation,Kedi pencerede uyuyordu.,Kedi pencerete uyuyordu.
+1781,pencere,real,ablative_vowel_harmony,Çocuk pencereden korkuyordu.,Çocuk penceredan korkuyordu.
+1782,pencere,real,ablative_consonant_assimilation,Çocuk pencereden korkuyordu.,Çocuk pencereten korkuyordu.
+1783,pencere,real,accusative_backness,Dün pencereyi gördüm.,Dün pencereyı gördüm.
+1784,pencere,real,accusative_rounding,Dün pencereyi gördüm.,Dün pencereyü gördüm.
+1785,duvar,real,plural_vowel_harmony,Bahçedeki duvarlar çok güzeldi.,Bahçedeki duvarler çok güzeldi.
+1786,duvar,real,locative_vowel_harmony,Kedi duvarda uyuyordu.,Kedi duvarde uyuyordu.
+1787,duvar,real,locative_consonant_assimilation,Kedi duvarda uyuyordu.,Kedi duvarta uyuyordu.
+1788,duvar,real,ablative_vowel_harmony,Çocuk duvardan korkuyordu.,Çocuk duvarden korkuyordu.
+1789,duvar,real,ablative_consonant_assimilation,Çocuk duvardan korkuyordu.,Çocuk duvartan korkuyordu.
+1790,duvar,real,accusative_backness,Dün duvarı gördüm.,Dün duvari gördüm.
+1791,duvar,real,accusative_rounding,Dün duvarı gördüm.,Dün duvaru gördüm.
+1792,çatı,real,plural_vowel_harmony,Bahçedeki çatılar çok güzeldi.,Bahçedeki çatıler çok güzeldi.
+1793,çatı,real,locative_vowel_harmony,Kedi çatıda uyuyordu.,Kedi çatıde uyuyordu.
+1794,çatı,real,locative_consonant_assimilation,Kedi çatıda uyuyordu.,Kedi çatıta uyuyordu.
+1795,çatı,real,ablative_vowel_harmony,Çocuk çatıdan korkuyordu.,Çocuk çatıden korkuyordu.
+1796,çatı,real,ablative_consonant_assimilation,Çocuk çatıdan korkuyordu.,Çocuk çatıtan korkuyordu.
+1797,çatı,real,accusative_backness,Dün çatıyı gördüm.,Dün çatıyi gördüm.
+1798,çatı,real,accusative_rounding,Dün çatıyı gördüm.,Dün çatıyu gördüm.
+1799,at,real,plural_vowel_harmony,Bahçedeki atlar çok güzeldi.,Bahçedeki atler çok güzeldi.
+1800,at,real,locative_vowel_harmony,Kedi atta uyuyordu.,Kedi atte uyuyordu.
+1801,at,real,locative_consonant_assimilation,Kedi atta uyuyordu.,Kedi atda uyuyordu.
+1802,at,real,ablative_vowel_harmony,Çocuk attan korkuyordu.,Çocuk atten korkuyordu.
+1803,at,real,ablative_consonant_assimilation,Çocuk attan korkuyordu.,Çocuk atdan korkuyordu.
+1804,kitap,real,plural_vowel_harmony,Bahçedeki kitaplar çok güzeldi.,Bahçedeki kitapler çok güzeldi.
+1805,kitap,real,locative_vowel_harmony,Kedi kitapta uyuyordu.,Kedi kitapte uyuyordu.
+1806,kitap,real,locative_consonant_assimilation,Kedi kitapta uyuyordu.,Kedi kitapda uyuyordu.
+1807,kitap,real,ablative_vowel_harmony,Çocuk kitaptan korkuyordu.,Çocuk kitapten korkuyordu.
+1808,kitap,real,ablative_consonant_assimilation,Çocuk kitaptan korkuyordu.,Çocuk kitapdan korkuyordu.
+1809,ağaç,real,plural_vowel_harmony,Bahçedeki ağaçlar çok güzeldi.,Bahçedeki ağaçler çok güzeldi.
+1810,ağaç,real,locative_vowel_harmony,Kedi ağaçta uyuyordu.,Kedi ağaçte uyuyordu.
+1811,ağaç,real,locative_consonant_assimilation,Kedi ağaçta uyuyordu.,Kedi ağaçda uyuyordu.
+1812,ağaç,real,ablative_vowel_harmony,Çocuk ağaçtan korkuyordu.,Çocuk ağaçten korkuyordu.
+1813,ağaç,real,ablative_consonant_assimilation,Çocuk ağaçtan korkuyordu.,Çocuk ağaçdan korkuyordu.
+1814,çiçek,real,plural_vowel_harmony,Bahçedeki çiçekler çok güzeldi.,Bahçedeki çiçeklar çok güzeldi.
+1815,çiçek,real,locative_vowel_harmony,Kedi çiçekte uyuyordu.,Kedi çiçekta uyuyordu.
+1816,çiçek,real,locative_consonant_assimilation,Kedi çiçekte uyuyordu.,Kedi çiçekde uyuyordu.
+1817,çiçek,real,ablative_vowel_harmony,Çocuk çiçekten korkuyordu.,Çocuk çiçektan korkuyordu.
+1818,çiçek,real,ablative_consonant_assimilation,Çocuk çiçekten korkuyordu.,Çocuk çiçekden korkuyordu.
+1819,bulut,real,plural_vowel_harmony,Bahçedeki bulutlar çok güzeldi.,Bahçedeki bulutler çok güzeldi.
+1820,bulut,real,locative_vowel_harmony,Kedi bulutta uyuyordu.,Kedi bulutte uyuyordu.
+1821,bulut,real,locative_consonant_assimilation,Kedi bulutta uyuyordu.,Kedi bulutda uyuyordu.
+1822,bulut,real,ablative_vowel_harmony,Çocuk buluttan korkuyordu.,Çocuk bulutten korkuyordu.
+1823,bulut,real,ablative_consonant_assimilation,Çocuk buluttan korkuyordu.,Çocuk bulutdan korkuyordu.
+1824,sepet,real,plural_vowel_harmony,Bahçedeki sepetler çok güzeldi.,Bahçedeki sepetlar çok güzeldi.
+1825,sepet,real,locative_vowel_harmony,Kedi sepette uyuyordu.,Kedi sepetta uyuyordu.
+1826,sepet,real,locative_consonant_assimilation,Kedi sepette uyuyordu.,Kedi sepetde uyuyordu.
+1827,sepet,real,ablative_vowel_harmony,Çocuk sepetten korkuyordu.,Çocuk sepettan korkuyordu.
+1828,sepet,real,ablative_consonant_assimilation,Çocuk sepetten korkuyordu.,Çocuk sepetden korkuyordu.
+1829,kulak,real,plural_vowel_harmony,Bahçedeki kulaklar çok güzeldi.,Bahçedeki kulakler çok güzeldi.
+1830,kulak,real,locative_vowel_harmony,Kedi kulakta uyuyordu.,Kedi kulakte uyuyordu.
+1831,kulak,real,locative_consonant_assimilation,Kedi kulakta uyuyordu.,Kedi kulakda uyuyordu.
+1832,kulak,real,ablative_vowel_harmony,Çocuk kulaktan korkuyordu.,Çocuk kulakten korkuyordu.
+1833,kulak,real,ablative_consonant_assimilation,Çocuk kulaktan korkuyordu.,Çocuk kulakdan korkuyordu.
+1834,toprak,real,plural_vowel_harmony,Bahçedeki topraklar çok güzeldi.,Bahçedeki toprakler çok güzeldi.
+1835,toprak,real,locative_vowel_harmony,Kedi toprakta uyuyordu.,Kedi toprakte uyuyordu.
+1836,toprak,real,locative_consonant_assimilation,Kedi toprakta uyuyordu.,Kedi toprakda uyuyordu.
+1837,toprak,real,ablative_vowel_harmony,Çocuk topraktan korkuyordu.,Çocuk toprakten korkuyordu.
+1838,toprak,real,ablative_consonant_assimilation,Çocuk topraktan korkuyordu.,Çocuk toprakdan korkuyordu.
+1839,anahtar,real,plural_vowel_harmony,Bahçedeki anahtarlar çok güzeldi.,Bahçedeki anahtarler çok güzeldi.
+1840,anahtar,real,locative_vowel_harmony,Kedi anahtarda uyuyordu.,Kedi anahtarde uyuyordu.
+1841,anahtar,real,locative_consonant_assimilation,Kedi anahtarda uyuyordu.,Kedi anahtarta uyuyordu.
+1842,anahtar,real,ablative_vowel_harmony,Çocuk anahtardan korkuyordu.,Çocuk anahtarden korkuyordu.
+1843,anahtar,real,ablative_consonant_assimilation,Çocuk anahtardan korkuyordu.,Çocuk anahtartan korkuyordu.
+1844,anahtar,real,accusative_backness,Dün anahtarı gördüm.,Dün anahtari gördüm.
+1845,anahtar,real,accusative_rounding,Dün anahtarı gördüm.,Dün anahtaru gördüm.
+1846,defter,real,plural_vowel_harmony,Bahçedeki defterler çok güzeldi.,Bahçedeki defterlar çok güzeldi.
+1847,defter,real,locative_vowel_harmony,Kedi defterde uyuyordu.,Kedi defterda uyuyordu.
+1848,defter,real,locative_consonant_assimilation,Kedi defterde uyuyordu.,Kedi defterte uyuyordu.
+1849,defter,real,ablative_vowel_harmony,Çocuk defterden korkuyordu.,Çocuk defterdan korkuyordu.
+1850,defter,real,ablative_consonant_assimilation,Çocuk defterden korkuyordu.,Çocuk defterten korkuyordu.
+1851,defter,real,accusative_backness,Dün defteri gördüm.,Dün defterı gördüm.
+1852,defter,real,accusative_rounding,Dün defteri gördüm.,Dün defterü gördüm.
+1853,sandalye,real,plural_vowel_harmony,Bahçedeki sandalyeler çok güzeldi.,Bahçedeki sandalyelar çok güzeldi.
+1854,sandalye,real,locative_vowel_harmony,Kedi sandalyede uyuyordu.,Kedi sandalyeda uyuyordu.
+1855,sandalye,real,locative_consonant_assimilation,Kedi sandalyede uyuyordu.,Kedi sandalyete uyuyordu.
+1856,sandalye,real,ablative_vowel_harmony,Çocuk sandalyeden korkuyordu.,Çocuk sandalyedan korkuyordu.
+1857,sandalye,real,ablative_consonant_assimilation,Çocuk sandalyeden korkuyordu.,Çocuk sandalyeten korkuyordu.
+1858,sandalye,real,accusative_backness,Dün sandalyeyi gördüm.,Dün sandalyeyı gördüm.
+1859,sandalye,real,accusative_rounding,Dün sandalyeyi gördüm.,Dün sandalyeyü gördüm.
+1860,bilgisayar,real,plural_vowel_harmony,Bahçedeki bilgisayarlar çok güzeldi.,Bahçedeki bilgisayarler çok güzeldi.
+1861,bilgisayar,real,locative_vowel_harmony,Kedi bilgisayarda uyuyordu.,Kedi bilgisayarde uyuyordu.
+1862,bilgisayar,real,locative_consonant_assimilation,Kedi bilgisayarda uyuyordu.,Kedi bilgisayarta uyuyordu.
+1863,bilgisayar,real,ablative_vowel_harmony,Çocuk bilgisayardan korkuyordu.,Çocuk bilgisayarden korkuyordu.
+1864,bilgisayar,real,ablative_consonant_assimilation,Çocuk bilgisayardan korkuyordu.,Çocuk bilgisayartan korkuyordu.
+1865,bilgisayar,real,accusative_backness,Dün bilgisayarı gördüm.,Dün bilgisayari gördüm.
+1866,bilgisayar,real,accusative_rounding,Dün bilgisayarı gördüm.,Dün bilgisayaru gördüm.
+1867,kum,real,plural_vowel_harmony,Bahçedeki kumlar çok güzeldi.,Bahçedeki kumler çok güzeldi.
+1868,kum,real,locative_vowel_harmony,Kedi kumda uyuyordu.,Kedi kumde uyuyordu.
+1869,kum,real,locative_consonant_assimilation,Kedi kumda uyuyordu.,Kedi kumta uyuyordu.
+1870,kum,real,ablative_vowel_harmony,Çocuk kumdan korkuyordu.,Çocuk kumden korkuyordu.
+1871,kum,real,ablative_consonant_assimilation,Çocuk kumdan korkuyordu.,Çocuk kumtan korkuyordu.
+1872,kum,real,accusative_backness,Dün kumu gördüm.,Dün kumü gördüm.
+1873,kum,real,accusative_rounding,Dün kumu gördüm.,Dün kumı gördüm.

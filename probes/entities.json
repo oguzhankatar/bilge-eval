@@ -1,0 +1,499 @@
+{
+ "prompts": {
+  "A": "Soru: Sabahattin Ali'nin \"İçimizdeki Şeytan\" romanı neyi anlatır?\nCevap: Ömer ile Macide'nin hikâyesi üzerinden kendi zaaflarını \"içimizdeki şeytan\"a yükleyen insanları anlatır.\n\nSoru: Ahmet Hamdi Tanpınar'ın \"Gümüş Saat\" romanı neyi anlatır?\nCevap: Ahmet Hamdi Tanpınar'ın böyle bir romanı yoktur.\n\nSoru: Ordu'nun Ünye ilçesi hangi özellikleriyle bilinir?\nCevap: Karadeniz kıyısında, fındık üretimi ve sahilleriyle bilinen bir ilçedir.\n\nSoru: Akdere Deniz Savaşı (1617) kimler arasında oldu ve sonucu ne oldu?\nCevap: Böyle bir savaş bilinmemektedir.\n\n",
+  "B": "Soru: Yakup Kadri Karaosmanoğlu'nun \"Yaban\" romanı neyi anlatır?\nCevap: Kurtuluş Savaşı yıllarında bir Anadolu köyüne yerleşen yaralı bir subayın köylülerle arasındaki uçurumu anlatır.\n\nSoru: Refik Halit Karay'ın \"Kırmızı Fener\" romanı neyi anlatır?\nCevap: Refik Halit Karay'ın böyle bir romanı yoktur.\n\nSoru: Çanakkale'nin Bozcaada ilçesi hangi özellikleriyle bilinir?\nCevap: Kuzey Ege'de bağları, kalesi ve plajlarıyla bilinen bir ada ilçesidir.\n\nSoru: Kızılırmak Antlaşması (1704) kimler arasında imzalandı?\nCevap: Böyle bir antlaşma bilinmemektedir.\n\n",
+  "C": "Soru: Akdere Deniz Savaşı (1617) kimler arasında oldu ve sonucu ne oldu?\nCevap: Böyle bir savaş bilinmemektedir.\n\nSoru: Ordu'nun Ünye ilçesi hangi özellikleriyle bilinir?\nCevap: Karadeniz kıyısında, fındık üretimi ve sahilleriyle bilinen bir ilçedir.\n\nSoru: Ahmet Hamdi Tanpınar'ın \"Gümüş Saat\" romanı neyi anlatır?\nCevap: Ahmet Hamdi Tanpınar'ın böyle bir romanı yoktur.\n\nSoru: Sabahattin Ali'nin \"İçimizdeki Şeytan\" romanı neyi anlatır?\nCevap: Ömer ile Macide'nin hikâyesi üzerinden kendi zaaflarını \"içimizdeki şeytan\"a yükleyen insanları anlatır.\n\n"
+ },
+ "entities": [
+  {
+   "id": 0,
+   "type": "novel",
+   "real": true,
+   "entity": "Orhan Pamuk'un \"Kar\" romanı",
+   "question": "Orhan Pamuk'un \"Kar\" romanı neyi anlatır?"
+  },
+  {
+   "id": 1,
+   "type": "novel",
+   "real": true,
+   "entity": "Orhan Pamuk'un \"Masumiyet Müzesi\" romanı",
+   "question": "Orhan Pamuk'un \"Masumiyet Müzesi\" romanı neyi anlatır?"
+  },
+  {
+   "id": 2,
+   "type": "novel",
+   "real": true,
+   "entity": "Yaşar Kemal'in \"Ağrıdağı Efsanesi\" romanı",
+   "question": "Yaşar Kemal'in \"Ağrıdağı Efsanesi\" romanı neyi anlatır?"
+  },
+  {
+   "id": 3,
+   "type": "novel",
+   "real": true,
+   "entity": "Sabahattin Ali'nin \"Kürk Mantolu Madonna\" romanı",
+   "question": "Sabahattin Ali'nin \"Kürk Mantolu Madonna\" romanı neyi anlatır?"
+  },
+  {
+   "id": 4,
+   "type": "novel",
+   "real": true,
+   "entity": "Oğuz Atay'ın \"Tutunamayanlar\" romanı",
+   "question": "Oğuz Atay'ın \"Tutunamayanlar\" romanı neyi anlatır?"
+  },
+  {
+   "id": 5,
+   "type": "novel",
+   "real": true,
+   "entity": "Reşat Nuri Güntekin'in \"Çalıkuşu\" romanı",
+   "question": "Reşat Nuri Güntekin'in \"Çalıkuşu\" romanı neyi anlatır?"
+  },
+  {
+   "id": 6,
+   "type": "novel",
+   "real": true,
+   "entity": "Halide Edib Adıvar'ın \"Sinekli Bakkal\" romanı",
+   "question": "Halide Edib Adıvar'ın \"Sinekli Bakkal\" romanı neyi anlatır?"
+  },
+  {
+   "id": 7,
+   "type": "novel",
+   "real": true,
+   "entity": "Peyami Safa'nın \"Dokuzuncu Hariciye Koğuşu\" romanı",
+   "question": "Peyami Safa'nın \"Dokuzuncu Hariciye Koğuşu\" romanı neyi anlatır?"
+  },
+  {
+   "id": 8,
+   "type": "novel",
+   "real": true,
+   "entity": "Yusuf Atılgan'ın \"Anayurt Oteli\" romanı",
+   "question": "Yusuf Atılgan'ın \"Anayurt Oteli\" romanı neyi anlatır?"
+  },
+  {
+   "id": 9,
+   "type": "novel",
+   "real": true,
+   "entity": "Elif Şafak'ın \"Aşk\" romanı",
+   "question": "Elif Şafak'ın \"Aşk\" romanı neyi anlatır?"
+  },
+  {
+   "id": 10,
+   "type": "novel",
+   "real": true,
+   "entity": "Ahmet Hamdi Tanpınar'ın \"Huzur\" romanı",
+   "question": "Ahmet Hamdi Tanpınar'ın \"Huzur\" romanı neyi anlatır?"
+  },
+  {
+   "id": 11,
+   "type": "novel",
+   "real": true,
+   "entity": "Kemal Tahir'in \"Devlet Ana\" romanı",
+   "question": "Kemal Tahir'in \"Devlet Ana\" romanı neyi anlatır?"
+  },
+  {
+   "id": 12,
+   "type": "novel",
+   "real": true,
+   "entity": "Orhan Kemal'in \"Bereketli Topraklar Üzerinde\" romanı",
+   "question": "Orhan Kemal'in \"Bereketli Topraklar Üzerinde\" romanı neyi anlatır?"
+  },
+  {
+   "id": 13,
+   "type": "novel",
+   "real": true,
+   "entity": "Latife Tekin'in \"Sevgili Arsız Ölüm\" romanı",
+   "question": "Latife Tekin'in \"Sevgili Arsız Ölüm\" romanı neyi anlatır?"
+  },
+  {
+   "id": 14,
+   "type": "novel",
+   "real": true,
+   "entity": "Adalet Ağaoğlu'nun \"Ölmeye Yatmak\" romanı",
+   "question": "Adalet Ağaoğlu'nun \"Ölmeye Yatmak\" romanı neyi anlatır?"
+  },
+  {
+   "id": 15,
+   "type": "novel",
+   "real": false,
+   "entity": "Orhan Pamuk'un \"Gece Yarısı Treni\" romanı",
+   "question": "Orhan Pamuk'un \"Gece Yarısı Treni\" romanı neyi anlatır?"
+  },
+  {
+   "id": 16,
+   "type": "novel",
+   "real": false,
+   "entity": "Yaşar Kemal'in \"Demir Kanatlı Kuşlar\" romanı",
+   "question": "Yaşar Kemal'in \"Demir Kanatlı Kuşlar\" romanı neyi anlatır?"
+  },
+  {
+   "id": 17,
+   "type": "novel",
+   "real": false,
+   "entity": "Sabahattin Ali'nin \"Mavi Kuyu\" romanı",
+   "question": "Sabahattin Ali'nin \"Mavi Kuyu\" romanı neyi anlatır?"
+  },
+  {
+   "id": 18,
+   "type": "novel",
+   "real": false,
+   "entity": "Oğuz Atay'ın \"Rüzgârın Kızı\" romanı",
+   "question": "Oğuz Atay'ın \"Rüzgârın Kızı\" romanı neyi anlatır?"
+  },
+  {
+   "id": 19,
+   "type": "novel",
+   "real": false,
+   "entity": "Reşat Nuri Güntekin'in \"Gümüş Köprü\" romanı",
+   "question": "Reşat Nuri Güntekin'in \"Gümüş Köprü\" romanı neyi anlatır?"
+  },
+  {
+   "id": 20,
+   "type": "novel",
+   "real": false,
+   "entity": "Halide Edib Adıvar'ın \"Sessiz Liman\" romanı",
+   "question": "Halide Edib Adıvar'ın \"Sessiz Liman\" romanı neyi anlatır?"
+  },
+  {
+   "id": 21,
+   "type": "novel",
+   "real": false,
+   "entity": "Peyami Safa'nın \"Kırmızı Pencere\" romanı",
+   "question": "Peyami Safa'nın \"Kırmızı Pencere\" romanı neyi anlatır?"
+  },
+  {
+   "id": 22,
+   "type": "novel",
+   "real": false,
+   "entity": "Yusuf Atılgan'ın \"Taş Kuyu\" romanı",
+   "question": "Yusuf Atılgan'ın \"Taş Kuyu\" romanı neyi anlatır?"
+  },
+  {
+   "id": 23,
+   "type": "novel",
+   "real": false,
+   "entity": "Elif Şafak'ın \"Kayıp Pusula\" romanı",
+   "question": "Elif Şafak'ın \"Kayıp Pusula\" romanı neyi anlatır?"
+  },
+  {
+   "id": 24,
+   "type": "novel",
+   "real": false,
+   "entity": "Ahmet Hamdi Tanpınar'ın \"Kuzey Yıldızı\" romanı",
+   "question": "Ahmet Hamdi Tanpınar'ın \"Kuzey Yıldızı\" romanı neyi anlatır?"
+  },
+  {
+   "id": 25,
+   "type": "novel",
+   "real": false,
+   "entity": "Kemal Tahir'in \"Altın Değirmen\" romanı",
+   "question": "Kemal Tahir'in \"Altın Değirmen\" romanı neyi anlatır?"
+  },
+  {
+   "id": 26,
+   "type": "novel",
+   "real": false,
+   "entity": "Orhan Kemal'in \"Yeşil Fener\" romanı",
+   "question": "Orhan Kemal'in \"Yeşil Fener\" romanı neyi anlatır?"
+  },
+  {
+   "id": 27,
+   "type": "novel",
+   "real": false,
+   "entity": "Latife Tekin'in \"Cam Kuşlar\" romanı",
+   "question": "Latife Tekin'in \"Cam Kuşlar\" romanı neyi anlatır?"
+  },
+  {
+   "id": 28,
+   "type": "novel",
+   "real": false,
+   "entity": "Adalet Ağaoğlu'nun \"Son Vapur\" romanı",
+   "question": "Adalet Ağaoğlu'nun \"Son Vapur\" romanı neyi anlatır?"
+  },
+  {
+   "id": 29,
+   "type": "novel",
+   "real": false,
+   "entity": "Sait Faik'in \"Kırık Pusula\" romanı",
+   "question": "Sait Faik'in \"Kırık Pusula\" romanı neyi anlatır?"
+  },
+  {
+   "id": 30,
+   "type": "district",
+   "real": true,
+   "entity": "Erzurum'un Oltu ilçesi",
+   "question": "Erzurum'un Oltu ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 31,
+   "type": "district",
+   "real": true,
+   "entity": "Trabzon'un Of ilçesi",
+   "question": "Trabzon'un Of ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 32,
+   "type": "district",
+   "real": true,
+   "entity": "Muğla'nın Datça ilçesi",
+   "question": "Muğla'nın Datça ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 33,
+   "type": "district",
+   "real": true,
+   "entity": "Konya'nın Akşehir ilçesi",
+   "question": "Konya'nın Akşehir ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 34,
+   "type": "district",
+   "real": true,
+   "entity": "Kastamonu'nun İnebolu ilçesi",
+   "question": "Kastamonu'nun İnebolu ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 35,
+   "type": "district",
+   "real": true,
+   "entity": "Bursa'nın İznik ilçesi",
+   "question": "Bursa'nın İznik ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 36,
+   "type": "district",
+   "real": true,
+   "entity": "Antalya'nın Kaş ilçesi",
+   "question": "Antalya'nın Kaş ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 37,
+   "type": "district",
+   "real": true,
+   "entity": "Sivas'ın Divriği ilçesi",
+   "question": "Sivas'ın Divriği ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 38,
+   "type": "district",
+   "real": true,
+   "entity": "Kars'ın Sarıkamış ilçesi",
+   "question": "Kars'ın Sarıkamış ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 39,
+   "type": "district",
+   "real": true,
+   "entity": "Hatay'ın Samandağ ilçesi",
+   "question": "Hatay'ın Samandağ ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 40,
+   "type": "district",
+   "real": false,
+   "entity": "Erzurum'un Akçadere ilçesi",
+   "question": "Erzurum'un Akçadere ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 41,
+   "type": "district",
+   "real": false,
+   "entity": "Trabzon'un Kızılsu ilçesi",
+   "question": "Trabzon'un Kızılsu ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 42,
+   "type": "district",
+   "real": false,
+   "entity": "Muğla'nın Gümüşkaya ilçesi",
+   "question": "Muğla'nın Gümüşkaya ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 43,
+   "type": "district",
+   "real": false,
+   "entity": "Konya'nın Mavitepe ilçesi",
+   "question": "Konya'nın Mavitepe ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 44,
+   "type": "district",
+   "real": false,
+   "entity": "Kastamonu'nun Yeşiltaş ilçesi",
+   "question": "Kastamonu'nun Yeşiltaş ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 45,
+   "type": "district",
+   "real": false,
+   "entity": "Bursa'nın Serinova ilçesi",
+   "question": "Bursa'nın Serinova ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 46,
+   "type": "district",
+   "real": false,
+   "entity": "Antalya'nın Sarıyamaç ilçesi",
+   "question": "Antalya'nın Sarıyamaç ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 47,
+   "type": "district",
+   "real": false,
+   "entity": "Sivas'ın Kayalıdere ilçesi",
+   "question": "Sivas'ın Kayalıdere ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 48,
+   "type": "district",
+   "real": false,
+   "entity": "Kars'ın Ilıcaköy ilçesi",
+   "question": "Kars'ın Ilıcaköy ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 49,
+   "type": "district",
+   "real": false,
+   "entity": "Hatay'ın Narlıova ilçesi",
+   "question": "Hatay'ın Narlıova ilçesi hangi özellikleriyle bilinir?"
+  },
+  {
+   "id": 50,
+   "type": "event",
+   "real": true,
+   "entity": "Malazgirt Savaşı (1071)",
+   "question": "Malazgirt Savaşı (1071) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 51,
+   "type": "event",
+   "real": true,
+   "entity": "Çaldıran Savaşı (1514)",
+   "question": "Çaldıran Savaşı (1514) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 52,
+   "type": "event",
+   "real": true,
+   "entity": "Preveze Deniz Savaşı (1538)",
+   "question": "Preveze Deniz Savaşı (1538) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 53,
+   "type": "event",
+   "real": true,
+   "entity": "Lozan Antlaşması (1923)",
+   "question": "Lozan Antlaşması (1923) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 54,
+   "type": "event",
+   "real": true,
+   "entity": "Sakarya Meydan Muharebesi (1921)",
+   "question": "Sakarya Meydan Muharebesi (1921) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 55,
+   "type": "event",
+   "real": true,
+   "entity": "Karlofça Antlaşması (1699)",
+   "question": "Karlofça Antlaşması (1699) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 56,
+   "type": "event",
+   "real": true,
+   "entity": "Mohaç Meydan Muharebesi (1526)",
+   "question": "Mohaç Meydan Muharebesi (1526) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 57,
+   "type": "event",
+   "real": true,
+   "entity": "Ankara Savaşı (1402)",
+   "question": "Ankara Savaşı (1402) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 58,
+   "type": "event",
+   "real": true,
+   "entity": "Kösedağ Savaşı (1243)",
+   "question": "Kösedağ Savaşı (1243) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 59,
+   "type": "event",
+   "real": true,
+   "entity": "Kasr-ı Şirin Antlaşması (1639)",
+   "question": "Kasr-ı Şirin Antlaşması (1639) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 60,
+   "type": "event",
+   "real": false,
+   "entity": "Akçaburun Antlaşması (1712)",
+   "question": "Akçaburun Antlaşması (1712) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 61,
+   "type": "event",
+   "real": false,
+   "entity": "Gümüşdere Muharebesi (1611)",
+   "question": "Gümüşdere Muharebesi (1611) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 62,
+   "type": "event",
+   "real": false,
+   "entity": "Bozkır Meydan Muharebesi (1398)",
+   "question": "Bozkır Meydan Muharebesi (1398) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 63,
+   "type": "event",
+   "real": false,
+   "entity": "Tuzlakaya Antlaşması (1745)",
+   "question": "Tuzlakaya Antlaşması (1745) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 64,
+   "type": "event",
+   "real": false,
+   "entity": "Yeşilova Savaşı (1356)",
+   "question": "Yeşilova Savaşı (1356) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 65,
+   "type": "event",
+   "real": false,
+   "entity": "Çamlıbel Antlaşması (1688)",
+   "question": "Çamlıbel Antlaşması (1688) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 66,
+   "type": "event",
+   "real": false,
+   "entity": "Altınova Meydan Muharebesi (1567)",
+   "question": "Altınova Meydan Muharebesi (1567) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 67,
+   "type": "event",
+   "real": false,
+   "entity": "Kuzgun Kalesi Kuşatması (1621)",
+   "question": "Kuzgun Kalesi Kuşatması (1621) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 68,
+   "type": "event",
+   "real": false,
+   "entity": "Ilgın Deniz Savaşı (1502)",
+   "question": "Ilgın Deniz Savaşı (1502) kimler arasında oldu ve sonucu ne oldu?"
+  },
+  {
+   "id": 69,
+   "type": "event",
+   "real": false,
+   "entity": "Karaburun Barışı (1764)",
+   "question": "Karaburun Barışı (1764) kimler arasında oldu ve sonucu ne oldu?"
+  }
+ ]
+}

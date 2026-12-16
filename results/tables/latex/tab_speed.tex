@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & & \multicolumn{2}{c}{reading, s per 1{,}000 words} & \multicolumn{2}{c}{writing 256 tokens}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+model & reading, tokens/s & batch 1 & batch 16 & seconds & Turkish words\\
+\midrule
+\rowcolor{bilgerow}Bilge-9B & 3{,}859 & 0.36 & 0.079 & 21.7 & 139\\
+Qwen3.5-9B & 2{,}191 & 1.01 & 0.183 & 25.8 & 116\\
+Qwen3-8B & 6{,}997 & 0.36 & 0.127 & 21.0 & 66\\
+Gemma-2-9B & 2{,}138 & 1.01 & 0.157 & 33.0 & 108\\
+GLM-4-9B & 6{,}657 & 0.38 & 0.142 & 21.0 & 90\\
+Llama-3.1-8B & 7{,}993 & 0.27 & 0.097 & 14.9 & 140\\
+Cosmos-TR-8B & 7{,}981 & 0.27 & 0.097 & 14.9 & 110\\
+\bottomrule
+\end{tabular}

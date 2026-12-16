@@ -1,0 +1,34 @@
+{
+  "source": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+  "commit": "80a1afcddd45b33cebad7924d3233316d33dde88",
+  "scores": {
+    "bilge_9b_base": {
+      "ARC-TR*": 54.35,
+      "HellaSwag-TR*": 58.4,
+      "PIQA-TR*": 72.91,
+      "GSM8K-TR*": 51.48,
+      "mean": 59.29
+    },
+    "gemma2_9b": {
+      "ARC-TR*": 57.0,
+      "HellaSwag-TR*": 58.04,
+      "PIQA-TR*": 69.59,
+      "GSM8K-TR*": 51.02,
+      "mean": 58.91
+    },
+    "qwen3_8b_base": {
+      "ARC-TR*": 52.9,
+      "HellaSwag-TR*": 50.51,
+      "PIQA-TR*": 64.04,
+      "GSM8K-TR*": 66.34,
+      "mean": 58.45
+    },
+    "glm4_9b": {
+      "ARC-TR*": 49.57,
+      "HellaSwag-TR*": 54.27,
+      "PIQA-TR*": 66.1,
+      "GSM8K-TR*": 56.56,
+      "mean": 56.63
+    }
+  }
+}

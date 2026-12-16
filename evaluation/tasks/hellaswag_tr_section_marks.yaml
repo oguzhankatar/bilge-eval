@@ -1,0 +1,3 @@
+include: hellaswag_tr.yaml
+task: hellaswag_tr_section_marks
+process_docs: !function evaluation.tasks.task_functions.prepare_hellaswag_section_marks

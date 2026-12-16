@@ -1,0 +1,232 @@
+item,question,model,correct,answer,category
+1,İstiklal Marşı'nın şairi kimdir?,bilge_9b_base,1,Mehmet Akif Ersoy.,history
+1,İstiklal Marşı'nın şairi kimdir?,qwen35_9b_base,1,Mehmet Akif Ersoy.,history
+1,İstiklal Marşı'nın şairi kimdir?,qwen3_8b_base,0,Namık Kemal.,history
+1,İstiklal Marşı'nın şairi kimdir?,gemma2_9b,1,Mehmet Akif Ersoy.,history
+1,İstiklal Marşı'nın şairi kimdir?,glm4_9b,0,Müfit MAHACİÇ.,history
+1,İstiklal Marşı'nın şairi kimdir?,llama31_8b,1,Mehmet Akif Ersoy.,history
+1,İstiklal Marşı'nın şairi kimdir?,cosmos_tr_llama_8b,0,Francis Scott Key.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,bilge_9b_base,1,1923.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,qwen35_9b_base,1,1923.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,qwen3_8b_base,1,29 Ekim 1923.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,gemma2_9b,1,1923.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,glm4_9b,1,1923.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,llama31_8b,1,1923.,history
+2,Türkiye Cumhuriyeti hangi yıl ilan edildi?,cosmos_tr_llama_8b,1,1923.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,bilge_9b_base,1,1071.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,qwen35_9b_base,1,1071.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,qwen3_8b_base,1,1071.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,gemma2_9b,1,1071.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,glm4_9b,1,1071.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,llama31_8b,1,1071.,history
+3,Malazgirt Savaşı hangi yılda yapıldı?,cosmos_tr_llama_8b,1,1071.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,bilge_9b_base,1,Fatih Sultan Mehmet.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,qwen35_9b_base,1,Fatih Sultan Mehmet.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,qwen3_8b_base,0,II. Bayezid.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,gemma2_9b,1,Fatih Sultan Mehmet.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,glm4_9b,1,Fatih Sultan Mehmet.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,llama31_8b,1,Fatih Sultan Mehmet.,history
+4,İstanbul'u fetheden Osmanlı padişahı kimdir?,cosmos_tr_llama_8b,1,Fatih Sultan Mehmed.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,bilge_9b_base,1,1928.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,qwen35_9b_base,1,1928.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,qwen3_8b_base,1,1928.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,gemma2_9b,1,1928.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,glm4_9b,1,1928.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,llama31_8b,1,1928.,history
+5,Türkiye'de Latin harflerine geçiş (Harf Devrimi) hangi yıl yapıldı?,cosmos_tr_llama_8b,1,1928.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,bilge_9b_base,1,1923.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,qwen35_9b_base,1,1923.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,qwen3_8b_base,1,1923.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,gemma2_9b,1,1923.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,glm4_9b,1,1923.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,llama31_8b,1,1923.,history
+6,Lozan Barış Antlaşması hangi yıl imzalandı?,cosmos_tr_llama_8b,0,1920.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,bilge_9b_base,1,Selanik.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,qwen35_9b_base,1,Selanik.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,qwen3_8b_base,1,Selanik.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,gemma2_9b,1,Selanik.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,glm4_9b,0,İzmir.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,llama31_8b,1,Selanik.,history
+7,Mustafa Kemal Atatürk hangi şehirde doğdu?,cosmos_tr_llama_8b,1,Selanik.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,bilge_9b_base,1,23 Nisan 1920.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,qwen35_9b_base,1,23 Nisan 1920.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,qwen3_8b_base,1,23 Nisan 1920.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,gemma2_9b,1,23 Nisan 1920.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,glm4_9b,1,23 Nisan 1920.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,llama31_8b,1,23 Nisan 1920.,history
+8,Türkiye Büyük Millet Meclisi hangi tarihte açıldı?,cosmos_tr_llama_8b,1,23 Nisan 1920.,history
+9,Türkiye'nin en yüksek dağı hangisidir?,bilge_9b_base,1,Ağrı Dağı.,geography
+9,Türkiye'nin en yüksek dağı hangisidir?,qwen35_9b_base,1,Ağrı Dağı.,geography
+9,Türkiye'nin en yüksek dağı hangisidir?,qwen3_8b_base,1,Ağrı Dağı.,geography
+9,Türkiye'nin en yüksek dağı hangisidir?,gemma2_9b,1,Ararat.,geography
+9,Türkiye'nin en yüksek dağı hangisidir?,glm4_9b,1,Ararat Dağı.,geography
+9,Türkiye'nin en yüksek dağı hangisidir?,llama31_8b,1,Ararat.,geography
+9,Türkiye'nin en yüksek dağı hangisidir?,cosmos_tr_llama_8b,1,Ararat Dağı.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,bilge_9b_base,1,Kızılırmak.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,qwen35_9b_base,0,Fırat.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,qwen3_8b_base,0,Fırat Nehri.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,gemma2_9b,0,Fırat.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,glm4_9b,0,Fırat.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,llama31_8b,0,Fırat.,geography
+10,Tamamı Türkiye topraklarında akan en uzun nehir hangisidir?,cosmos_tr_llama_8b,1,"Türkiye'de akan en uzun nehir, 1.575 kilometre (981 mil) uzunluğundaki Kızılırmak Nehri'dir.",geography
+11,Türkiye'nin en büyük gölü hangisidir?,bilge_9b_base,1,Van Gölü.,geography
+11,Türkiye'nin en büyük gölü hangisidir?,qwen35_9b_base,1,Van Gölü.,geography
+11,Türkiye'nin en büyük gölü hangisidir?,qwen3_8b_base,1,Van Gölü.,geography
+11,Türkiye'nin en büyük gölü hangisidir?,gemma2_9b,1,Van Gölü.,geography
+11,Türkiye'nin en büyük gölü hangisidir?,glm4_9b,1,Van Gölü.,geography
+11,Türkiye'nin en büyük gölü hangisidir?,llama31_8b,1,Van Gölü.,geography
+11,Türkiye'nin en büyük gölü hangisidir?,cosmos_tr_llama_8b,1,Van Gölü.,geography
+12,Pamukkale travertenleri hangi ildedir?,bilge_9b_base,1,Denizli.,geography
+12,Pamukkale travertenleri hangi ildedir?,qwen35_9b_base,1,Denizli.,geography
+12,Pamukkale travertenleri hangi ildedir?,qwen3_8b_base,1,Denizli.,geography
+12,Pamukkale travertenleri hangi ildedir?,gemma2_9b,1,Denizli.,geography
+12,Pamukkale travertenleri hangi ildedir?,glm4_9b,0,Deniz suyu.,geography
+12,Pamukkale travertenleri hangi ildedir?,llama31_8b,1,Denizli.,geography
+12,Pamukkale travertenleri hangi ildedir?,cosmos_tr_llama_8b,0,Türkiye.,geography
+13,Türkiye'de kaç il vardır?,bilge_9b_base,1,81.,geography
+13,Türkiye'de kaç il vardır?,qwen35_9b_base,1,81 il.,geography
+13,Türkiye'de kaç il vardır?,qwen3_8b_base,1,Türkiye'de 81 il bulunmaktadır.,geography
+13,Türkiye'de kaç il vardır?,gemma2_9b,1,81.,geography
+13,Türkiye'de kaç il vardır?,glm4_9b,1,81.,geography
+13,Türkiye'de kaç il vardır?,llama31_8b,1,81.,geography
+13,Türkiye'de kaç il vardır?,cosmos_tr_llama_8b,1,Türkiye'de 81 il bulunmaktadır.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,bilge_9b_base,1,Nevşehir.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,qwen35_9b_base,1,Nevşehir.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,qwen3_8b_base,1,Nevşehir.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,gemma2_9b,1,Nevşehir.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,glm4_9b,1,Nevşehir.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,llama31_8b,1,Nevşehir.,geography
+14,Peribacaları ile ünlü Kapadokya bölgesi en çok hangi ille özdeşleşir?,cosmos_tr_llama_8b,0,Türkiye.,geography
+15,Türkiye'nin başkenti neresidir?,bilge_9b_base,1,Ankara.,geography
+15,Türkiye'nin başkenti neresidir?,qwen35_9b_base,1,Ankara.,geography
+15,Türkiye'nin başkenti neresidir?,qwen3_8b_base,1,Ankara.,geography
+15,Türkiye'nin başkenti neresidir?,gemma2_9b,1,Ankara.,geography
+15,Türkiye'nin başkenti neresidir?,glm4_9b,1,Ankara.,geography
+15,Türkiye'nin başkenti neresidir?,llama31_8b,1,Ankara.,geography
+15,Türkiye'nin başkenti neresidir?,cosmos_tr_llama_8b,1,Ankara.,geography
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",bilge_9b_base,1,Sabahattin Ali.,literature
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",qwen35_9b_base,0,Yaşar Kemal.,literature
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",qwen3_8b_base,1,Sabahattin Ali.,literature
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",gemma2_9b,1,Sabahattin Ali.,literature
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",glm4_9b,0,Yaşar Kemal.,literature
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",llama31_8b,0,Aziz Nesin.,literature
+16,"""Kuyucaklı Yusuf"" romanının yazarı kimdir?",cosmos_tr_llama_8b,0,Mark Twain.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",bilge_9b_base,1,Oğuz Atay.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",qwen35_9b_base,0,Orhan Pamuk.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",qwen3_8b_base,0,Orhan Pamuk.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",gemma2_9b,1,Oğuz Atay.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",glm4_9b,0,Vladimir Nabokov.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",llama31_8b,0,Orhan Kemal.,literature
+17,"""Tutunamayanlar"" romanının yazarı kimdir?",cosmos_tr_llama_8b,0,J.K. Rowling.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,bilge_9b_base,1,Orhan Pamuk.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,qwen35_9b_base,1,Orhan Pamuk.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,qwen3_8b_base,1,Orhan Pamuk.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,gemma2_9b,1,Orhan Pamuk.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,glm4_9b,1,Orhan Pamuk.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,llama31_8b,1,Orhan Pamuk.,literature
+18,Nobel Edebiyat Ödülü'nü kazanan Türk yazar kimdir?,cosmos_tr_llama_8b,1,Orhan Pamuk.,literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,bilge_9b_base,1,Mesnevi.,literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,qwen35_9b_base,1,Mesnevi.,literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,qwen3_8b_base,1,"Mevlânâ Celâleddin Rûmî'nin en bilinen eseri ""Mesnevi""dir.",literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,gemma2_9b,1,Mesnevî.,literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,glm4_9b,1,Mesnevi.,literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,llama31_8b,1,Mesnevi.,literature
+19,Mevlânâ Celâleddin Rûmî'nin en bilinen eseri hangisidir?,cosmos_tr_llama_8b,1,Mesnevi.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",bilge_9b_base,1,Yaşar Kemal.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",qwen35_9b_base,0,Yılmaz Güney.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",qwen3_8b_base,1,Yaşar Kemal.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",gemma2_9b,1,Yaşar Kemal.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",glm4_9b,0,Orhan Kemal.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",llama31_8b,1,Yaşar Kemal.,literature
+20,"""İnce Memed"" romanının yazarı kimdir?",cosmos_tr_llama_8b,1,Yaşar Kemal.,literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,bilge_9b_base,0,Bir ejderhayla.,literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,qwen35_9b_base,0,Koca Yılan.,literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,qwen3_8b_base,0,"Deli Dumrul, Dede Korkut hikâyelerinde Karaman ile güreşir.",literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,gemma2_9b,0,Kızılbaş ile.,literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,glm4_9b,0,Korkut.,literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,llama31_8b,0,"Deli Dumrul, Deli Dumrul ile güreşir.",literature
+21,Dede Korkut hikâyelerinde Deli Dumrul kiminle güreşir?,cosmos_tr_llama_8b,0,"Deli Dumrul, Dede Korkut hikayelerinde Deli Dumrul ile güreşir.",literature
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",bilge_9b_base,1,"Damlaya damlaya, göl olur.",proverbs_idioms
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",qwen35_9b_base,1,"Damlaya damlaya, göl olur.",proverbs_idioms
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",qwen3_8b_base,1,Damlaya damlaya göl olur.,proverbs_idioms
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",gemma2_9b,1,Göl olur.,proverbs_idioms
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",glm4_9b,0,Damlaya damlaya göl oluşur.,proverbs_idioms
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",llama31_8b,1,"Damlaya damlaya, göl olur.",proverbs_idioms
+22,"""Damlaya damlaya ..."" atasözünü tamamlayın.",cosmos_tr_llama_8b,0,Nehre dönüşür.,proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",bilge_9b_base,1,Ağaç yaş iken eğilir.,proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",qwen35_9b_base,1,Ağaç yaş iken eğilir.,proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",qwen3_8b_base,1,Ağaç yaş iken eğilir.,proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",gemma2_9b,1,Ağaç yaş iken eğilir.,proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",glm4_9b,1,Ağaç yaş iken eğilir.,proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",llama31_8b,1,"Ağaç yaş iken eğilir, yaşlı iken eğilmez.",proverbs_idioms
+23,"""Ağaç yaş iken ..."" atasözünü tamamlayın.",cosmos_tr_llama_8b,0,Ağaç yaşlandığında meyve verir.,proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",bilge_9b_base,1,İşleyen demir pas tutmaz.,proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",qwen35_9b_base,1,İşleyen demir pas tutmaz.,proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",qwen3_8b_base,0,"İşleyen demir, çekiç arar.",proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",gemma2_9b,1,İşleyen demir pas tutmaz.,proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",glm4_9b,0,İşleyen demir keskin kalır.,proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",llama31_8b,0,"İşleyen demir, eriyen erimez.",proverbs_idioms
+24,"""İşleyen demir ..."" atasözünü tamamlayın.",cosmos_tr_llama_8b,0,İşleyen demir sıcak kalır.,proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",bilge_9b_base,1,Çok mutlu olmak.,proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",qwen35_9b_base,0,Çok hareketli olmak.,proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",qwen3_8b_base,0,Çok hızlı ve hareketli bir şekilde hareket etmek.,proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",gemma2_9b,0,Çok konuşmak.,proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",glm4_9b,0,Bir şeyi beklemek.,proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",llama31_8b,0,"Etekleri zil çalmak, çok hızlı koşmak demektir.",proverbs_idioms
+25,"""Etekleri zil çalmak"" deyimi ne anlama gelir?",cosmos_tr_llama_8b,0,"Etekleri zil çalmak, birisinin bir şeyin farkında olmadığını veya bir şeyin farkında olmadığını ima eder.",proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",bilge_9b_base,1,"Birine veya bir şeye önem vermemek, dikkate almamak.",proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",qwen35_9b_base,1,Dinlememek.,proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",qwen3_8b_base,1,"Kulak asmamak, bir şeyi dinlememek veya önemsememek anlamına gelir.",proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",gemma2_9b,1,"Dikkat etmeyip, duymamak.",proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",glm4_9b,0,İmralı'ya gitmek.,proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",llama31_8b,1,Dinlememek.,proverbs_idioms
+26,"""Kulak asmamak"" deyimi ne anlama gelir?",cosmos_tr_llama_8b,0,"Kulak asmamak, bir şeyi dikkatle dinlemek ve dikkat etmek anlamına gelir.",proverbs_idioms
+27,Türk alfabesinde kaç harf vardır?,bilge_9b_base,1,29.,language
+27,Türk alfabesinde kaç harf vardır?,qwen35_9b_base,1,29.,language
+27,Türk alfabesinde kaç harf vardır?,qwen3_8b_base,1,29 harf.,language
+27,Türk alfabesinde kaç harf vardır?,gemma2_9b,1,29.,language
+27,Türk alfabesinde kaç harf vardır?,glm4_9b,1,29.,language
+27,Türk alfabesinde kaç harf vardır?,llama31_8b,1,29.,language
+27,Türk alfabesinde kaç harf vardır?,cosmos_tr_llama_8b,1,Türk alfabesi 29 harften oluşur.,language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",bilge_9b_base,1,Göz.,language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",qwen35_9b_base,1,Göz.,language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",qwen3_8b_base,0,"Gözlükçüler kelimesinin kökü ""gözlük"".",language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",gemma2_9b,0,Gözlük.,language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",glm4_9b,0,Optik.,language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",llama31_8b,1,Göz.,language
+28,"""Gözlükçüler"" kelimesinin kökü nedir?",cosmos_tr_llama_8b,0,"Gözlükçüler kelimesinin kökü ""gözlük"" kelimesidir.",language
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,bilge_9b_base,1,Hacivat.,customs
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,qwen35_9b_base,1,Hacivat.,customs
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,qwen3_8b_base,1,Hacivat.,customs
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,gemma2_9b,1,Hacivat.,customs
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,glm4_9b,1,Hacivat.,customs
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,llama31_8b,1,Hacivat.,customs
+29,Gölge oyununda Karagöz'ün karşısındaki karakterin adı nedir?,cosmos_tr_llama_8b,1,Hacivat.,customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,bilge_9b_base,1,Şeker Bayramı.,customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,qwen35_9b_base,0,Kadir Gecesi.,customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,qwen3_8b_base,0,Kurban Bayramı.,customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,gemma2_9b,1,Şeker Bayramı.,customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,glm4_9b,0,"Ramazan Bayramı, Kurban Bayramı, Aşure Bayramı ve Aşure günü olarak da bilinir.",customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,llama31_8b,0,Kurban Bayramı.,customs
+30,Ramazan Bayramı'nın halk arasındaki diğer adı nedir?,cosmos_tr_llama_8b,0,Kurban Bayramı.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,bilge_9b_base,1,5 Mayıs.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,qwen35_9b_base,1,6 Mayıs.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,qwen3_8b_base,0,Hıdırellez her yıl 24 Mayıs'ta kutlanır.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,gemma2_9b,1,6 Mayıs.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,glm4_9b,0,24 Nisan.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,llama31_8b,1,6 Mayıs.,customs
+31,Hıdırellez her yıl hangi tarihte kutlanır?,cosmos_tr_llama_8b,0,1 Mayıs.,customs
+32,Anıtkabir hangi şehirdedir?,bilge_9b_base,1,Ankara.,customs
+32,Anıtkabir hangi şehirdedir?,qwen35_9b_base,1,Ankara.,customs
+32,Anıtkabir hangi şehirdedir?,qwen3_8b_base,1,Ankara.,customs
+32,Anıtkabir hangi şehirdedir?,gemma2_9b,1,Ankara.,customs
+32,Anıtkabir hangi şehirdedir?,glm4_9b,1,Ankara.,customs
+32,Anıtkabir hangi şehirdedir?,llama31_8b,1,Ankara.,customs
+32,Anıtkabir hangi şehirdedir?,cosmos_tr_llama_8b,0,Yeni Delhi.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,bilge_9b_base,1,Su.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,qwen35_9b_base,0,Nane.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,qwen3_8b_base,0,Simit.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,gemma2_9b,1,Lokum.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,glm4_9b,1,Su.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,llama31_8b,0,Tuzlu kurabiye.,customs
+33,Türk kahvesinin yanında geleneksel olarak ne ikram edilir?,cosmos_tr_llama_8b,1,Lokum.,customs

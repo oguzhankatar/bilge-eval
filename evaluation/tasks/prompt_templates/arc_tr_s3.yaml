@@ -1,0 +1,4 @@
+include: ../arc_tr.yaml
+task: arc_tr_s3
+doc_to_text: "Soru: {{query}}\n{% for c in options %}{{ 'ABCDE'[loop.index0] }}. {{ c }}\n{% endfor %}Cevap:"
+doc_to_choice: "{{ ['A', 'B', 'C', 'D', 'E'][:options|length] }}"

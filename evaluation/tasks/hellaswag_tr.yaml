@@ -1,0 +1,12 @@
+task: hellaswag_tr
+dataset_path: BILGEM-AI/Hellaswag-TR
+test_split: validation
+fewshot_split: validation
+output_type: multiple_choice
+process_docs: !function evaluation.tasks.task_functions.prepare_hellaswag
+doc_to_text: "{{query}}"
+doc_to_choice: "{{options}}"
+doc_to_target: gold
+metric_list:
+  - metric: acc
+  - metric: acc_norm

@@ -1,0 +1,4 @@
+include: _template_yaml
+task: include_tr_corrected_social_science
+description: "The following is multiple-choice question about Social Science.\n\n"
+process_docs: !function evaluation.tasks.task_functions.include_social_science

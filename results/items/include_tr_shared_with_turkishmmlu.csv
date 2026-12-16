@@ -1,0 +1,138 @@
+split,index,subject_include,subject_tmmlu,key_include,key_tmmlu,shift,tmmlu_key_in_include_options
+test,5,Geography,Geography,0,1,-1,1
+test,6,Geography,Geography,3,4,-1,
+test,12,Geography,Geography,1,2,-1,2
+test,18,Geography,Geography,3,3,-1,2
+test,19,Geography,Geography,0,2,-1,2
+test,20,Geography,Geography,3,1,-1,0
+test,24,Geography,Geography,0,2,-1,2
+test,27,Geography,Geography,1,3,-1,3
+test,30,Geography,Geography,0,2,-1,2
+test,35,Geography,Geography,0,2,-1,2
+test,37,Geography,Geography,3,1,-1,0
+test,42,Geography,Geography,0,2,-1,2
+test,46,Geography,Geography,0,2,-1,2
+test,49,Geography,Geography,3,4,-1,
+test,53,Geography,Geography,2,2,-1,1
+test,54,Geography,Geography,0,4,-1,
+test,57,Geography,Geography,3,3,-1,2
+test,59,Geography,Geography,1,3,-1,3
+test,60,Geography,Geography,0,4,-1,
+test,63,Geography,Geography,3,4,-1,
+test,69,Geography,Geography,2,1,-1,0
+test,75,Geography,Geography,2,4,-1,
+test,78,Geography,Geography,2,4,-1,
+test,80,Geography,Geography,1,4,-1,
+test,83,Geography,Geography,3,2,-1,1
+test,84,Geography,Geography,0,1,-1,1
+test,95,Geography,Geography,1,2,-1,2
+test,99,Geography,Geography,3,4,-1,
+test,101,Geography,Geography,3,4,-1,
+test,102,Geography,Geography,2,1,-1,0
+test,105,Geography,Geography,0,1,-1,1
+test,107,Geography,Geography,1,3,-1,3
+test,108,Geography,Geography,1,4,-1,
+test,114,Geography,Geography,2,4,-1,
+test,115,Geography,Geography,3,1,-1,0
+test,118,Geography,Geography,1,4,-1,
+test,121,Geography,Geography,0,2,-1,2
+test,122,Geography,Geography,1,4,-1,
+test,124,Geography,Geography,3,4,-1,
+test,126,Geography,Geography,2,3,-1,3
+test,130,Geography,Geography,3,3,-1,2
+test,132,Geography,Geography,0,3,-1,3
+test,134,Geography,Geography,0,1,-1,1
+test,135,Geography,Geography,3,4,-1,
+test,141,Geography,Geography,2,3,-1,3
+test,144,Geography,Geography,0,2,-1,2
+test,147,Geography,Geography,3,1,-1,0
+test,148,Geography,Geography,0,4,-1,
+test,149,Geography,Geography,1,3,-1,3
+test,153,Geography,Geography,2,3,-1,3
+test,154,Geography,Geography,3,2,-1,1
+test,155,Geography,Geography,2,2,-1,1
+test,157,Geography,Geography,1,4,-1,
+test,159,Geography,Geography,0,4,-1,
+test,160,Geography,Geography,1,4,-1,
+test,337,Religious studies,Religion and Ethics,1,1,-1,0
+test,338,Philosophy,Philosophy,1,2,-1,2
+test,339,Religious studies,Religion and Ethics,1,3,-1,3
+test,341,History,History,3,3,-1,2
+test,348,Religious studies,Religion and Ethics,2,1,-1,0
+test,353,Religious studies,Religion and Ethics,3,3,-1,2
+test,356,History,History,1,1,-1,0
+test,361,Religious studies,Religion and Ethics,3,4,-1,
+test,364,Religious studies,Religion and Ethics,3,4,-1,
+test,365,Philosophy,Philosophy,0,2,-1,2
+test,370,Philosophy,Philosophy,0,1,-1,1
+test,371,History,History,0,2,-1,2
+test,372,Literature,Turkish Language and Literature,1,2,-1,2
+test,375,History,History,1,4,-1,
+test,376,History,History,0,3,-1,3
+test,378,Literature,Turkish Language and Literature,0,4,-1,
+test,380,Religious studies,Religion and Ethics,0,4,-1,
+test,382,Religious studies,Religion and Ethics,0,4,-1,
+test,383,History,History,0,2,-1,2
+test,387,History,History,0,4,-1,
+test,394,Philosophy,Philosophy,0,1,-1,1
+test,402,Literature,Turkish Language and Literature,3,1,-1,0
+test,404,Philosophy,Philosophy,2,2,-1,1
+test,409,Religious studies,Religion and Ethics,3,1,-1,0
+test,411,Philosophy,Philosophy,3,3,-1,2
+test,413,History,History,0,1,-1,1
+test,414,Religious studies,Religion and Ethics,0,2,-1,2
+test,422,History,History,0,1,-1,1
+test,424,Religious studies,Religion and Ethics,2,3,-1,3
+test,426,Religious studies,Religion and Ethics,0,4,-1,
+test,430,Literature,Turkish Language and Literature,3,1,-1,0
+test,441,History,History,0,1,-1,1
+test,442,Literature,Turkish Language and Literature,1,3,-1,3
+test,445,Philosophy,Philosophy,0,1,-1,1
+test,449,Literature,Turkish Language and Literature,2,3,-1,3
+test,450,Philosophy,Philosophy,1,4,-1,
+test,452,Religious studies,Religion and Ethics,0,4,-1,
+test,457,Religious studies,Religion and Ethics,0,1,-1,1
+test,458,Religious studies,Religion and Ethics,1,2,-1,2
+test,461,Religious studies,Religion and Ethics,3,3,-1,2
+test,462,History,History,3,4,-1,
+test,467,Philosophy,Philosophy,0,3,-1,3
+test,468,Religious studies,Religion and Ethics,0,1,-1,1
+test,469,Religious studies,Religion and Ethics,0,2,-1,2
+test,473,Literature,Turkish Language and Literature,2,1,-1,0
+test,476,Literature,Turkish Language and Literature,3,3,-1,2
+test,479,History,History,3,2,-1,1
+test,481,Religious studies,Religion and Ethics,3,3,-1,2
+test,483,Religious studies,Religion and Ethics,0,1,-1,1
+test,487,Religious studies,Religion and Ethics,2,1,-1,0
+test,489,Philosophy,Philosophy,3,2,-1,1
+test,493,History,History,0,3,-1,3
+test,495,Literature,Turkish Language and Literature,0,3,-1,3
+test,498,Biology,Biology,2,3,-1,3
+test,501,Math,Mathematics,1,3,-2,0
+test,502,Biology,Biology,1,1,-1,0
+test,503,Math,Mathematics,2,3,-1,3
+test,504,Physics,Physics,3,4,-1,
+test,509,Biology,Biology,3,3,-1,2
+test,512,Biology,Biology,3,4,-1,
+test,514,Math,Mathematics,3,3,-1,2
+test,519,Chemistry,Chemistry,3,3,-1,2
+test,520,Biology,Biology,1,2,-1,2
+test,523,Chemistry,Chemistry,0,2,-1,2
+test,524,Physics,Physics,3,1,-1,0
+test,529,Chemistry,Chemistry,0,1,-1,1
+test,534,Chemistry,Chemistry,0,2,-1,2
+test,535,Biology,Biology,1,3,-1,3
+test,537,Chemistry,Chemistry,0,4,-1,
+test,540,Chemistry,Chemistry,2,3,-1,2
+test,542,Biology,Biology,2,2,-1,1
+test,543,Chemistry,Chemistry,0,4,-1,
+test,544,Physics,Physics,0,4,-1,
+test,547,Physics,Physics,1,4,-1,
+validation,7,Chemistry,Chemistry,2,1,-1,0
+validation,9,Math,Mathematics,0,2,-1,2
+validation,10,Religious studies,Religion and Ethics,0,4,-1,
+validation,12,Literature,Turkish Language and Literature,2,2,-1,1
+validation,13,Philosophy,Philosophy,2,4,-1,
+validation,16,Geography,Geography,2,4,-1,
+validation,18,Geography,Geography,0,4,-1,
+validation,19,Geography,Geography,1,4,-1,

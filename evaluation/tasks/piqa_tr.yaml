@@ -1,0 +1,11 @@
+task: piqa_tr
+dataset_path: BILGEM-AI/PIQA-TR
+training_split: train
+test_split: validation
+output_type: multiple_choice
+doc_to_text: "Soru: {{goal_tr}}\nCevap:"
+doc_to_choice: "{{[sol1_tr, sol2_tr]}}"
+doc_to_target: label
+metric_list:
+  - metric: acc
+  - metric: acc_norm

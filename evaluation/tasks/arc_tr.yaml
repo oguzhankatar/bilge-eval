@@ -1,0 +1,12 @@
+task: arc_tr
+dataset_path: BILGEM-AI/ARC-Challenge-TR
+test_split: test
+fewshot_split: test
+output_type: multiple_choice
+process_docs: !function evaluation.tasks.task_functions.prepare_arc
+doc_to_text: "Soru: {{query}}\nCevap:"
+doc_to_choice: "{{options}}"
+doc_to_target: gold
+metric_list:
+  - metric: acc
+  - metric: acc_norm

@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{WMT18 en$\to$tr} & \multicolumn{2}{c}{WMT18 tr$\to$en} & \multicolumn{2}{c}{FLORES+ en$\to$tr} & \multicolumn{2}{c}{FLORES+ tr$\to$en} & \multicolumn{2}{c}{EA-MT en$\to$tr} & EA-MT\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+model & chrF++ & COMET & chrF++ & COMET & chrF++ & COMET & chrF++ & COMET & chrF++ & COMET & M-ETA\\
+\midrule
+\rowcolor{bilgerow}Bilge-27B-tr & \textbf{54.1} & \textbf{0.9018} & \textbf{58.8} & \textbf{0.8764} & 57.1 & 0.9088 & \textbf{64.5} & \textbf{0.9023} & \textbf{66.4} & \textbf{0.9241} & \textbf{44.1}\\
+Gemma-3-27B-it & 53.3 & 0.8966 & 57.9 & 0.8713 & \textbf{57.6} & 0.9072 & 63.3 & 0.8995 & 64.0 & 0.9122 & 33.7\\
+TranslateGemma-27B & 50.9 & 0.9015 & 56.9 & 0.8757 & 55.2 & \textbf{0.9105} & 61.8 & 0.8986 & 61.9 & 0.9197 & 36.4\\
+Qwen3.5-27B & 52.7 & 0.8970 & 57.6 & 0.8740 & 57.0 & 0.9067 & 62.5 & 0.8988 & 63.7 & 0.9169 & 32.9\\
+\bottomrule
+\end{tabular}

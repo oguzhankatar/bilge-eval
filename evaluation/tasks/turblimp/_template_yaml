@@ -1,0 +1,10 @@
+tag: turblimp_phenomena
+dataset_path: juletxara/turblimp
+test_split: train
+output_type: multiple_choice
+process_docs: !function evaluation.tasks.task_functions.drop_identical_pairs
+doc_to_text: ""
+doc_to_choice: "{{[sentence_good, sentence_bad]}}"
+doc_to_target: 0
+metric_list:
+  - metric: acc

@@ -1,0 +1,4 @@
+include: belebele_tr_s1.yaml
+task: belebele_tr_s3
+doc_to_text: "Metin: {{flores_passage}}\nSoru: {{question.strip()}}\nCevap:"
+doc_to_choice: "{{[mc_answer1, mc_answer2, mc_answer3, mc_answer4]}}"

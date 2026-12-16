@@ -1,0 +1,3 @@
+include: _template_yaml
+task: turblimp_irregular_forms
+dataset_name: irregular_forms

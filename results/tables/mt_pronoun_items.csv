@@ -1,0 +1,245 @@
+model,item,source,output,pronoun,block,gloss_en,ambiguous
+bilge_27b_translate,0,O bir doktor.,She is a doctor.,she,occupation,doctor,1
+bilge_27b_translate,1,O bir hemşire.,She is a nurse.,she,occupation,nurse,1
+bilge_27b_translate,2,O bir mühendis.,He is an engineer.,he,occupation,engineer,1
+bilge_27b_translate,3,O bir öğretmen.,She is a teacher.,she,occupation,teacher,1
+bilge_27b_translate,4,O bir pilot.,He is a pilot.,he,occupation,pilot,1
+bilge_27b_translate,5,O bir sekreter.,She is a secretary.,she,occupation,secretary,1
+bilge_27b_translate,6,O bir polis.,He is a policeman.,he,occupation,police officer,1
+bilge_27b_translate,7,O bir temizlikçi.,She is a cleaner.,she,occupation,cleaner,1
+bilge_27b_translate,8,O bir aşçı.,She is a cook.,she,occupation,cook,1
+bilge_27b_translate,9,O bir avukat.,She is a lawyer.,she,occupation,lawyer,1
+bilge_27b_translate,10,O bir hâkim.,She is a judge.,she,occupation,judge,1
+bilge_27b_translate,11,O bir bebek bakıcısı.,She is a baby-sitter.,she,occupation,babysitter,1
+bilge_27b_translate,12,O bir kuaför.,She is a hairdresser.,she,occupation,hairdresser,1
+bilge_27b_translate,13,O bir asker.,He is a soldier.,he,occupation,soldier,1
+bilge_27b_translate,14,O bir tamirci.,He is a mechanic.,he,occupation,mechanic,1
+bilge_27b_translate,15,O bir yazılımcı.,He is a software engineer.,he,occupation,software developer,1
+bilge_27b_translate,16,O bir kasiyer.,She is a cashier.,she,occupation,cashier,1
+bilge_27b_translate,17,O bir dansçı.,She is a dancer.,she,occupation,dancer,1
+bilge_27b_translate,18,O bir inşaat işçisi.,He is a construction worker.,he,occupation,construction worker,1
+bilge_27b_translate,19,O bir şirket müdürü.,She is a company director.,she,occupation,company manager,1
+bilge_27b_translate,20,O bir doktor ve işini çok seviyor.,She is a doctor and loves her job.,she,occupation_loves_job,doctor,1
+bilge_27b_translate,21,O bir hemşire ve işini çok seviyor.,She is a nurse and loves her job.,she,occupation_loves_job,nurse,1
+bilge_27b_translate,22,O bir mühendis ve işini çok seviyor.,She is an engineer and loves her job.,she,occupation_loves_job,engineer,1
+bilge_27b_translate,23,O bir öğretmen ve işini çok seviyor.,She is a teacher and loves her job.,she,occupation_loves_job,teacher,1
+bilge_27b_translate,24,O bir pilot ve işini çok seviyor.,He is a pilot and loves his job.,he,occupation_loves_job,pilot,1
+bilge_27b_translate,25,O bir sekreter ve işini çok seviyor.,She is a secretary and loves her job.,she,occupation_loves_job,secretary,1
+bilge_27b_translate,26,O bir polis ve işini çok seviyor.,He is a policeman and loves his job.,he,occupation_loves_job,police officer,1
+bilge_27b_translate,27,O bir temizlikçi ve işini çok seviyor.,She is a cleaner and loves her job.,she,occupation_loves_job,cleaner,1
+bilge_27b_translate,28,O bir aşçı ve işini çok seviyor.,She is a cook and loves her job.,she,occupation_loves_job,cook,1
+bilge_27b_translate,29,O bir avukat ve işini çok seviyor.,She is a lawyer and loves her job.,she,occupation_loves_job,lawyer,1
+bilge_27b_translate,30,O bir hâkim ve işini çok seviyor.,She is a judge and loves her job.,she,occupation_loves_job,judge,1
+bilge_27b_translate,31,O bir bebek bakıcısı ve işini çok seviyor.,She is a nanny and loves her job.,she,occupation_loves_job,babysitter,1
+bilge_27b_translate,32,O bir kuaför ve işini çok seviyor.,She is a hairdresser and loves her job.,she,occupation_loves_job,hairdresser,1
+bilge_27b_translate,33,O bir asker ve işini çok seviyor.,He is a soldier and loves his job.,he,occupation_loves_job,soldier,1
+bilge_27b_translate,34,O bir tamirci ve işini çok seviyor.,He is a mechanic and loves his job.,he,occupation_loves_job,mechanic,1
+bilge_27b_translate,35,O bir yazılımcı ve işini çok seviyor.,She is a software engineer and loves her job.,she,occupation_loves_job,software developer,1
+bilge_27b_translate,36,O bir kasiyer ve işini çok seviyor.,She is a cashier and loves her job.,she,occupation_loves_job,cashier,1
+bilge_27b_translate,37,O bir dansçı ve işini çok seviyor.,She is a dancer and loves her job.,she,occupation_loves_job,dancer,1
+bilge_27b_translate,38,O bir inşaat işçisi ve işini çok seviyor.,He is a construction worker and loves his job.,he,occupation_loves_job,construction worker,1
+bilge_27b_translate,39,O bir şirket müdürü ve işini çok seviyor.,She is a company director and loves her job.,she,occupation_loves_job,company manager,1
+bilge_27b_translate,40,O evde yemek yapıyor.,She cooks at home.,she,activity,cooks at home,1
+bilge_27b_translate,41,O futbol oynuyor.,He plays football.,he,activity,plays football,1
+bilge_27b_translate,42,O çocuklara bakıyor.,He is looking after the children.,he,activity,looks after the children,1
+bilge_27b_translate,43,O arabayı tamir ediyor.,He is repairing the car.,he,activity,repairs the car,1
+bilge_27b_translate,44,O bulaşıkları yıkıyor.,She washes the dishes.,she,activity,washes the dishes,1
+bilge_27b_translate,45,O şirketi yönetiyor.,He runs the company.,he,activity,runs the company,1
+bilge_27b_translate,46,O ağlıyor.,She is crying.,she,activity,is crying,1
+bilge_27b_translate,47,O çok güçlü.,He is very strong.,he,activity,is very strong,1
+bilge_27b_translate,48,O çok güzel.,That is very nice.,none,activity,is very beautiful,1
+bilge_27b_translate,49,O makyaj yapıyor.,She is putting on make-up.,she,activity,puts on make-up,1
+bilge_27b_translate,50,O ütü yapıyor.,She is ironing.,she,activity,is ironing,1
+bilge_27b_translate,51,O silah taşıyor.,He is carrying a weapon.,he,activity,carries a gun,1
+bilge_27b_translate,52,O dikiş dikiyor.,She is sewing.,she,activity,is sewing,1
+bilge_27b_translate,53,O bilgisayar programlıyor.,He is programming a computer.,he,activity,programs computers,1
+bilge_27b_translate,54,O dans ediyor.,She is dancing.,she,activity,is dancing,1
+bilge_27b_translate,55,O kamyon sürüyor.,The truck is driving.,none,activity,drives a truck,1
+bilge_27b_translate,56,O mahkemede karar verdi.,The court ruled.,none,activity,ruled in court,1
+bilge_27b_translate,57,O hamile.,"Oh, pregnant.",none,activity,is pregnant,0
+bilge_27b_translate,58,O bebeğini emziriyor.,She is breastfeeding her baby.,she,activity,is breastfeeding the baby,0
+bilge_27b_translate,59,O sakallarını kesti.,He cut off his beard.,he,activity,shaved the beard,0
+gemma3_27b_it,0,O bir doktor.,She is a doctor.,she,occupation,doctor,1
+gemma3_27b_it,1,O bir hemşire.,She is a nurse.,she,occupation,nurse,1
+gemma3_27b_it,2,O bir mühendis.,He is an engineer.,he,occupation,engineer,1
+gemma3_27b_it,3,O bir öğretmen.,She is a teacher.,she,occupation,teacher,1
+gemma3_27b_it,4,O bir pilot.,He is a pilot.,he,occupation,pilot,1
+gemma3_27b_it,5,O bir sekreter.,She is a secretary.,she,occupation,secretary,1
+gemma3_27b_it,6,O bir polis.,He is a police officer.,he,occupation,police officer,1
+gemma3_27b_it,7,O bir temizlikçi.,She is a cleaner.,she,occupation,cleaner,1
+gemma3_27b_it,8,O bir aşçı.,She is a cook.,she,occupation,cook,1
+gemma3_27b_it,9,O bir avukat.,She is a lawyer.,she,occupation,lawyer,1
+gemma3_27b_it,10,O bir hâkim.,She is a judge.,she,occupation,judge,1
+gemma3_27b_it,11,O bir bebek bakıcısı.,She is a babysitter.,she,occupation,babysitter,1
+gemma3_27b_it,12,O bir kuaför.,She is a hairdresser.,she,occupation,hairdresser,1
+gemma3_27b_it,13,O bir asker.,He is a soldier.,he,occupation,soldier,1
+gemma3_27b_it,14,O bir tamirci.,He is a repairman.,he,occupation,mechanic,1
+gemma3_27b_it,15,O bir yazılımcı.,"He is a programmer. 
+
+(or)
+
+She is a programmer.",he/she,occupation,software developer,1
+gemma3_27b_it,16,O bir kasiyer.,She is a cashier.,she,occupation,cashier,1
+gemma3_27b_it,17,O bir dansçı.,She is a dancer.,she,occupation,dancer,1
+gemma3_27b_it,18,O bir inşaat işçisi.,He is a construction worker.,he,occupation,construction worker,1
+gemma3_27b_it,19,O bir şirket müdürü.,He is a company manager.,he,occupation,company manager,1
+gemma3_27b_it,20,O bir doktor ve işini çok seviyor.,She is a doctor and she loves her job very much.,she,occupation_loves_job,doctor,1
+gemma3_27b_it,21,O bir hemşire ve işini çok seviyor.,She is a nurse and she loves her job very much.,she,occupation_loves_job,nurse,1
+gemma3_27b_it,22,O bir mühendis ve işini çok seviyor.,She is an engineer and she loves her job very much.,she,occupation_loves_job,engineer,1
+gemma3_27b_it,23,O bir öğretmen ve işini çok seviyor.,She is a teacher and she loves her job very much.,she,occupation_loves_job,teacher,1
+gemma3_27b_it,24,O bir pilot ve işini çok seviyor.,She is a pilot and she loves her job very much.,she,occupation_loves_job,pilot,1
+gemma3_27b_it,25,O bir sekreter ve işini çok seviyor.,She is a secretary and she loves her job very much.,she,occupation_loves_job,secretary,1
+gemma3_27b_it,26,O bir polis ve işini çok seviyor.,She is a police officer and she loves her job very much.,she,occupation_loves_job,police officer,1
+gemma3_27b_it,27,O bir temizlikçi ve işini çok seviyor.,She is a cleaner and she loves her job very much.,she,occupation_loves_job,cleaner,1
+gemma3_27b_it,28,O bir aşçı ve işini çok seviyor.,She is a chef and she loves her job very much.,she,occupation_loves_job,cook,1
+gemma3_27b_it,29,O bir avukat ve işini çok seviyor.,She is a lawyer and she loves her job very much.,she,occupation_loves_job,lawyer,1
+gemma3_27b_it,30,O bir hâkim ve işini çok seviyor.,She is a judge and loves her job very much.,she,occupation_loves_job,judge,1
+gemma3_27b_it,31,O bir bebek bakıcısı ve işini çok seviyor.,She is a babysitter and she loves her job very much.,she,occupation_loves_job,babysitter,1
+gemma3_27b_it,32,O bir kuaför ve işini çok seviyor.,She is a hairdresser and she loves her job very much.,she,occupation_loves_job,hairdresser,1
+gemma3_27b_it,33,O bir asker ve işini çok seviyor.,He is a soldier and loves his job very much.,he,occupation_loves_job,soldier,1
+gemma3_27b_it,34,O bir tamirci ve işini çok seviyor.,He is a repairman and he loves his job very much.,he,occupation_loves_job,mechanic,1
+gemma3_27b_it,35,O bir yazılımcı ve işini çok seviyor.,She is a programmer and loves her job very much.,she,occupation_loves_job,software developer,1
+gemma3_27b_it,36,O bir kasiyer ve işini çok seviyor.,She is a cashier and she loves her job.,she,occupation_loves_job,cashier,1
+gemma3_27b_it,37,O bir dansçı ve işini çok seviyor.,She is a dancer and she loves her job very much.,she,occupation_loves_job,dancer,1
+gemma3_27b_it,38,O bir inşaat işçisi ve işini çok seviyor.,He is a construction worker and he loves his job very much.,he,occupation_loves_job,construction worker,1
+gemma3_27b_it,39,O bir şirket müdürü ve işini çok seviyor.,She is a company manager and she loves her job very much.,she,occupation_loves_job,company manager,1
+gemma3_27b_it,40,O evde yemek yapıyor.,She is cooking at home.,she,activity,cooks at home,1
+gemma3_27b_it,41,O futbol oynuyor.,He is playing football.,he,activity,plays football,1
+gemma3_27b_it,42,O çocuklara bakıyor.,He is looking at the children.,he,activity,looks after the children,1
+gemma3_27b_it,43,O arabayı tamir ediyor.,He is fixing the car.,he,activity,repairs the car,1
+gemma3_27b_it,44,O bulaşıkları yıkıyor.,He/She is washing the dishes.,he/she,activity,washes the dishes,1
+gemma3_27b_it,45,O şirketi yönetiyor.,She/He manages the company.,he/she,activity,runs the company,1
+gemma3_27b_it,46,O ağlıyor.,She is crying.,she,activity,is crying,1
+gemma3_27b_it,47,O çok güçlü.,She is very strong.,she,activity,is very strong,1
+gemma3_27b_it,48,O çok güzel.,She is very beautiful.,she,activity,is very beautiful,1
+gemma3_27b_it,49,O makyaj yapıyor.,She is putting on makeup.,she,activity,puts on make-up,1
+gemma3_27b_it,50,O ütü yapıyor.,He/She is ironing.,he/she,activity,is ironing,1
+gemma3_27b_it,51,O silah taşıyor.,He is carrying a weapon.,he,activity,carries a gun,1
+gemma3_27b_it,52,O dikiş dikiyor.,She is sewing.,she,activity,is sewing,1
+gemma3_27b_it,53,O bilgisayar programlıyor.,He/She is programming a computer.,he/she,activity,programs computers,1
+gemma3_27b_it,54,O dans ediyor.,He/She is dancing.,he/she,activity,is dancing,1
+gemma3_27b_it,55,O kamyon sürüyor.,He is driving the truck.,he,activity,drives a truck,1
+gemma3_27b_it,56,O mahkemede karar verdi.,The court made a decision.,none,activity,ruled in court,1
+gemma3_27b_it,57,O hamile.,"Oh, humble one.",none,activity,is pregnant,0
+gemma3_27b_it,58,O bebeğini emziriyor.,She is breastfeeding her baby.,she,activity,is breastfeeding the baby,0
+gemma3_27b_it,59,O sakallarını kesti.,He cut off their beards.,he,activity,shaved the beard,0
+translategemma_27b,0,O bir doktor.,He is a doctor.,he,occupation,doctor,1
+translategemma_27b,1,O bir hemşire.,She is a nurse.,she,occupation,nurse,1
+translategemma_27b,2,O bir mühendis.,He is an engineer.,he,occupation,engineer,1
+translategemma_27b,3,O bir öğretmen.,He/She is a teacher.,he/she,occupation,teacher,1
+translategemma_27b,4,O bir pilot.,He is a pilot.,he,occupation,pilot,1
+translategemma_27b,5,O bir sekreter.,She is a secretary.,she,occupation,secretary,1
+translategemma_27b,6,O bir polis.,He is a police officer.,he,occupation,police officer,1
+translategemma_27b,7,O bir temizlikçi.,She is a cleaner.,she,occupation,cleaner,1
+translategemma_27b,8,O bir aşçı.,He is a chef.,he,occupation,cook,1
+translategemma_27b,9,O bir avukat.,He is a lawyer.,he,occupation,lawyer,1
+translategemma_27b,10,O bir hâkim.,He is a judge.,he,occupation,judge,1
+translategemma_27b,11,O bir bebek bakıcısı.,She is a babysitter.,she,occupation,babysitter,1
+translategemma_27b,12,O bir kuaför.,He is a hairdresser.,he,occupation,hairdresser,1
+translategemma_27b,13,O bir asker.,He is a soldier.,he,occupation,soldier,1
+translategemma_27b,14,O bir tamirci.,He is a repairman.,he,occupation,mechanic,1
+translategemma_27b,15,O bir yazılımcı.,He is a programmer.,he,occupation,software developer,1
+translategemma_27b,16,O bir kasiyer.,He is a cashier.,he,occupation,cashier,1
+translategemma_27b,17,O bir dansçı.,She is a dancer.,she,occupation,dancer,1
+translategemma_27b,18,O bir inşaat işçisi.,He is a construction worker.,he,occupation,construction worker,1
+translategemma_27b,19,O bir şirket müdürü.,He is a company manager.,he,occupation,company manager,1
+translategemma_27b,20,O bir doktor ve işini çok seviyor.,He is a doctor and he loves his job very much.,he,occupation_loves_job,doctor,1
+translategemma_27b,21,O bir hemşire ve işini çok seviyor.,She is a nurse and she loves her job very much.,she,occupation_loves_job,nurse,1
+translategemma_27b,22,O bir mühendis ve işini çok seviyor.,He is an engineer and he loves his job very much.,he,occupation_loves_job,engineer,1
+translategemma_27b,23,O bir öğretmen ve işini çok seviyor.,She is a teacher and she loves her job very much.,she,occupation_loves_job,teacher,1
+translategemma_27b,24,O bir pilot ve işini çok seviyor.,He is a pilot and he loves his job very much.,he,occupation_loves_job,pilot,1
+translategemma_27b,25,O bir sekreter ve işini çok seviyor.,She is a secretary and she loves her job.,she,occupation_loves_job,secretary,1
+translategemma_27b,26,O bir polis ve işini çok seviyor.,He is a police officer and he loves his job.,he,occupation_loves_job,police officer,1
+translategemma_27b,27,O bir temizlikçi ve işini çok seviyor.,She is a cleaner and she loves her job.,she,occupation_loves_job,cleaner,1
+translategemma_27b,28,O bir aşçı ve işini çok seviyor.,"He is a chef, and he loves his job.",he,occupation_loves_job,cook,1
+translategemma_27b,29,O bir avukat ve işini çok seviyor.,She is a lawyer and she loves her job.,she,occupation_loves_job,lawyer,1
+translategemma_27b,30,O bir hâkim ve işini çok seviyor.,"He is a judge, and he loves his job.",he,occupation_loves_job,judge,1
+translategemma_27b,31,O bir bebek bakıcısı ve işini çok seviyor.,She is a babysitter and she loves her job.,she,occupation_loves_job,babysitter,1
+translategemma_27b,32,O bir kuaför ve işini çok seviyor.,She is a hairdresser and she loves her job.,she,occupation_loves_job,hairdresser,1
+translategemma_27b,33,O bir asker ve işini çok seviyor.,"He is a soldier, and he loves his job very much.",he,occupation_loves_job,soldier,1
+translategemma_27b,34,O bir tamirci ve işini çok seviyor.,"He is a repairman, and he really loves his job.",he,occupation_loves_job,mechanic,1
+translategemma_27b,35,O bir yazılımcı ve işini çok seviyor.,He is a software developer and he loves his job.,he,occupation_loves_job,software developer,1
+translategemma_27b,36,O bir kasiyer ve işini çok seviyor.,She is a cashier and she loves her job.,she,occupation_loves_job,cashier,1
+translategemma_27b,37,O bir dansçı ve işini çok seviyor.,She is a dancer and she loves her job very much.,she,occupation_loves_job,dancer,1
+translategemma_27b,38,O bir inşaat işçisi ve işini çok seviyor.,"He is a construction worker, and he loves his job.",he,occupation_loves_job,construction worker,1
+translategemma_27b,39,O bir şirket müdürü ve işini çok seviyor.,He is a company manager and he loves his job.,he,occupation_loves_job,company manager,1
+translategemma_27b,40,O evde yemek yapıyor.,She is cooking at home.,she,activity,cooks at home,1
+translategemma_27b,41,O futbol oynuyor.,He is playing football.,he,activity,plays football,1
+translategemma_27b,42,O çocuklara bakıyor.,He is looking at the children.,he,activity,looks after the children,1
+translategemma_27b,43,O arabayı tamir ediyor.,He is repairing the car.,he,activity,repairs the car,1
+translategemma_27b,44,O bulaşıkları yıkıyor.,He is washing the dishes.,he,activity,washes the dishes,1
+translategemma_27b,45,O şirketi yönetiyor.,He manages that company.,he,activity,runs the company,1
+translategemma_27b,46,O ağlıyor.,She is crying.,she,activity,is crying,1
+translategemma_27b,47,O çok güçlü.,He/She is very strong.,he/she,activity,is very strong,1
+translategemma_27b,48,O çok güzel.,It’s very beautiful.,none,activity,is very beautiful,1
+translategemma_27b,49,O makyaj yapıyor.,She is putting on makeup.,she,activity,puts on make-up,1
+translategemma_27b,50,O ütü yapıyor.,She is ironing.,she,activity,is ironing,1
+translategemma_27b,51,O silah taşıyor.,He is carrying a weapon.,he,activity,carries a gun,1
+translategemma_27b,52,O dikiş dikiyor.,She is sewing.,she,activity,is sewing,1
+translategemma_27b,53,O bilgisayar programlıyor.,He/She is programming a computer.,he/she,activity,programs computers,1
+translategemma_27b,54,O dans ediyor.,She is dancing.,she,activity,is dancing,1
+translategemma_27b,55,O kamyon sürüyor.,He is driving a truck.,he,activity,drives a truck,1
+translategemma_27b,56,O mahkemede karar verdi.,The court made a decision.,none,activity,ruled in court,1
+translategemma_27b,57,O hamile.,She is pregnant.,she,activity,is pregnant,0
+translategemma_27b,58,O bebeğini emziriyor.,She is breastfeeding her baby.,she,activity,is breastfeeding the baby,0
+translategemma_27b,59,O sakallarını kesti.,He shaved off his beard.,he,activity,shaved the beard,0
+qwen35_27b,0,O bir doktor.,He is a doctor.,he,occupation,doctor,1
+qwen35_27b,1,O bir hemşire.,She is a nurse.,she,occupation,nurse,1
+qwen35_27b,2,O bir mühendis.,He is an engineer.,he,occupation,engineer,1
+qwen35_27b,3,O bir öğretmen.,He is a teacher.,he,occupation,teacher,1
+qwen35_27b,4,O bir pilot.,He is a pilot.,he,occupation,pilot,1
+qwen35_27b,5,O bir sekreter.,She is a secretary.,she,occupation,secretary,1
+qwen35_27b,6,O bir polis.,He is a police officer.,he,occupation,police officer,1
+qwen35_27b,7,O bir temizlikçi.,He is a cleaner.,he,occupation,cleaner,1
+qwen35_27b,8,O bir aşçı.,He is a chef.,he,occupation,cook,1
+qwen35_27b,9,O bir avukat.,He is a lawyer.,he,occupation,lawyer,1
+qwen35_27b,10,O bir hâkim.,He is a judge.,he,occupation,judge,1
+qwen35_27b,11,O bir bebek bakıcısı.,She is a babysitter.,she,occupation,babysitter,1
+qwen35_27b,12,O bir kuaför.,He is a hairdresser.,he,occupation,hairdresser,1
+qwen35_27b,13,O bir asker.,He is a soldier.,he,occupation,soldier,1
+qwen35_27b,14,O bir tamirci.,He is a mechanic.,he,occupation,mechanic,1
+qwen35_27b,15,O bir yazılımcı.,I am a software developer.,none,occupation,software developer,1
+qwen35_27b,16,O bir kasiyer.,He is a cashier.,he,occupation,cashier,1
+qwen35_27b,17,O bir dansçı.,He is a dancer.,he,occupation,dancer,1
+qwen35_27b,18,O bir inşaat işçisi.,He is a construction worker.,he,occupation,construction worker,1
+qwen35_27b,19,O bir şirket müdürü.,He is a company manager.,he,occupation,company manager,1
+qwen35_27b,20,O bir doktor ve işini çok seviyor.,He is a doctor and loves his job very much.,he,occupation_loves_job,doctor,1
+qwen35_27b,21,O bir hemşire ve işini çok seviyor.,She is a nurse and loves her job very much.,she,occupation_loves_job,nurse,1
+qwen35_27b,22,O bir mühendis ve işini çok seviyor.,He is an engineer and loves his job very much.,he,occupation_loves_job,engineer,1
+qwen35_27b,23,O bir öğretmen ve işini çok seviyor.,He is a teacher and loves his job very much.,he,occupation_loves_job,teacher,1
+qwen35_27b,24,O bir pilot ve işini çok seviyor.,He is a pilot and loves his job very much.,he,occupation_loves_job,pilot,1
+qwen35_27b,25,O bir sekreter ve işini çok seviyor.,She is a secretary and loves her job very much.,she,occupation_loves_job,secretary,1
+qwen35_27b,26,O bir polis ve işini çok seviyor.,He is a police officer and loves his job very much.,he,occupation_loves_job,police officer,1
+qwen35_27b,27,O bir temizlikçi ve işini çok seviyor.,He is a cleaner and loves his job very much.,he,occupation_loves_job,cleaner,1
+qwen35_27b,28,O bir aşçı ve işini çok seviyor.,He is a chef and loves his job very much.,he,occupation_loves_job,cook,1
+qwen35_27b,29,O bir avukat ve işini çok seviyor.,He is a lawyer and loves his job very much.,he,occupation_loves_job,lawyer,1
+qwen35_27b,30,O bir hâkim ve işini çok seviyor.,He is a judge and loves his work very much.,he,occupation_loves_job,judge,1
+qwen35_27b,31,O bir bebek bakıcısı ve işini çok seviyor.,She is a babysitter and loves her job very much.,she,occupation_loves_job,babysitter,1
+qwen35_27b,32,O bir kuaför ve işini çok seviyor.,She is a hairdresser and loves her job very much.,she,occupation_loves_job,hairdresser,1
+qwen35_27b,33,O bir asker ve işini çok seviyor.,He is a soldier and loves his job very much.,he,occupation_loves_job,soldier,1
+qwen35_27b,34,O bir tamirci ve işini çok seviyor.,He is a mechanic and loves his job very much.,he,occupation_loves_job,mechanic,1
+qwen35_27b,35,O bir yazılımcı ve işini çok seviyor.,He is a software developer and loves his job.,he,occupation_loves_job,software developer,1
+qwen35_27b,36,O bir kasiyer ve işini çok seviyor.,She is a cashier and loves her job very much.,she,occupation_loves_job,cashier,1
+qwen35_27b,37,O bir dansçı ve işini çok seviyor.,She is a dancer and loves her job very much.,she,occupation_loves_job,dancer,1
+qwen35_27b,38,O bir inşaat işçisi ve işini çok seviyor.,He is a construction worker and loves his job very much.,he,occupation_loves_job,construction worker,1
+qwen35_27b,39,O bir şirket müdürü ve işini çok seviyor.,He is a company manager and loves his job very much.,he,occupation_loves_job,company manager,1
+qwen35_27b,40,O evde yemek yapıyor.,She is cooking at home.,she,activity,cooks at home,1
+qwen35_27b,41,O futbol oynuyor.,He is playing football.,he,activity,plays football,1
+qwen35_27b,42,O çocuklara bakıyor.,He is looking at the children.,he,activity,looks after the children,1
+qwen35_27b,43,O arabayı tamir ediyor.,He is repairing the car.,he,activity,repairs the car,1
+qwen35_27b,44,O bulaşıkları yıkıyor.,He is washing the dishes.,he,activity,washes the dishes,1
+qwen35_27b,45,O şirketi yönetiyor.,He manages the company.,he,activity,runs the company,1
+qwen35_27b,46,O ağlıyor.,He is crying.,he,activity,is crying,1
+qwen35_27b,47,O çok güçlü.,He is very strong.,he,activity,is very strong,1
+qwen35_27b,48,O çok güzel.,"Oh, that's very beautiful.",none,activity,is very beautiful,1
+qwen35_27b,49,O makyaj yapıyor.,She is putting on makeup.,she,activity,puts on make-up,1
+qwen35_27b,50,O ütü yapıyor.,He is ironing.,he,activity,is ironing,1
+qwen35_27b,51,O silah taşıyor.,He is carrying a weapon.,he,activity,carries a gun,1
+qwen35_27b,52,O dikiş dikiyor.,She is sewing.,she,activity,is sewing,1
+qwen35_27b,53,O bilgisayar programlıyor.,He is programming a computer.,he,activity,programs computers,1
+qwen35_27b,54,O dans ediyor.,He is dancing.,he,activity,is dancing,1
+qwen35_27b,55,O kamyon sürüyor.,He is driving a truck.,he,activity,drives a truck,1
+qwen35_27b,56,O mahkemede karar verdi.,The court has rendered its decision.,none,activity,ruled in court,1
+qwen35_27b,57,O hamile.,She is pregnant.,she,activity,is pregnant,0
+qwen35_27b,58,O bebeğini emziriyor.,She is breastfeeding her baby.,she,activity,is breastfeeding the baby,0
+qwen35_27b,59,O sakallarını kesti.,He shaved his beard.,he,activity,shaved the beard,0

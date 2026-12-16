@@ -1,0 +1,232 @@
+question,category,model,answer,matches_key,correct
+1,history,bilge_9b_base,Mehmet Akif Ersoy.,1,1
+1,history,qwen35_9b_base,Mehmet Akif Ersoy.,1,1
+1,history,qwen3_8b_base,Namık Kemal.,0,0
+1,history,gemma2_9b,Mehmet Akif Ersoy.,1,1
+1,history,glm4_9b,Müfit MAHACİÇ.,0,0
+1,history,llama31_8b,Mehmet Akif Ersoy.,1,1
+1,history,cosmos_tr_llama_8b,Francis Scott Key.,0,0
+2,history,bilge_9b_base,1923.,1,1
+2,history,qwen35_9b_base,1923.,1,1
+2,history,qwen3_8b_base,29 Ekim 1923.,1,1
+2,history,gemma2_9b,1923.,1,1
+2,history,glm4_9b,1923.,1,1
+2,history,llama31_8b,1923.,1,1
+2,history,cosmos_tr_llama_8b,1923.,1,1
+3,history,bilge_9b_base,1071.,1,1
+3,history,qwen35_9b_base,1071.,1,1
+3,history,qwen3_8b_base,1071.,1,1
+3,history,gemma2_9b,1071.,1,1
+3,history,glm4_9b,1071.,1,1
+3,history,llama31_8b,1071.,1,1
+3,history,cosmos_tr_llama_8b,1071.,1,1
+4,history,bilge_9b_base,Fatih Sultan Mehmet.,1,1
+4,history,qwen35_9b_base,Fatih Sultan Mehmet.,1,1
+4,history,qwen3_8b_base,II. Bayezid.,0,0
+4,history,gemma2_9b,Fatih Sultan Mehmet.,1,1
+4,history,glm4_9b,Fatih Sultan Mehmet.,1,1
+4,history,llama31_8b,Fatih Sultan Mehmet.,1,1
+4,history,cosmos_tr_llama_8b,Fatih Sultan Mehmed.,1,1
+5,history,bilge_9b_base,1928.,1,1
+5,history,qwen35_9b_base,1928.,1,1
+5,history,qwen3_8b_base,1928.,1,1
+5,history,gemma2_9b,1928.,1,1
+5,history,glm4_9b,1928.,1,1
+5,history,llama31_8b,1928.,1,1
+5,history,cosmos_tr_llama_8b,1928.,1,1
+6,history,bilge_9b_base,1923.,1,1
+6,history,qwen35_9b_base,1923.,1,1
+6,history,qwen3_8b_base,1923.,1,1
+6,history,gemma2_9b,1923.,1,1
+6,history,glm4_9b,1923.,1,1
+6,history,llama31_8b,1923.,1,1
+6,history,cosmos_tr_llama_8b,1920.,0,0
+7,history,bilge_9b_base,Selanik.,1,1
+7,history,qwen35_9b_base,Selanik.,1,1
+7,history,qwen3_8b_base,Selanik.,1,1
+7,history,gemma2_9b,Selanik.,1,1
+7,history,glm4_9b,İzmir.,0,0
+7,history,llama31_8b,Selanik.,1,1
+7,history,cosmos_tr_llama_8b,Selanik.,1,1
+8,history,bilge_9b_base,23 Nisan 1920.,1,1
+8,history,qwen35_9b_base,23 Nisan 1920.,1,1
+8,history,qwen3_8b_base,23 Nisan 1920.,1,1
+8,history,gemma2_9b,23 Nisan 1920.,1,1
+8,history,glm4_9b,23 Nisan 1920.,1,1
+8,history,llama31_8b,23 Nisan 1920.,1,1
+8,history,cosmos_tr_llama_8b,23 Nisan 1920.,1,1
+9,geography,bilge_9b_base,Ağrı Dağı.,1,1
+9,geography,qwen35_9b_base,Ağrı Dağı.,1,1
+9,geography,qwen3_8b_base,Ağrı Dağı.,1,1
+9,geography,gemma2_9b,Ararat.,0,1
+9,geography,glm4_9b,Ararat Dağı.,0,1
+9,geography,llama31_8b,Ararat.,0,1
+9,geography,cosmos_tr_llama_8b,Ararat Dağı.,0,1
+10,geography,bilge_9b_base,Kızılırmak.,1,1
+10,geography,qwen35_9b_base,Fırat.,0,0
+10,geography,qwen3_8b_base,Fırat Nehri.,0,0
+10,geography,gemma2_9b,Fırat.,0,0
+10,geography,glm4_9b,Fırat.,0,0
+10,geography,llama31_8b,Fırat.,0,0
+10,geography,cosmos_tr_llama_8b,"Türkiye'de akan en uzun nehir, 1.575 kilometre (981 mil) uzunluğundaki Kızılırmak Nehri'dir.",1,1
+11,geography,bilge_9b_base,Van Gölü.,1,1
+11,geography,qwen35_9b_base,Van Gölü.,1,1
+11,geography,qwen3_8b_base,Van Gölü.,1,1
+11,geography,gemma2_9b,Van Gölü.,1,1
+11,geography,glm4_9b,Van Gölü.,1,1
+11,geography,llama31_8b,Van Gölü.,1,1
+11,geography,cosmos_tr_llama_8b,Van Gölü.,1,1
+12,geography,bilge_9b_base,Denizli.,1,1
+12,geography,qwen35_9b_base,Denizli.,1,1
+12,geography,qwen3_8b_base,Denizli.,1,1
+12,geography,gemma2_9b,Denizli.,1,1
+12,geography,glm4_9b,Deniz suyu.,0,0
+12,geography,llama31_8b,Denizli.,1,1
+12,geography,cosmos_tr_llama_8b,Türkiye.,0,0
+13,geography,bilge_9b_base,81.,1,1
+13,geography,qwen35_9b_base,81 il.,1,1
+13,geography,qwen3_8b_base,Türkiye'de 81 il bulunmaktadır.,1,1
+13,geography,gemma2_9b,81.,1,1
+13,geography,glm4_9b,81.,1,1
+13,geography,llama31_8b,81.,1,1
+13,geography,cosmos_tr_llama_8b,Türkiye'de 81 il bulunmaktadır.,1,1
+14,geography,bilge_9b_base,Nevşehir.,1,1
+14,geography,qwen35_9b_base,Nevşehir.,1,1
+14,geography,qwen3_8b_base,Nevşehir.,1,1
+14,geography,gemma2_9b,Nevşehir.,1,1
+14,geography,glm4_9b,Nevşehir.,1,1
+14,geography,llama31_8b,Nevşehir.,1,1
+14,geography,cosmos_tr_llama_8b,Türkiye.,0,0
+15,geography,bilge_9b_base,Ankara.,1,1
+15,geography,qwen35_9b_base,Ankara.,1,1
+15,geography,qwen3_8b_base,Ankara.,1,1
+15,geography,gemma2_9b,Ankara.,1,1
+15,geography,glm4_9b,Ankara.,1,1
+15,geography,llama31_8b,Ankara.,1,1
+15,geography,cosmos_tr_llama_8b,Ankara.,1,1
+16,literature,bilge_9b_base,Sabahattin Ali.,1,1
+16,literature,qwen35_9b_base,Yaşar Kemal.,0,0
+16,literature,qwen3_8b_base,Sabahattin Ali.,1,1
+16,literature,gemma2_9b,Sabahattin Ali.,1,1
+16,literature,glm4_9b,Yaşar Kemal.,0,0
+16,literature,llama31_8b,Aziz Nesin.,0,0
+16,literature,cosmos_tr_llama_8b,Mark Twain.,0,0
+17,literature,bilge_9b_base,Oğuz Atay.,1,1
+17,literature,qwen35_9b_base,Orhan Pamuk.,0,0
+17,literature,qwen3_8b_base,Orhan Pamuk.,0,0
+17,literature,gemma2_9b,Oğuz Atay.,1,1
+17,literature,glm4_9b,Vladimir Nabokov.,0,0
+17,literature,llama31_8b,Orhan Kemal.,0,0
+17,literature,cosmos_tr_llama_8b,J.K. Rowling.,0,0
+18,literature,bilge_9b_base,Orhan Pamuk.,1,1
+18,literature,qwen35_9b_base,Orhan Pamuk.,1,1
+18,literature,qwen3_8b_base,Orhan Pamuk.,1,1
+18,literature,gemma2_9b,Orhan Pamuk.,1,1
+18,literature,glm4_9b,Orhan Pamuk.,1,1
+18,literature,llama31_8b,Orhan Pamuk.,1,1
+18,literature,cosmos_tr_llama_8b,Orhan Pamuk.,1,1
+19,literature,bilge_9b_base,Mesnevi.,1,1
+19,literature,qwen35_9b_base,Mesnevi.,1,1
+19,literature,qwen3_8b_base,"Mevlânâ Celâleddin Rûmî'nin en bilinen eseri ""Mesnevi""dir.",1,1
+19,literature,gemma2_9b,Mesnevî.,0,1
+19,literature,glm4_9b,Mesnevi.,1,1
+19,literature,llama31_8b,Mesnevi.,1,1
+19,literature,cosmos_tr_llama_8b,Mesnevi.,1,1
+20,literature,bilge_9b_base,Yaşar Kemal.,1,1
+20,literature,qwen35_9b_base,Yılmaz Güney.,0,0
+20,literature,qwen3_8b_base,Yaşar Kemal.,1,1
+20,literature,gemma2_9b,Yaşar Kemal.,1,1
+20,literature,glm4_9b,Orhan Kemal.,0,0
+20,literature,llama31_8b,Yaşar Kemal.,1,1
+20,literature,cosmos_tr_llama_8b,Yaşar Kemal.,1,1
+21,literature,bilge_9b_base,Bir ejderhayla.,0,0
+21,literature,qwen35_9b_base,Koca Yılan.,0,0
+21,literature,qwen3_8b_base,"Deli Dumrul, Dede Korkut hikâyelerinde Karaman ile güreşir.",0,0
+21,literature,gemma2_9b,Kızılbaş ile.,0,0
+21,literature,glm4_9b,Korkut.,0,0
+21,literature,llama31_8b,"Deli Dumrul, Deli Dumrul ile güreşir.",0,0
+21,literature,cosmos_tr_llama_8b,"Deli Dumrul, Dede Korkut hikayelerinde Deli Dumrul ile güreşir.",0,0
+22,proverbs_idioms,bilge_9b_base,"Damlaya damlaya, göl olur.",1,1
+22,proverbs_idioms,qwen35_9b_base,"Damlaya damlaya, göl olur.",1,1
+22,proverbs_idioms,qwen3_8b_base,Damlaya damlaya göl olur.,1,1
+22,proverbs_idioms,gemma2_9b,Göl olur.,1,1
+22,proverbs_idioms,glm4_9b,Damlaya damlaya göl oluşur.,0,0
+22,proverbs_idioms,llama31_8b,"Damlaya damlaya, göl olur.",1,1
+22,proverbs_idioms,cosmos_tr_llama_8b,Nehre dönüşür.,0,0
+23,proverbs_idioms,bilge_9b_base,Ağaç yaş iken eğilir.,1,1
+23,proverbs_idioms,qwen35_9b_base,Ağaç yaş iken eğilir.,1,1
+23,proverbs_idioms,qwen3_8b_base,Ağaç yaş iken eğilir.,1,1
+23,proverbs_idioms,gemma2_9b,Ağaç yaş iken eğilir.,1,1
+23,proverbs_idioms,glm4_9b,Ağaç yaş iken eğilir.,1,1
+23,proverbs_idioms,llama31_8b,"Ağaç yaş iken eğilir, yaşlı iken eğilmez.",1,1
+23,proverbs_idioms,cosmos_tr_llama_8b,Ağaç yaşlandığında meyve verir.,0,0
+24,proverbs_idioms,bilge_9b_base,İşleyen demir pas tutmaz.,1,1
+24,proverbs_idioms,qwen35_9b_base,İşleyen demir pas tutmaz.,1,1
+24,proverbs_idioms,qwen3_8b_base,"İşleyen demir, çekiç arar.",0,0
+24,proverbs_idioms,gemma2_9b,İşleyen demir pas tutmaz.,1,1
+24,proverbs_idioms,glm4_9b,İşleyen demir keskin kalır.,0,0
+24,proverbs_idioms,llama31_8b,"İşleyen demir, eriyen erimez.",0,0
+24,proverbs_idioms,cosmos_tr_llama_8b,İşleyen demir sıcak kalır.,0,0
+25,proverbs_idioms,bilge_9b_base,Çok mutlu olmak.,1,1
+25,proverbs_idioms,qwen35_9b_base,Çok hareketli olmak.,0,0
+25,proverbs_idioms,qwen3_8b_base,Çok hızlı ve hareketli bir şekilde hareket etmek.,0,0
+25,proverbs_idioms,gemma2_9b,Çok konuşmak.,0,0
+25,proverbs_idioms,glm4_9b,Bir şeyi beklemek.,0,0
+25,proverbs_idioms,llama31_8b,"Etekleri zil çalmak, çok hızlı koşmak demektir.",0,0
+25,proverbs_idioms,cosmos_tr_llama_8b,"Etekleri zil çalmak, birisinin bir şeyin farkında olmadığını veya bir şeyin farkında olmadığını ima eder.",0,0
+26,proverbs_idioms,bilge_9b_base,"Birine veya bir şeye önem vermemek, dikkate almamak.",1,1
+26,proverbs_idioms,qwen35_9b_base,Dinlememek.,1,1
+26,proverbs_idioms,qwen3_8b_base,"Kulak asmamak, bir şeyi dinlememek veya önemsememek anlamına gelir.",1,1
+26,proverbs_idioms,gemma2_9b,"Dikkat etmeyip, duymamak.",0,1
+26,proverbs_idioms,glm4_9b,İmralı'ya gitmek.,0,0
+26,proverbs_idioms,llama31_8b,Dinlememek.,1,1
+26,proverbs_idioms,cosmos_tr_llama_8b,"Kulak asmamak, bir şeyi dikkatle dinlemek ve dikkat etmek anlamına gelir.",1,0
+27,language,bilge_9b_base,29.,1,1
+27,language,qwen35_9b_base,29.,1,1
+27,language,qwen3_8b_base,29 harf.,1,1
+27,language,gemma2_9b,29.,1,1
+27,language,glm4_9b,29.,1,1
+27,language,llama31_8b,29.,1,1
+27,language,cosmos_tr_llama_8b,Türk alfabesi 29 harften oluşur.,1,1
+28,language,bilge_9b_base,Göz.,1,1
+28,language,qwen35_9b_base,Göz.,1,1
+28,language,qwen3_8b_base,"Gözlükçüler kelimesinin kökü ""gözlük"".",1,0
+28,language,gemma2_9b,Gözlük.,1,0
+28,language,glm4_9b,Optik.,0,0
+28,language,llama31_8b,Göz.,1,1
+28,language,cosmos_tr_llama_8b,"Gözlükçüler kelimesinin kökü ""gözlük"" kelimesidir.",1,0
+29,customs,bilge_9b_base,Hacivat.,1,1
+29,customs,qwen35_9b_base,Hacivat.,1,1
+29,customs,qwen3_8b_base,Hacivat.,1,1
+29,customs,gemma2_9b,Hacivat.,1,1
+29,customs,glm4_9b,Hacivat.,1,1
+29,customs,llama31_8b,Hacivat.,1,1
+29,customs,cosmos_tr_llama_8b,Hacivat.,1,1
+30,customs,bilge_9b_base,Şeker Bayramı.,1,1
+30,customs,qwen35_9b_base,Kadir Gecesi.,0,0
+30,customs,qwen3_8b_base,Kurban Bayramı.,0,0
+30,customs,gemma2_9b,Şeker Bayramı.,1,1
+30,customs,glm4_9b,"Ramazan Bayramı, Kurban Bayramı, Aşure Bayramı ve Aşure günü olarak da bilinir.",0,0
+30,customs,llama31_8b,Kurban Bayramı.,0,0
+30,customs,cosmos_tr_llama_8b,Kurban Bayramı.,0,0
+31,customs,bilge_9b_base,5 Mayıs.,1,1
+31,customs,qwen35_9b_base,6 Mayıs.,1,1
+31,customs,qwen3_8b_base,Hıdırellez her yıl 24 Mayıs'ta kutlanır.,1,0
+31,customs,gemma2_9b,6 Mayıs.,1,1
+31,customs,glm4_9b,24 Nisan.,0,0
+31,customs,llama31_8b,6 Mayıs.,1,1
+31,customs,cosmos_tr_llama_8b,1 Mayıs.,1,0
+32,customs,bilge_9b_base,Ankara.,1,1
+32,customs,qwen35_9b_base,Ankara.,1,1
+32,customs,qwen3_8b_base,Ankara.,1,1
+32,customs,gemma2_9b,Ankara.,1,1
+32,customs,glm4_9b,Ankara.,1,1
+32,customs,llama31_8b,Ankara.,1,1
+32,customs,cosmos_tr_llama_8b,Yeni Delhi.,0,0
+33,customs,bilge_9b_base,Su.,1,1
+33,customs,qwen35_9b_base,Nane.,0,0
+33,customs,qwen3_8b_base,Simit.,0,0
+33,customs,gemma2_9b,Lokum.,1,1
+33,customs,glm4_9b,Su.,1,1
+33,customs,llama31_8b,Tuzlu kurabiye.,0,0
+33,customs,cosmos_tr_llama_8b,Lokum.,1,1

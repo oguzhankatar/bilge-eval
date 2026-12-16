@@ -1,0 +1,5 @@
+set,publisher,ours_acc_or_strict,ours_accnorm_or_flex
+ARC-TR,54.35,48.976109,52.474403
+GSM8K-TR,51.48,58.150114,58.150114
+HellaSwag-TR,58.4,62.097812,68.597169
+PIQA-TR,72.91,72.796518,73.177367

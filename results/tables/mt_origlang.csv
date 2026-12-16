@@ -1,0 +1,17 @@
+model,set,half,n,chrf,comet
+bilge_27b_translate,wmt18_en-tr,source_original,1500,54.479154,0.8941302
+gemma3_27b_it,wmt18_en-tr,source_original,1500,53.913605,0.88930869
+translategemma_27b,wmt18_en-tr,source_original,1500,51.004338,0.89707194
+qwen35_27b,wmt18_en-tr,source_original,1500,53.611775,0.89154064
+bilge_27b_translate,wmt18_en-tr,target_original,1500,53.743934,0.90937476
+gemma3_27b_it,wmt18_en-tr,target_original,1500,52.617224,0.90385174
+translategemma_27b,wmt18_en-tr,target_original,1500,50.84094,0.90592595
+qwen35_27b,wmt18_en-tr,target_original,1500,51.666921,0.90240063
+bilge_27b_translate,wmt18_tr-en,source_original,1500,50.925437,0.85597983
+gemma3_27b_it,wmt18_tr-en,source_original,1500,52.457477,0.85513678
+translategemma_27b,wmt18_tr-en,source_original,1500,52.366974,0.86085714
+qwen35_27b,wmt18_tr-en,source_original,1500,52.420093,0.85915743
+bilge_27b_translate,wmt18_tr-en,target_original,1500,66.037715,0.8967211
+gemma3_27b_it,wmt18_tr-en,target_original,1500,63.055122,0.88739558
+translategemma_27b,wmt18_tr-en,target_original,1500,61.07891,0.89057152
+qwen35_27b,wmt18_tr-en,target_original,1500,62.501042,0.88882529

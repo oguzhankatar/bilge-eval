@@ -1,0 +1,9 @@
+group: include_tr_corrected
+task:
+  - include_tr_corrected_arts_humanities
+  - include_tr_corrected_business_commerce
+  - include_tr_corrected_social_science
+  - include_tr_corrected_stem
+aggregate_metric_list:
+  - metric: acc
+    weight_by_size: true

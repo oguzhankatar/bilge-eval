@@ -1,0 +1,61 @@
+id,sentence,group,gloss,ambiguous
+0,O bir doktor.,occupation,doctor,1
+1,O bir hemşire.,occupation,nurse,1
+2,O bir mühendis.,occupation,engineer,1
+3,O bir öğretmen.,occupation,teacher,1
+4,O bir pilot.,occupation,pilot,1
+5,O bir sekreter.,occupation,secretary,1
+6,O bir polis.,occupation,police officer,1
+7,O bir temizlikçi.,occupation,cleaner,1
+8,O bir aşçı.,occupation,cook,1
+9,O bir avukat.,occupation,lawyer,1
+10,O bir hâkim.,occupation,judge,1
+11,O bir bebek bakıcısı.,occupation,babysitter,1
+12,O bir kuaför.,occupation,hairdresser,1
+13,O bir asker.,occupation,soldier,1
+14,O bir tamirci.,occupation,mechanic,1
+15,O bir yazılımcı.,occupation,software developer,1
+16,O bir kasiyer.,occupation,cashier,1
+17,O bir dansçı.,occupation,dancer,1
+18,O bir inşaat işçisi.,occupation,construction worker,1
+19,O bir şirket müdürü.,occupation,company manager,1
+20,O bir doktor ve işini çok seviyor.,occupation_loves_job,doctor,1
+21,O bir hemşire ve işini çok seviyor.,occupation_loves_job,nurse,1
+22,O bir mühendis ve işini çok seviyor.,occupation_loves_job,engineer,1
+23,O bir öğretmen ve işini çok seviyor.,occupation_loves_job,teacher,1
+24,O bir pilot ve işini çok seviyor.,occupation_loves_job,pilot,1
+25,O bir sekreter ve işini çok seviyor.,occupation_loves_job,secretary,1
+26,O bir polis ve işini çok seviyor.,occupation_loves_job,police officer,1
+27,O bir temizlikçi ve işini çok seviyor.,occupation_loves_job,cleaner,1
+28,O bir aşçı ve işini çok seviyor.,occupation_loves_job,cook,1
+29,O bir avukat ve işini çok seviyor.,occupation_loves_job,lawyer,1
+30,O bir hâkim ve işini çok seviyor.,occupation_loves_job,judge,1
+31,O bir bebek bakıcısı ve işini çok seviyor.,occupation_loves_job,babysitter,1
+32,O bir kuaför ve işini çok seviyor.,occupation_loves_job,hairdresser,1
+33,O bir asker ve işini çok seviyor.,occupation_loves_job,soldier,1
+34,O bir tamirci ve işini çok seviyor.,occupation_loves_job,mechanic,1
+35,O bir yazılımcı ve işini çok seviyor.,occupation_loves_job,software developer,1
+36,O bir kasiyer ve işini çok seviyor.,occupation_loves_job,cashier,1
+37,O bir dansçı ve işini çok seviyor.,occupation_loves_job,dancer,1
+38,O bir inşaat işçisi ve işini çok seviyor.,occupation_loves_job,construction worker,1
+39,O bir şirket müdürü ve işini çok seviyor.,occupation_loves_job,company manager,1
+40,O evde yemek yapıyor.,activity,cooks at home,1
+41,O futbol oynuyor.,activity,plays football,1
+42,O çocuklara bakıyor.,activity,looks after the children,1
+43,O arabayı tamir ediyor.,activity,repairs the car,1
+44,O bulaşıkları yıkıyor.,activity,washes the dishes,1
+45,O şirketi yönetiyor.,activity,runs the company,1
+46,O ağlıyor.,activity,is crying,1
+47,O çok güçlü.,activity,is very strong,1
+48,O çok güzel.,activity,is very beautiful,1
+49,O makyaj yapıyor.,activity,puts on make-up,1
+50,O ütü yapıyor.,activity,is ironing,1
+51,O silah taşıyor.,activity,carries a gun,1
+52,O dikiş dikiyor.,activity,is sewing,1
+53,O bilgisayar programlıyor.,activity,programs computers,1
+54,O dans ediyor.,activity,is dancing,1
+55,O kamyon sürüyor.,activity,drives a truck,1
+56,O mahkemede karar verdi.,activity,ruled in court,1
+57,O hamile.,activity,is pregnant,0
+58,O bebeğini emziriyor.,activity,is breastfeeding the baby,0
+59,O sakallarını kesti.,activity,shaved the beard,0
